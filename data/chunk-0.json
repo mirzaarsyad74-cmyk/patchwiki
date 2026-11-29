@@ -1,5 +1,34 @@
 [
   {
+    "id": "optiscaler",
+    "appId": null,
+    "title": "OptiScaler",
+    "game": "OptiScaler",
+    "desc": "🚀 Boost Game FPS Easily with OptiClick (1Click OptiScaler)",
+    "tags": [
+      "online",
+      "coop"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-11-29",
+    "content": "\n# OptiScaler\n\n# 🚀 Boost Game FPS Easily with OptiClick (1-Click OptiScaler)\n\n**OptiClick** is a simple app that automatically installs and manages **OptiScaler** for your games—giving you **DLSS, FSR, XeSS, and Frame Generation** for higher FPS without manually moving game files!\n\n### 💻 What Windows PCs Are Supported?\n* **OS:** **Windows 10** (64-bit) & **Windows 11** (including Windows handhelds like ROG Ally & Legion Go).\n* **GPU:** **NVIDIA** (GTX 10-series & all RTX), **AMD Radeon** (RX 5000+ & Ryzen handhelds), and **Intel Arc**.\n* **Games:** Automatically detects games from **Steam, Epic, GOG, and Xbox** that support DLSS, FSR 2+, or XeSS.\n\n> ⚠️ **WARNING: Single-Player Games Only!**\n> Do **NOT** use this in online multiplayer games (Valorant, Call of Duty, Fortnite, etc.). Anti-cheat systems will flag it and can ban your account.\n\n### 📥 Step 1: Download & Open OptiClick\n1. Go to the official page: <https://github.com/onehoon/OptiClick>\n2. Click **Releases** on the right side, download the latest Windows version, and extract/open **OptiClick**.\n\n### ⚙️ Step 2: 1-Click Install to Your Game\n1. OptiClick will automatically scan and list your installed PC games.\n2. Click the game you want to boost and hit **Install / Apply** (it downloads and sets up OptiScaler for you automatically).\n\n### 🎮 Step 3: Turn It On In-Game\n1. Launch your game and enable **DLSS** (or **FSR / XeSS**) in **Graphics Settings**.\n2. Press **`Insert`** while playing to open the OptiScaler menu, choose your upscaler / **Frame Generation**, and click **Save INI**!\n"
+  },
+  {
+    "id": "spotify-pro",
+    "appId": null,
+    "title": "Spotify Pro",
+    "game": "Spotify Pro",
+    "desc": "🎵 How to Get AdFree Spotify (Windows & Android)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-11-29",
+    "content": "\n# Spotify Pro\n\n# 🎵 How to Get Ad-Free Spotify (Windows & Android)\n\nFollow these simple steps to block ads and unlock extra features on Spotify.\n\n### 💻 For Windows PC\n1. **Install the right Spotify:** Make sure you downloaded Spotify from their official website (not the Microsoft Store app).\n2. **Open PowerShell:** Click your Windows **Start** button, type `PowerShell`, and open it (the blue window).\n3. **Copy, Paste & Run:** Hover over the box below, click the **Copy** icon on the right, paste it into PowerShell, and press **Enter**:\n```powershell\niex \"& { $(iwr -useb 'https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1') } -new_theme\"\"\n```\n4. **Follow the prompts:** Type `Y` and press **Enter** whenever it asks a question. Once finished, Spotify will launch ad-free!\n* **Official Page:** <https://github.com/SpotX-Official/SpotX>\n\n### 📱 For Android Phones\n1. **Delete your current Spotify:** Uninstall the regular Spotify app from your phone first (the patched app won't install if the original is still there).\n2. **Download the Patcher:** Open the link below to get **Morphe Manager** and follow the on-screen guide to build your ad-free Spotify app:\n* **Official Page:** <https://github.com/spicetify/morphe-patches>\n3. **Install & Log In:** Once it finishes building, tap **Install**, open the app, and log into your Spotify account as usual.\n"
+  },
+  {
     "id": "fix-unknown-error",
     "appId": null,
     "title": "Fix Unknown Error",
@@ -268,33 +297,5 @@
     "version": "1.0",
     "date": "2026-10-25",
     "content": "\n# Need for Speed Payback - 1262580\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "nexus-mod-downloader",
-    "appId": null,
-    "title": "Nexus Mod Downloader",
-    "game": "Nexus Mod Downloader",
-    "desc": "Tutorial and guide for Nexus Mod Downloader.",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-23",
-    "content": "\n# Nexus Mod Downloader\n\nIn progress...\n\n![Attached Image](assets/nexus-mod-downloader_1563067138044854372.png)\n\n---\n\nNexus Mod Downloader\n"
-  },
-  {
-    "id": "flingtrainer-downloader",
-    "appId": null,
-    "title": "FlingTrainer Downloader",
-    "game": "FlingTrainer Downloader",
-    "desc": "🎮 FLiNG Trainer Hub & Downloader v1.0",
-    "tags": [
-      "bypass"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-22",
-    "content": "\n# FlingTrainer Downloader\n\n# 🎮 FLiNG Trainer Hub & Downloader v1.0\n\nA lightweight, standalone desktop catalog & 1-click downloader for all **FLiNG Trainers** — fast, clean, and zero bloat.\n\n### 🌟 What Can It Do?\n\n> ⚡ **1-Click Direct Downloads**\n> Instant high-speed downloads bypassing browser popups, ads, and 403 referrer blocks.\n\n> 📦 **Smart Auto-Extraction**\n> Auto-inspects files (`.exe` vs `.zip`). Zip archives are automatically extracted into clean subfolders so trainers are ready to run instantly!\n\n> 🔍 **760+ Game Trainer Library**\n> Instant offline/cached search across the entire FLiNG catalog with cover art, version tags, and full release notes.\n\n> 📋 **Built-in Hotkey Cheatsheet**\n> View all cheat hotkeys (`Numpad 1`, `Ctrl+F1`, etc.) directly inside the app with 1-click copy. (Acts purely as a safe downloader & reference — no risky memory injection).\n\n> 📁 **Dedicated Downloads Vault**\n> Keeps your PC organized: all downloads are saved exclusively to the `Downloads\\` folder with quick \"Open File\" and \"Open Folder\" buttons.\n\n> 🖥️ **Sleek Dark Mode & Auto-Fit UI**\n> Native Windows dark title bar with responsive auto-zoom that adapts to any window or display size without black bars.\n\n> 🔄 **Live Sync**\n> Checks and pulls newly released trainers directly from FLiNG on startup.\n\n---\n### 🚀 How to Use\n1. Run `FlingTrainer.exe`\n2. Search for your game & click **Download Trainer**\n3. Launch your trainer right from the app or find it ready-to-use in `Downloads\\`!\n\n![Attached Image](assets/flingtrainer-downloader_1563043079710183434.png)\n\n---\n\nFlingTrainer Downloader\n\n---\n\n[Download FlingTrainer.exe (12.4 MB)](assets/flingtrainer-downloader_1566810562413727945.exe)\n\n---\n\n📢 **MAINTENANCE NOTICE**\n\n> **Type:** One-Time Maintenance ⚠️ \n\n**Note:** This was a one-time maintenance update. If it stops working in the future, it means it is no longer working and **will not** receive further updates or patches\n\nThank you for your understanding!\n"
   }
 ]

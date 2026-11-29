@@ -1,5 +1,32 @@
 [
   {
+    "id": "optiscaler",
+    "appId": null,
+    "title": "OptiScaler",
+    "game": "OptiScaler",
+    "desc": "🚀 Boost Game FPS Easily with OptiClick (1Click OptiScaler)",
+    "tags": [
+      "online",
+      "coop"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "spotify-pro",
+    "appId": null,
+    "title": "Spotify Pro",
+    "game": "Spotify Pro",
+    "desc": "🎵 How to Get AdFree Spotify (Windows & Android)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-11-29"
+  },
+  {
     "id": "fix-unknown-error",
     "appId": null,
     "title": "Fix Unknown Error",
