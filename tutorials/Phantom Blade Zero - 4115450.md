@@ -118,4 +118,6 @@ Using Crack: Voices38
 
 If you used the **Hypervisor Bypass** before, please make sure to:
 1. Click **Remove Hypervisor Patch** in SUO.
-2. **Back up your game data** somewhere else first before proceeding.
+2. **Back up your game data** somewhere else first before proceeding
+3. Uninstall Game and at suo > library > gamename > click redownload game
+4. At SUO > Tools > Click  Clear Steam download Cache
