@@ -1,5 +1,19 @@
 [
   {
+    "id": "1677280-company-of-heroes-3-denuv-bypass",
+    "appId": 1677280,
+    "title": "(1677280) COMPANY OF HEROES 3 DENUV BYPASS",
+    "game": "COMPANY OF HEROES 3",
+    "desc": "Tutorial and guide for COMPANY OF HEROES 3.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1677280) COMPANY OF HEROES 3 DENUV BYPASS\n\n-Run game from Steam\n"
+  },
+  {
     "id": "1693980-dead-space-remake-denu-bypass",
     "appId": 1693980,
     "title": "(1693980) DEAD SPACE REMAKE DENU BYPASS",
@@ -281,19 +295,5 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# (1430190) KILLING FLOOR 3\n\n-Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder, \n\n-run Nightfallclient_win64_shipping.exe\n\n![Attached Image](assets/1430190-killing-floor-3_1499095294632263750.png)\n\n---\n\n- Use Manifest Pinning from CloudRedirect in order to use bypass the online requirements\n\n---\n\n- or use entirely standalone\n"
-  },
-  {
-    "id": "228200-company-of-heroes-bypass",
-    "appId": 228200,
-    "title": "(228200) COMPANY OF HEROES BYPASS",
-    "game": "COMPANY OF HEROES",
-    "desc": "Open folder after patch and run from RelicCOH.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (228200) COMPANY OF HEROES BYPASS\n\n-Open folder after patch and run from RelicCOH.exe\n"
   }
 ]
