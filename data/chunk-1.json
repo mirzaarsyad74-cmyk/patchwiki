@@ -1,5 +1,21 @@
 [
   {
+    "id": "final-fantasy-resonance-3259780",
+    "appId": 3259780,
+    "title": "FINAL FANTASY RESONANCE - 3259780",
+    "game": "FINAL FANTASY RESONANCE",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-25",
+    "content": "\n# FINAL FANTASY RESONANCE - 3259780\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
     "id": "need-for-speed-payback-1262580",
     "appId": 1262580,
     "title": "Need for Speed Payback - 1262580",
@@ -273,19 +289,5 @@
     "version": "1.0",
     "date": "2026-10-04",
     "content": "\n# test - 480\n\nNothing to see here\n\n---\n\nBot test\n\n---\n\ntest - 480\n"
-  },
-  {
-    "id": "dying-light-the-beast-3008130",
-    "appId": 3008130,
-    "title": "Dying Light: The Beast - 3008130",
-    "game": "Dying Light: The Beast",
-    "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
-    "tags": [
-      "online"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-02",
-    "content": "\n# Dying Light: The Beast - 3008130\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted\n\n# Installation\n1. Off Antivirus/Smart App Control\n2. Unlock game from steam Unlock(make sure game is disable auto update)\n3. Download game from Steam\n4. After Game done download go to ```Steam Unlock > library > game name > click online patch```\n5. And Play games from steam\n"
   }
 ]

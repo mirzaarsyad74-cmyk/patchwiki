@@ -1,5 +1,19 @@
 [
   {
+    "id": "1262560-need-for-speed-most-wanted-ea-bypass",
+    "appId": 1262560,
+    "title": "(1262560) NEED FOR SPEED MOST WANTED EA BYPASS",
+    "game": "NEED FOR SPEED MOST WANTED",
+    "desc": "After patch, open folder and run the game from NFS13.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1262560) NEED FOR SPEED MOST WANTED EA BYPASS\n\n-After patch, open folder and run the game from NFS13.exe\n"
+  },
+  {
     "id": "1677280-company-of-heroes-3-denuv-bypass",
     "appId": 1677280,
     "title": "(1677280) COMPANY OF HEROES 3 DENUV BYPASS",
@@ -281,19 +295,5 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# (1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS\n\n-run game from steam\n"
-  },
-  {
-    "id": "1430190-killing-floor-3",
-    "appId": 1430190,
-    "title": "(1430190) KILLING FLOOR 3",
-    "game": "KILLING FLOOR 3",
-    "desc": "Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (1430190) KILLING FLOOR 3\n\n-Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder, \n\n-run Nightfallclient_win64_shipping.exe\n\n![Attached Image](assets/1430190-killing-floor-3_1499095294632263750.png)\n\n---\n\n- Use Manifest Pinning from CloudRedirect in order to use bypass the online requirements\n\n---\n\n- or use entirely standalone\n"
   }
 ]
