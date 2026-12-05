@@ -11,7 +11,7 @@ date: 2026-10-20
 
 # HV tools - Legacy
 
-# ⚡ HV Bypass Tool `v1.7.3`
+# ⚡ HV Bypass Tool `v1.7.5`
 
 > **Lightweight, portable Windows utility for Hypervisor, VBS & HVCI management.**
 *Single-file native `.exe` (`2.2 MB`) • Zero installation • Modern Dark UI*
@@ -72,7 +72,7 @@ NEW Interface,How to use it
 
 ---
 
-[Download HVBypassTool.exe (2.5 MB)](assets/hv-tools-legacy_1578462428486832178.exe)
+[Download HVBypassTool.exe (2.5 MB)](assets/hv-tools-legacy_1578694909265969162.exe)
 
 ---
 
