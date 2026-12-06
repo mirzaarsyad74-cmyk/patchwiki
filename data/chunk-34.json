@@ -1,5 +1,21 @@
 [
   {
+    "id": "planet-zoo-703080",
+    "appId": 703080,
+    "title": "Planet Zoo - 703080",
+    "game": "Planet Zoo",
+    "desc": "Run game from Steam, if cannot, open folder and run PlanetZoo.exe as administrator,",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# Planet Zoo - 703080\n\n-Run game from Steam, if cannot, open folder and run PlanetZoo.exe as administrator,\n\n-keep in mind, this game is from year 2020 version.\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nPlanet Zoo - 703080\n"
+  },
+  {
     "id": "the-first-berserker-khazan-2680010",
     "appId": 2680010,
     "title": "The First Berserker: Khazan - 2680010",
@@ -269,19 +285,5 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Added Scott Pilgrim EX online patch- 2640950\n\n- try run from steam once patch or\n- open game folder and run from **Game.exe**\n"
-  },
-  {
-    "id": "added-slay-the-spire-2-online-patch-2868840",
-    "appId": 2868840,
-    "title": "Added Slay the Spire 2 online patch - 2868840",
-    "game": "Slay the Spire 2",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Slay the Spire 2 online patch - 2868840\n\n- try run from steam once patch or\n- open game folder and run from **SlayTheSpire2.exe**\n"
   }
 ]

@@ -1,5 +1,21 @@
 [
   {
+    "id": "star-wars-galactic-racer-4078430",
+    "appId": 4078430,
+    "title": "STAR WARS: Galactic Racer - 4078430",
+    "game": "STAR WARS: Galactic Racer",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-29",
+    "content": "\n# STAR WARS: Galactic Racer - 4078430\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
     "id": "planet-coaster-2-2688950",
     "appId": 2688950,
     "title": "Planet Coaster 2 - 2688950",
@@ -277,20 +293,5 @@
     "version": "1.0",
     "date": "2026-10-11",
     "content": "\n# General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n"
-  },
-  {
-    "id": "suo-remote",
-    "appId": null,
-    "title": "SUO Remote",
-    "game": "SUO Remote",
-    "desc": "ONLINE ONLY, if you go OFFLINE, game will turn purchase.",
-    "tags": [
-      "crack",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-10-06",
-    "content": "\n# SUO Remote\n\n# Experimental features\n# ONLINE ONLY, if you go OFFLINE, game will turn purchase.\n**Remote game unlocking to your steam**\n\nGo to this website\nhttps://onennabe.duckdns.org/dashboard\n\n1. Sign in using your own steam account, it will auto detect of for existing user. (can be done on phone/tablet/macbook/iphone duo 1tb whichever u preferred).\n2. Then back to your PC/Desktop/Laptop/ whatever top you have.\n3. Open powershell , type powershell at start menu or WIN + R, type powershell \n4. Copy this ``irm onennabe.duckdns.org | iex``\n5. Paste in the powershell, press enter\n6. Steam will restart\n7. You can start using the website to unlock your game remotely, or you can go to the game store page, there will be \"UNLOCK VIA ONENNABE\" next to the Community Hub button. \n\nP/S:\n- Please take note, Unlocking game sometimes takes longer to appear in steam depend on your internet, its 15 seconds to 30 seconds\n- There is no auto update features.\n- Denuv0 games are excluded.\n- if the server crash, it's your fault.\n- No need to open SUO at all.\n- No, we do not store your login information and credentials, we just store your steamid64 to cross check with server for activation.\n\n![Attached Image](assets/suo-remote_1557071487213764788.webp)\n\n\n![Attached Image](assets/suo-remote_1557071488841027604.png)\n\n\n![Attached Image](assets/suo-remote_1557071490799632434.gif)\n\n\n![Attached Image](assets/suo-remote_1557071491437436970.gif)\n\n\n![Attached Image](assets/suo-remote_1557071493026811904.gif)\n\n---\n\nWhen Click **Reinstall steam**/Click **Fix Unlock** at SUO\n\nmake sure run ``irm onennabe.duckdns.org | iex`` cmd again at windows powershell\n"
   }
 ]

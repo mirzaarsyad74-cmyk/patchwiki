@@ -1,5 +1,18 @@
 [
   {
+    "id": "suo-tutorial",
+    "appId": null,
+    "title": "SUO Tutorial",
+    "game": "SUO",
+    "desc": "How To Add Folder Exclusion",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-06"
+  },
+  {
     "id": "dragon-quest-monsters-the-withered-world-3681610",
     "appId": 3681610,
     "title": "DRAGON QUEST MONSTERS: The Withered World - 3681610",
