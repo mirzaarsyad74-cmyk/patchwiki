@@ -42,3 +42,9 @@ How To Install SUO using Installer <#1571420255010422895>
 How to add a game to Steam using SUO
 
 ![Attached Image](assets/suo-tutorial_1579201163579101214.gif)
+
+---
+
+How To Use Smart Apply
+
+![Attached Image](assets/suo-tutorial_1579208658544369704.gif)
