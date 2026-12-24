@@ -85,3 +85,9 @@ Starting from this version, updating is fully automatic:
 3. Old files will be replaced automatically.
 
 No need to re-download manually or replace folders yourself! 🚀
+
+---
+
+How To Find One Click Setup
+
+![Attached Image](assets/hv-tools-legacy_1580140618775134281.gif)

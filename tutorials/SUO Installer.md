@@ -42,4 +42,7 @@ Grab the latest standalone `.exe` from the attachments or releases channel below
 
 ---
 
-[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1571430587737051206.exe)
+• Add persist Task Kill for SUO leftover
+• Rename "Remove" to "Uninstall" button
+
+[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1585324844432498848.exe)

@@ -48,3 +48,45 @@ How to add a game to Steam using SUO
 How To Use Smart Apply
 
 ![Attached Image](assets/suo-tutorial_1579208658544369704.gif)
+
+---
+
+How To Enable Auto Update
+
+![Attached Image](assets/suo-tutorial_1582810042963464252.gif)
+
+---
+
+How To Disable Auto Update
+
+![Attached Image](assets/suo-tutorial_1582810920294289500.gif)
+
+---
+
+How To Verify File Integrity (right click)
+
+![Attached Image](assets/suo-tutorial_1582811559917518848.gif)
+
+---
+
+How To Open Game Folder (right click)
+
+![Attached Image](assets/suo-tutorial_1582812249402114201.gif)
+
+---
+
+How To Remove Game From SUO
+
+![Attached Image](assets/suo-tutorial_1582812976803618917.gif)
+
+---
+
+How To Hide NSFW List
+
+![Attached Image](assets/suo-tutorial_1582813797603868872.gif)
+
+---
+
+How To Change Into UI Big Picture
+
+![Attached Image](assets/suo-tutorial_1582819684586361033.gif)
