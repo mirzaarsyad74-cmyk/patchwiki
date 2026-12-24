@@ -1,0 +1,41 @@
+name: Auto-Compare Missing Guides
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compare-missing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build index.json
+        run: node scripts/build.js
+
+      - name: Compare against CyberSteam Vault
+        run: node scripts/compare-missing.js
+
+      - name: Commit updated MISSING_GUIDES.md and README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add MISSING_GUIDES.md README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "Update missing guides report [skip ci]"
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi

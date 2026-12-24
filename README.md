@@ -2,7 +2,7 @@
 
 Community-driven tutorial and guide library for online patches, DRM bypasses, and game co-op emulation guides.
 
-**Live site:** https://mirzaarsyad74-cmyk.github.io/patchwiki/
+**Live site:** https://patchwiki.pages.dev
 
 ---
 
@@ -56,3 +56,17 @@ patchwiki/
 ├── CONTRIBUTING.md
 └── README.md
 ```
+
+## Missing Guides Status
+
+<!-- MISSING_GUIDES:START -->
+> **Auto-updated:** 2026-12-24 — see full checklist in [MISSING_GUIDES.md](./MISSING_GUIDES.md)
+
+| Category | Total | Missing |
+|---|---:|---:|
+| Hypervisor | 24 | **1** |
+| Denuvo | 50 | **49** |
+| Bypass | 214 | **13** |
+| Online Co-op | 416 | **36** |
+| **Total** | **704** | **99** |
+<!-- MISSING_GUIDES:END -->
