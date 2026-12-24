@@ -1,5 +1,19 @@
 [
   {
+    "id": "microsoft-flight-simulator-v1-39-12-0-1250410",
+    "appId": 1250410,
+    "title": "Microsoft Flight Simulator v1.39.12.0 - 1250410",
+    "game": "Microsoft Flight Simulator v1.39.12.0",
+    "desc": "After patch, open game folder",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-05",
+    "content": "\n# Microsoft Flight Simulator v1.39.12.0 - 1250410\n\nAfter patch, open game folder\n1. Right Click on GDK_Helper.bat\n2. Choose 3\n3. Choose 1\n# Ignore the failed warning in the GDK_Helper.bat\n\nIn game, sign in your own xbox account, \nIn game download 170GB\n\nPlay the game from steam.\n"
+  },
+  {
     "id": "palworld-1623730",
     "appId": 1623730,
     "title": "Palworld  - 1623730",
@@ -199,20 +213,6 @@
     "version": "1.0",
     "date": "2026-07-18",
     "content": "\n# Assassin's Creed Shadows - 3159330\n\nIf you ever use Hypervisor version of the game, please go to **Steam Unlock Onennabe -> Library -> REMOVE HYPERVISOR PATCH** first\n\n1. Click Update Game or Unlock Game\n2. Install game in steam\n3. Then **Steam Unlock Onennabe -> Library -> Bypass Game\n4. Press 2nd time Bypass Game after it add to exclusion\n5. Play the game from Steam Unlock > Choose .exe.\n\n![Attached Image](assets/assassin-s-creed-shadows-3159330_1527925551627767898.png)\n"
-  },
-  {
-    "id": "ea-sports-college-football-27-4032350",
-    "appId": 4032350,
-    "title": "EA SPORTS™ College Football 27 - 4032350",
-    "game": "EA SPORTS™ College Football 27",
-    "desc": "\"Tools Game Auto Update  Smart Apply\" is completed",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-16",
-    "content": "\n# EA SPORTS™ College Football 27 - 4032350\n\nInstall Game, Make sure \n\"**Tools> Game Auto Update > Smart Apply**\" is completed\nApply Bypass Game from Library in SUO.\nPlay from SUO, choose exe and select CollegeFB27.exe\n\n![Attached Image](assets/ea-sports-college-football-27-4032350_1527179897452368004.png)\n"
   },
   {
     "id": "unravel-two-1225570",
