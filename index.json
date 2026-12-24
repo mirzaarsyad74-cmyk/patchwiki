@@ -1,5 +1,46 @@
 [
   {
+    "id": "suo-plugin",
+    "appId": null,
+    "title": "SUO PLUGIN",
+    "game": "SUO PLUGIN",
+    "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "god-eater-2-rage-burst-438490",
+    "appId": 438490,
+    "title": "GOD EATER 2 Rage Burst - 438490",
+    "game": "GOD EATER 2 Rage Burst",
+    "desc": "Tutorial and guide for GOD EATER 2 Rage Burst.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "steamcloudmanager",
+    "appId": null,
+    "title": "SteamCloudManager",
+    "game": "SteamCloudManager",
+    "desc": "New project to replace broken CloudRedirect",
+    "tags": [
+      "online",
+      "bypass",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-10"
+  },
+  {
     "id": "suo-tutorial",
     "appId": null,
     "title": "SUO Tutorial",
@@ -465,6 +506,19 @@
       "general"
     ],
     "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
+    "version": "1.0",
+    "date": "2026-10-14"
+  },
+  {
+    "id": "wand-pro-impulse-flingtrainer-nexus-downloader",
+    "appId": null,
+    "title": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
+    "game": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
+    "desc": "📢 Wand / WeMod Patcher — Repository & Update Notice",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-10-14"
   },

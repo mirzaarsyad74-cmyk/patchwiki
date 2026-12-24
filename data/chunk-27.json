@@ -1,5 +1,61 @@
 [
   {
+    "id": "granblue-fantasy-relink-881020",
+    "appId": 881020,
+    "title": "Granblue Fantasy: Relink Online Fix",
+    "game": "Granblue Fantasy: Relink",
+    "desc": "Granblue Fantasy: Relink Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Granblue Fantasy: Relink Online Fix\n\n# Granblue Fantasy: Relink Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "resident-evil-2-883710",
+    "appId": 883710,
+    "title": "Resident Evil 2 Bypass",
+    "game": "Resident Evil 2",
+    "desc": "Resident Evil 2 Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Resident Evil 2 Bypass\n\n# Resident Evil 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "valheim-892970",
+    "appId": 892970,
+    "title": "Valheim Online Fix",
+    "game": "Valheim",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Valheim Online Fix\n\n# Valheim Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "god-eater-3-899440",
+    "appId": 899440,
+    "title": "GOD EATER 3 Online Fix",
+    "game": "GOD EATER 3",
+    "desc": "GOD EATER 3 Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# GOD EATER 3 Online Fix\n\n# GOD EATER 3 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
     "id": "assassin-s-creed-iii-remastered-911400",
     "appId": 911400,
     "title": "Assassin's Creed III Remastered Bypass",
@@ -224,65 +280,5 @@
     "version": "1.0",
     "date": "2026-08-05",
     "content": "\n# Palworld  - 1623730\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted.\n\n# IN STEAM UNLOCK ONENNABE\n1. Upon Unlocking game, it is advisable to go to Tools > Game Auto \n2. Update and click Smart Apply\nRefer here: \nhttps://steamunlockonennabe.click/docs/updating-games/\n\nOnce Done, Install the game.\n\n# First time & REPEAT THIS STEP\n1. Open the game folder via Steam Unlock Onennabe https://steamunlockonennabe.click/docs/library-tab/#browse-local-files, go to \n```Pal\\Binaries\\Win64\\FreeTP```\n2. Delete **token.dat**\n3. Start the game from Steam.\n4. Web browser will automatically open and it will request to login to EPIC and allow Pocket Pairs to connect.\n4. Ignore the Error: EOS Login Timeout, as it is waiting for the web browser to complete login.\n\n# YOU HAVE TO DO THIS EVERYTIME STARTING THE GAME.\n\n![Attached Image](assets/palworld-1623730_1534488033729056918.png)\n\n\n![Attached Image](assets/palworld-1623730_1534488034173522101.png)\n\n---\n\n# Updated to version 5 online patch, no longer need to delete token.dat\n"
-  },
-  {
-    "id": "suicide-squad-kill-the-justice-league-315210",
-    "appId": 315210,
-    "title": "Suicide Squad Kill the Justice League - 315210",
-    "game": "Suicide Squad Kill the Justice League",
-    "desc": "After downloading game and BYPASS GAME, run the game from SUO and choose newSuicideSquadKTJL.exe.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-05",
-    "content": "\n# Suicide Squad Kill the Justice League - 315210\n\nAfter downloading game and BYPASS GAME, run the game from SUO and choose new-SuicideSquad_KTJL.exe.\n\n![Attached Image](assets/suicide-squad-kill-the-justice-league-315210_1534621979926331442.png)\n"
-  },
-  {
-    "id": "vbs",
-    "appId": 512,
-    "title": "#VBS",
-    "game": "VBS",
-    "desc": "Guide Disable Windows Hello",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# #VBS\n\n## Guide Disable Windows Hello\n\nhttps://www.youtube.com/watch?v=Vzm2YQDcsfw\n\n![Attached Image](assets/vbs_1534219090212688134.jpg)\n\n---\n\n#VBS\n\n---\n\nv2.0\n\nTemporary removes AVX-512 support for the session to make HV work with newer Denuvo versions\n\n[Download VBS_2.0.cmd (0.1 MB)](assets/vbs_1570052296174346381.cmd)\n"
-  },
-  {
-    "id": "jurassic-world-evolution-3-2958130",
-    "appId": 2958130,
-    "title": "Jurassic world Evolution 3 - 2958130",
-    "game": "Jurassic world Evolution 3",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# Jurassic world Evolution 3 - 2958130\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n# game updated to latest 1.4.2 version, \n1. redownload from server\n2. redo another hypervisor bypass \nto get latest update\n"
-  },
-  {
-    "id": "metaphor-refantazio-2679460",
-    "appId": 2679460,
-    "title": "Metaphor: ReFantazio - 2679460",
-    "game": "Metaphor: ReFantazio",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# Metaphor: ReFantazio - 2679460\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
   }
 ]

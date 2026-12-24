@@ -1,5 +1,65 @@
 [
   {
+    "id": "suicide-squad-kill-the-justice-league-315210",
+    "appId": 315210,
+    "title": "Suicide Squad Kill the Justice League - 315210",
+    "game": "Suicide Squad Kill the Justice League",
+    "desc": "After downloading game and BYPASS GAME, run the game from SUO and choose newSuicideSquadKTJL.exe.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-05",
+    "content": "\n# Suicide Squad Kill the Justice League - 315210\n\nAfter downloading game and BYPASS GAME, run the game from SUO and choose new-SuicideSquad_KTJL.exe.\n\n![Attached Image](assets/suicide-squad-kill-the-justice-league-315210_1534621979926331442.png)\n"
+  },
+  {
+    "id": "vbs",
+    "appId": 512,
+    "title": "#VBS",
+    "game": "VBS",
+    "desc": "Guide Disable Windows Hello",
+    "tags": [
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-08-04",
+    "content": "\n# #VBS\n\n## Guide Disable Windows Hello\n\nhttps://www.youtube.com/watch?v=Vzm2YQDcsfw\n\n![Attached Image](assets/vbs_1534219090212688134.jpg)\n\n---\n\n#VBS\n\n---\n\nv2.0\n\nTemporary removes AVX-512 support for the session to make HV work with newer Denuvo versions\n\n[Download VBS_2.0.cmd (0.1 MB)](assets/vbs_1570052296174346381.cmd)\n"
+  },
+  {
+    "id": "jurassic-world-evolution-3-2958130",
+    "appId": 2958130,
+    "title": "Jurassic world Evolution 3 - 2958130",
+    "game": "Jurassic world Evolution 3",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-08-04",
+    "content": "\n# Jurassic world Evolution 3 - 2958130\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n# game updated to latest 1.4.2 version, \n1. redownload from server\n2. redo another hypervisor bypass \nto get latest update\n"
+  },
+  {
+    "id": "metaphor-refantazio-2679460",
+    "appId": 2679460,
+    "title": "Metaphor: ReFantazio - 2679460",
+    "game": "Metaphor: ReFantazio",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-08-04",
+    "content": "\n# Metaphor: ReFantazio - 2679460\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
+  },
+  {
     "id": "far-cry-5-552520",
     "appId": 552520,
     "title": "Far Cry 5 - 552520",
@@ -228,64 +288,5 @@
     "version": "1.0",
     "date": "2026-07-08",
     "content": "\n# Dead or Alive 6 Last Round- 4144680\n\nAdd this game version  into your library by using WIN + R and copy below and paste into it\n\n```steam://subscriptioninstall/1698936```\n\nor go to the game store page and click add to library\nhttps://store.steampowered.com/app/4144680/DEAD_OR_ALIVE_6_Last_Round/\n\nAfter online patch, play game from Steam and play online\n\n![Attached Image](assets/dead-or-alive-6-last-round-4144680_1524449320978481232.png)\n"
-  },
-  {
-    "id": "lies-of-p-1627720-seamless-co-op",
-    "appId": 1627720,
-    "title": "Lies of P - 1627720 Seamless CO-OP",
-    "game": "Lies of P",
-    "desc": "1. After Bypass Game, Open game Folder",
-    "tags": [
-      "bypass",
-      "coop"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-08",
-    "content": "\n# Lies of P - 1627720 Seamless CO-OP\n\n1. After Bypass Game, Open game Folder\n2. Go to this folder and run the game via  **LiesofP\\Binaries\\Win64\\LOP-Win64-Shipping.exe**\n3. Load to the main menu, and exit the game. This Step is only once.\n4. Launch the game via** LOP.exe**\n\n**Host a Game** --> Next --> Enter the Lobby Password --> Host --> Waiting for another player to connect.\n\n**Join a Game** --> Next --> Enter your friend's Lobby Password --> Join.\n\n![Attached Image](assets/lies-of-p-1627720-seamless-co-op_1524444544098238666.png)\n"
-  },
-  {
-    "id": "atomic-heart-668580",
-    "appId": 668580,
-    "title": "ATOMIC HEART - 668580",
-    "game": "ATOMIC HEART",
-    "desc": "1. Unlock Game in Steam via Steam Unlock",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-05",
-    "content": "\n# ATOMIC HEART - 668580\n\n1. Unlock Game in Steam via Steam Unlock\n2. Use Bypass Game button in Library tab to apply patch\n3. Make sure to turn off antivirus or follow the step to automatically add the game folder to exclusion after installation.\n4. Run game from Steam.\n\n![Attached Image](assets/atomic-heart-668580_1523203290727190688.png)\n"
-  },
-  {
-    "id": "total-war-saga-troy-1099410",
-    "appId": 1099410,
-    "title": "TOTAL WAR SAGA : TROY - 1099410",
-    "game": "TOTAL WAR SAGA : TROY",
-    "desc": "Unlocking Game and Preparation",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-04",
-    "content": "\n# TOTAL WAR SAGA : TROY - 1099410\n\n**Unlocking Game and Preparation**\n1. Unlock Game in Steam Unlock\n2. Install Game \n3. Follow guide in  https://discord.com/channels/333191744873299978/1499122656686116944\na. Enable Virtualization\nb. Disable Memory Core integrity\nc. Disable Driver Signature Enforcement\n\n**For easier where and which step you havent do, download this tool.**\n1. Download #HV Tools https://discord.com/channels/333191744873299978/1512676091373031507\n2. Run HV Tools and then see which one is in red text, you know that you havent done the step.\n\nRun game from HV-PlugNPlay.bat after all the above step\n\n![Attached Image](assets/total-war-saga-troy-1099410_1522969637854248980.png)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "f1-22-1692250",
-    "appId": 1692250,
-    "title": "F1 22 - 1692250",
-    "game": "F1 22",
-    "desc": "Unlock the game via Steam Unlock",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-02",
-    "content": "\n# F1 22 - 1692250\n\nUnlock the game via Steam Unlock\n1. Click Update Game in Library if you previously downloaded it via other method\n2. Bypass the game\n3. Open the game Folder\n4. Delete 2 things\n- sl.dlss.dll\n- egodumper.exe\n5. Run game from Steam.\n\n![Attached Image](assets/f1-22-1692250_1522183738409353346.png)\n"
   }
 ]

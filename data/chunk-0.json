@@ -1,5 +1,49 @@
 [
   {
+    "id": "suo-plugin",
+    "appId": null,
+    "title": "SUO PLUGIN",
+    "game": "SUO PLUGIN",
+    "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-21",
+    "content": "\n# SUO PLUGIN\n\n# 🎮 SUO Quick Button + Millennium Setup (Standalone)\n\nOne-click installer for **non-SCM users** — no extra folders or setup needed, just **one `.bat` file** with a clean Steam Dark GUI.\n\n### ✨ Features\n- 🖥️ ** ⚡ **One-click Install**: downloads & installs latest Steam Millennium + auto-enables **SUO Quick Button**\n- 🔎 **Direct CyberSteam Vault lookup**: shows SUO button on Steam Store game pages, search dropdown, and category/featured cards (snapped next to the price box)\n- 🔄 **Smart detection**: auto-detects Steam path, existing `SUO` / `SUO.star`, and SCM users (with safety warnings)\n- 📊 **Live progress bar** for download, install, and uninstall\n- 🧹 **Clean uninstall**: remove SUO only or both Millennium + SUO cleanly\n\n### 📥 How to Use\n1. Download `SUO-Millennium-Setup.bat`\n2. Double-click it (click **Yes** on the Admin prompt)\n3. Click **Install Millennium + SUO Plugin (Recommended)**\n4. Done — Steam restarts automatically!\n\n> ℹ️ **Already using SteamCloudManager (SCM)?** You don't need this tool — SCM already installs and manages the SUO plugin automatically.\n\n![Attached Image](assets/suo-plugin_1584506913339736064.png)\n\n---\n\nWhat This Tools Do?\n\n![Attached Image](assets/suo-plugin_1584510412106371175.gif)\n\n---\n\nHow To Install SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584513525278052454.gif)\n\n---\n\nHow To Uninstall SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584514997214515262.gif)\n\n---\n\n[Download SUO-Millennium-Setup.bat (0.0 MB)](assets/suo-plugin_1584515942451257374.bat)\n"
+  },
+  {
+    "id": "god-eater-2-rage-burst-438490",
+    "appId": 438490,
+    "title": "GOD EATER 2 Rage Burst - 438490",
+    "game": "GOD EATER 2 Rage Burst",
+    "desc": "Tutorial and guide for GOD EATER 2 Rage Burst.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-12-18",
+    "content": "\n# GOD EATER 2 Rage Burst - 438490\n\n1. Click bypass\n2. Play from Steam\n"
+  },
+  {
+    "id": "steamcloudmanager",
+    "appId": null,
+    "title": "SteamCloudManager",
+    "game": "SteamCloudManager",
+    "desc": "New project to replace broken CloudRedirect",
+    "tags": [
+      "online",
+      "bypass",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-10",
+    "content": "\n# SteamCloudManager\n\nNew project to replace broken CloudRedirect\n\n![Attached Image](assets/steamcloudmanager_1580559162734149642.png)\n\n---\n\n🚀 **SteamCloudManager v0.0.11 Released!**\n\n> **100% FREE Tool** — If anyone charges you for SteamCloudManager, it is a scam.\n\n### ✨ New Features\n- **SteamCloudManager Rebrand (`v0.0.11`):** Updated app identity, process naming, and public auto-updater endpoints\n- **G-Drive Sync & Failover:** Connect up to 3 Google Drive accounts with QR phone sign-in, snapshot history, and Auto Backup on Exit\n- **P2P Sync & Game Transfer:** Transfer saves and downloaded games across PCs/handhelds on your network, or move installed games between local drives with auto manifest registration\n- **Gamepad Hub:** Live controller battery level, button/stick/rumble tester, calibration, Steam Community layouts, and separate DS4/DS5 setup & pairing guides\n- **SUO Installer & Game Tags:** Install, Overwrite, Clean Install, or Uninstall SUO Engine with live status detection and CyberSteam Vault tags (`Bypass`, `Online`, `HV`, `Denuvo`)\n- **UI & Feedback:** Shell32-style animated transfer progress bar, online/offline header badge, and redesigned Interactive Guide\n\n### 🛠️ Bug Fixes & Improvements\n- Migrated Native Cloud save prefix from `cr/` to `st/` with automatic handling\n- Faster game launch by skipping blocking Valve cloud checks and handling Steam restart cloud sync cleanly\n- Fixed duplicate achievement entries, added delete warnings, and redesigned all popup/conflict/update dialogs\n- Enabled elevated admin execution and live dev test commands\n\n---\n\nHello and Happy Friday! These are my tools, modified (from open-source CloudRedirect) for our SUO community. Feel free to test them and give feedback; these tools are completely free.\n\nSupports bypass/online/HV save files.\n\n**Be the boss of your save data and handle it like a pro 😎**\n\n---\n\nHow To Move Game\n\n![Attached Image](assets/steamcloudmanager_1581337416327762070.gif)\n\n---\n\nHow To Verify File Integrity\n\n![Attached Image](assets/steamcloudmanager_1581514405844099113.gif)\n\n---\n\nHow To Uninstall Game\n\n![Attached Image](assets/steamcloudmanager_1581514933135212717.gif)\n\n---\n\nHow To Share Game Save\n\n![Attached Image](assets/steamcloudmanager_1581515477036048424.gif)\n\n---\n\nHow To Redeem Game Save\n\n![Attached Image](assets/steamcloudmanager_1581516014670323793.gif)\n\n---\n\nHow To See Playtime\n\n![Attached Image](assets/steamcloudmanager_1581517461340033074.gif)\n\n---\n\nHow To See Achievement and Reset It\n\n![Attached Image](assets/steamcloudmanager_1581518168730640384.gif)\n\n---\n\nHow To Setup Controller/GamePad\n\n![Attached Image](assets/steamcloudmanager_1581519257576013895.gif)\n\n---\n\nHow To Use SUO Installer\n\n![Attached Image](assets/steamcloudmanager_1581524369329492028.gif)\n\n---\n\nHow To Use Manifest Pinning(Advance User Only)\n\n![Attached Image](assets/steamcloudmanager_1581524998936592477.gif)\n\n---\n\nHow To Add Game Using Latest SCM\n\n![Attached Image](assets/steamcloudmanager_1584434803317678150.gif)\n\n---\n\n# 🚀 SCM v0.4.0\n\n### ✨ New Features\n* **Launch from Steam** button (Bypass, HV, and Online cards)\n* Redesigned **GameLaunchOptionsDialog** (3-step layout, auto-detection, toggles, Interactive Guide, Reset)\n* **CyberSteam Vault / SUO** button on Steam Store pages\n* **SUO Compatibility Mode** for SCM Achievements\n\n### 🛠️ Bug Fixes & Improvements\n* Fixed **Browse...** path and missing game prompt in Launch Options\n* Fixed CORS errors and flashing terminal in Millennium Store plugin\n* Aligned Store page Cloud and SUO button heights\n* Fixed SUO tray restore window targeting\n\n[Download SteamCloudManager_6.exe (18.2 MB)](assets/steamcloudmanager_1584449053977219092.exe)\n\n---\n\nHow To Add Game Using Latest SCM (Steam Search Bar)\n\n![Attached Image](assets/steamcloudmanager_1584487302636380250.gif)\n"
+  },
+  {
     "id": "suo-tutorial",
     "appId": null,
     "title": "SUO Tutorial",
@@ -11,7 +55,7 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-12-06",
-    "content": "\n# SUO Tutorial\n\nNewbie Look Here ٩(^ᴗ^)۶\n\n---\n\nHow To off Antivirus\n\n![Attached Image](assets/suo-tutorial_1579145161944866846.gif)\n\n---\n\nHow To Add Folder Exclusion\n\n![Attached Image](assets/suo-tutorial_1579148345719390449.gif)\n\n---\n\nHow To Off Smart App Control(SAC)(Windows 11+)\n\n![Attached Image](assets/suo-tutorial_1579150603421225040.gif)\n\n---\n\nHow To Install SUO using Installer <#1571420255010422895>\n\n![Attached Image](assets/suo-tutorial_1579152683867181167.gif)\n\n---\n\nHow to add a game to Steam using SUO\n\n![Attached Image](assets/suo-tutorial_1579201163579101214.gif)\n\n---\n\nHow To Use Smart Apply\n\n![Attached Image](assets/suo-tutorial_1579208658544369704.gif)\n"
+    "content": "\n# SUO Tutorial\n\nNewbie Look Here ٩(^ᴗ^)۶\n\n---\n\nHow To off Antivirus\n\n![Attached Image](assets/suo-tutorial_1579145161944866846.gif)\n\n---\n\nHow To Add Folder Exclusion\n\n![Attached Image](assets/suo-tutorial_1579148345719390449.gif)\n\n---\n\nHow To Off Smart App Control(SAC)(Windows 11+)\n\n![Attached Image](assets/suo-tutorial_1579150603421225040.gif)\n\n---\n\nHow To Install SUO using Installer <#1571420255010422895>\n\n![Attached Image](assets/suo-tutorial_1579152683867181167.gif)\n\n---\n\nHow to add a game to Steam using SUO\n\n![Attached Image](assets/suo-tutorial_1579201163579101214.gif)\n\n---\n\nHow To Use Smart Apply\n\n![Attached Image](assets/suo-tutorial_1579208658544369704.gif)\n\n---\n\nHow To Enable Auto Update\n\n![Attached Image](assets/suo-tutorial_1582810042963464252.gif)\n\n---\n\nHow To Disable Auto Update\n\n![Attached Image](assets/suo-tutorial_1582810920294289500.gif)\n\n---\n\nHow To Verify File Integrity (right click)\n\n![Attached Image](assets/suo-tutorial_1582811559917518848.gif)\n\n---\n\nHow To Open Game Folder (right click)\n\n![Attached Image](assets/suo-tutorial_1582812249402114201.gif)\n\n---\n\nHow To Remove Game From SUO\n\n![Attached Image](assets/suo-tutorial_1582812976803618917.gif)\n\n---\n\nHow To Hide NSFW List\n\n![Attached Image](assets/suo-tutorial_1582813797603868872.gif)\n\n---\n\nHow To Change Into UI Big Picture\n\n![Attached Image](assets/suo-tutorial_1582819684586361033.gif)\n"
   },
   {
     "id": "dragon-quest-monsters-the-withered-world-3681610",
@@ -214,7 +258,7 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-11-15",
-    "content": "\n# SUO Installer\n\n# 🎮 SUO Installer — Official Release\n\nA modernized, standalone desktop installer and manager featuring a clean dark UI, automated system diagnostics, and one-click maintenance.\n\n---\n\n### ✨ Key Features\n* 🔍 **Smart Client Detection** — Automatically detects your installation path and client process state.\n* ⚡ **One-Click Installation Modes**:\n  * `Overwrite Install` — Update existing files in place while preserving custom folders.\n  * `Clean Install` — Complete reset and fresh setup.\n  * `Remove / Uninstall` — Clean removal of all tool components.\n* 🛡️ **System Pre-Flight Checks** — Live indicators for network connectivity and Windows Defender / SAC protection layers.\n* 📦 **Auto-Fetch Releases** — Direct sync with the latest build payloads and release tags.\n* 📜 **Integrated Activity Console** — Real-time progress tracking, streaming downloads, and diagnostics.\n\n---\n\n### 📋 Requirements\n* **OS:** Windows 10 / 11 (x64)\n* **Runtime:** [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)\n\n---\n\n### 📥 Download\nGrab the latest standalone `.exe` from the attachments or releases channel below:\n\n![Attached Image](assets/suo-installer_1571421514585219093.png)\n\n---\n\n[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1571430587737051206.exe)\n"
+    "content": "\n# SUO Installer\n\n# 🎮 SUO Installer — Official Release\n\nA modernized, standalone desktop installer and manager featuring a clean dark UI, automated system diagnostics, and one-click maintenance.\n\n---\n\n### ✨ Key Features\n* 🔍 **Smart Client Detection** — Automatically detects your installation path and client process state.\n* ⚡ **One-Click Installation Modes**:\n  * `Overwrite Install` — Update existing files in place while preserving custom folders.\n  * `Clean Install` — Complete reset and fresh setup.\n  * `Remove / Uninstall` — Clean removal of all tool components.\n* 🛡️ **System Pre-Flight Checks** — Live indicators for network connectivity and Windows Defender / SAC protection layers.\n* 📦 **Auto-Fetch Releases** — Direct sync with the latest build payloads and release tags.\n* 📜 **Integrated Activity Console** — Real-time progress tracking, streaming downloads, and diagnostics.\n\n---\n\n### 📋 Requirements\n* **OS:** Windows 10 / 11 (x64)\n* **Runtime:** [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)\n\n---\n\n### 📥 Download\nGrab the latest standalone `.exe` from the attachments or releases channel below:\n\n![Attached Image](assets/suo-installer_1571421514585219093.png)\n\n---\n\n• Add persist Task Kill for SUO leftover\n• Rename \"Remove\" to \"Uninstall\" button\n\n[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1585324844432498848.exe)\n"
   },
   {
     "id": "emulator",
@@ -247,51 +291,5 @@
     "version": "1.0",
     "date": "2026-11-05",
     "content": "\n# Football Manager 27 - 4530370\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "forever-winter-2828860",
-    "appId": 2828860,
-    "title": "FOREVER WINTER -  2828860",
-    "game": "FOREVER WINTER",
-    "desc": "Before proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.",
-    "tags": [
-      "online"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-30",
-    "content": "\n# FOREVER WINTER -  2828860\n\nBefore proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.\n\nGame version downgraded to 0.158528\ndate 3 August 2026 – 18:36:38 UTC    \n\n1. Redownload from server\n2. let the game update\n3. click Online Patch\n4. run the game, it will open freetp.org, close it\n5. it will then open epic games store login\n6. login, then back to your game, wait for it connect. have fun.\n\nTBH. this is not yet tested online with friends. This fix i combine for steam + epic.\n"
-  },
-  {
-    "id": "phantom-blade-zero-4115450",
-    "appId": 4115450,
-    "title": "Phantom Blade Zero - 4115450",
-    "game": "Phantom Blade Zero",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Phantom Blade Zero - 4115450\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n## If got same problems\n\n1. Open **Steam** and go to **Library**.\n2. Right-click from game , and choose **Properties**.\n3. From tab **General**, find **Launch Options** and enter cmd ``-dx11``\n\nTutorial: <https://vt.tiktok.com/ZSgcb8h28>\n\n*If still happen, **restart pc**\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360000811028.png)\n\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360487485582.webp)\n\n---\n\n### ⚠️ Still Getting Errors After Adding & Restarting?\n\nFollow these troubleshooting steps in order:\n\n> **1️⃣ Verify Game File Integrity**\n> * Open **Steam** > Right-click the game > **Properties** > **Installed Files** > **Verify integrity of game files**\n>\n> **2️⃣ Re-apply the Hypervisor Bypass**\n> * Run the bypass tool again to re-patch\n>\n> **3️⃣ Launch Directly from the Game Directory**\n> * Navigate to your game installation folder\n> * Right-click `hvpnp.bat` > **Run as administrator** 🛡️\n\n---\n\n# Save Game issue?\n\nWhat did work was the method mentioned by @gokugog, but it needs a bit more clarification on the directory structure. Here is the exact step-by-step that restored my progress:\n\n# 1️⃣ . Navigate to the root save folder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\nBack up and remove the root save: Find PBZSaveGame.sav in this folder, back it up to your desktop (or another safe folder), and delete it from the original location.\n\n# 2️⃣ . Locate your actual game progress:\nGo inside the Steam ID subfolder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\[YourSteamID]\\\n\n# 3️⃣ . Copy your active save:\nInside this folder is your regularly updated PBZSaveGame.sav. Copy it.\n\n# 4️⃣ . Paste it into the main save folder:\nDrop that copy back into C:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames (the parent directory from Step 1).\n\nOnce I launched the game after doing this, my regular save loaded up immediately.\nNote: Not entirely sure yet whether the game will automatically update this file or if we have to repeat the copy/paste process after every session.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n## Launch Option:\n1) Play from steam (Win11)\n2) Play from **Game folder** ```\\SteamLibrary\\steamapps\\common\\PBZ\\platform\\steam\\PBZ.exe```\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
-  },
-  {
-    "id": "planet-zoo-2-3219030",
-    "appId": 3219030,
-    "title": "Planet Zoo 2 - 3219030",
-    "game": "Planet Zoo 2",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Planet Zoo 2 - 3219030\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
   }
 ]

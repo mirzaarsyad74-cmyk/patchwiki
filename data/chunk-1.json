@@ -1,5 +1,51 @@
 [
   {
+    "id": "forever-winter-2828860",
+    "appId": 2828860,
+    "title": "FOREVER WINTER -  2828860",
+    "game": "FOREVER WINTER",
+    "desc": "Before proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.",
+    "tags": [
+      "online"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-30",
+    "content": "\n# FOREVER WINTER -  2828860\n\nBefore proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.\n\nGame version downgraded to 0.158528\ndate 3 August 2026 – 18:36:38 UTC    \n\n1. Redownload from server\n2. let the game update\n3. click Online Patch\n4. run the game, it will open freetp.org, close it\n5. it will then open epic games store login\n6. login, then back to your game, wait for it connect. have fun.\n\nTBH. this is not yet tested online with friends. This fix i combine for steam + epic.\n"
+  },
+  {
+    "id": "phantom-blade-zero-4115450",
+    "appId": 4115450,
+    "title": "Phantom Blade Zero - 4115450",
+    "game": "Phantom Blade Zero",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-29",
+    "content": "\n# Phantom Blade Zero - 4115450\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n## If got same problems\n\n1. Open **Steam** and go to **Library**.\n2. Right-click from game , and choose **Properties**.\n3. From tab **General**, find **Launch Options** and enter cmd ``-dx11``\n\nTutorial: <https://vt.tiktok.com/ZSgcb8h28>\n\n*If still happen, **restart pc**\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360000811028.png)\n\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360487485582.webp)\n\n---\n\n### ⚠️ Still Getting Errors After Adding & Restarting?\n\nFollow these troubleshooting steps in order:\n\n> **1️⃣ Verify Game File Integrity**\n> * Open **Steam** > Right-click the game > **Properties** > **Installed Files** > **Verify integrity of game files**\n>\n> **2️⃣ Re-apply the Hypervisor Bypass**\n> * Run the bypass tool again to re-patch\n>\n> **3️⃣ Launch Directly from the Game Directory**\n> * Navigate to your game installation folder\n> * Right-click `hvpnp.bat` > **Run as administrator** 🛡️\n\n---\n\n# Save Game issue?\n\nWhat did work was the method mentioned by @gokugog, but it needs a bit more clarification on the directory structure. Here is the exact step-by-step that restored my progress:\n\n# 1️⃣ . Navigate to the root save folder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\nBack up and remove the root save: Find PBZSaveGame.sav in this folder, back it up to your desktop (or another safe folder), and delete it from the original location.\n\n# 2️⃣ . Locate your actual game progress:\nGo inside the Steam ID subfolder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\[YourSteamID]\\\n\n# 3️⃣ . Copy your active save:\nInside this folder is your regularly updated PBZSaveGame.sav. Copy it.\n\n# 4️⃣ . Paste it into the main save folder:\nDrop that copy back into C:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames (the parent directory from Step 1).\n\nOnce I launched the game after doing this, my regular save loaded up immediately.\nNote: Not entirely sure yet whether the game will automatically update this file or if we have to repeat the copy/paste process after every session.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n## Launch Option:\n1) Play from steam (Win11)\n2) Play from **Game folder** ```\\SteamLibrary\\steamapps\\common\\PBZ\\platform\\steam\\PBZ.exe```\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
+  },
+  {
+    "id": "planet-zoo-2-3219030",
+    "appId": 3219030,
+    "title": "Planet Zoo 2 - 3219030",
+    "game": "Planet Zoo 2",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-29",
+    "content": "\n# Planet Zoo 2 - 3219030\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
     "id": "star-wars-galactic-racer-4078430",
     "appId": 4078430,
     "title": "STAR WARS: Galactic Racer - 4078430",
@@ -61,7 +107,7 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-10-25",
-    "content": "\n# FINAL FANTASY RESONANCE - 3259780\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+    "content": "\n# FINAL FANTASY RESONANCE - 3259780\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
   },
   {
     "id": "need-for-speed-payback-1262580",
@@ -133,7 +179,7 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-10-20",
-    "content": "\n# HV tools - Legacy\n\n# ⚡ HV Bypass Tool `v1.7.5`\n\n> **Lightweight, portable Windows utility for Hypervisor, VBS & HVCI management.**\n*Single-file native `.exe` (`2.2 MB`) • Zero installation • Modern Dark UI*\n\n---\n\n### 🛡️ What is HV Bypass Tool?\nA specialized system utility designed to safely inspect, toggle, and configure Windows Virtualization-Based Security (**VBS**), Hypervisor-Protected Code Integrity (**HVCI**), and Test Signing modes—featuring automated bootloader sanitation to prevent boot recovery loops.\n\n---\n\n### ⚙️ Core Functions & Features\n\n- **⚡ 1-Click Auto Setup (`Enter`)**\n  Automated setup pipeline: automatically generates a restore snapshot, tunes kernel isolation parameters, and safely disengages VBS/HVCI without causing Windows Hello PIN lockouts.\n\n- **🔄 Safe Revert to Defaults (`R`)**\n  Instantly restores stock Windows security parameters for **Valorant / Vanguard / FACEIT**. Purges stale BCD redirects so your PC never gets trapped in recovery loops (`0xc0000189`).\n\n- **💻 Interactive Console (`V`)**\n  Launch the low-level `VBS.cmd` maintenance console directly from within the app.\n\n- **📊 Live Ring-0 & Hardware Telemetry**\n  Real-time audit of your CPU virtualization (`VT-x / AMD-V`), Secure Boot state, DSE bypass, Test Signing, and HVCI memory isolation.\n\n- **🚀 Direct BIOS / UEFI Reboot**\n  1-click restart directly into motherboard UEFI/BIOS firmware without spamming keyboard keys.\n\n- **💾 System Restore Point Guard**\n  Create immediate native Windows System Restore snapshots before applying modifications.\n\n- **🔄 Built-In Hot-Swap Auto-Updater**\n  Verifies releases against the repository and self-updates in seconds with zero manual downloads.\n\n---\n\n### ⌨️ Quick Hotkeys\n- `Enter` ➔ Run 1-Click Auto Setup\n- `R` ➔ Safe Revert to Stock Settings\n- `V` ➔ Open Interactive VBS Script\n\n---\n*Portable standalone executable • Run as Administrator • Windows 10/11 x64*\n\n---\n\n``bcdedit /import C:\\HV_BCD_Backup.bcd /clean`` Just in case need restore boot at Troubleshoot ➔ Advanced options ➔ Command Prompt\n\n---\n\n![Attached Image](assets/hv-tools-legacy_1563510338190573578.gif)\n\n---\n\nNEW Interface,How to use it\n\n![Attached Image](assets/hv-tools-legacy_1578462308986916944.gif)\n\n---\n\n[Download HVBypassTool.exe (2.5 MB)](assets/hv-tools-legacy_1578694909265969162.exe)\n\n---\n\n**📢 Future Update Notice**\n\nStarting from this version, updating is fully automatic:\n\n1. Click **`Check Update`** inside the app.\n2. The app will automatically download the new build.\n3. Old files will be replaced automatically.\n\nNo need to re-download manually or replace folders yourself! 🚀\n"
+    "content": "\n# HV tools - Legacy\n\n# ⚡ HV Bypass Tool `v1.7.5`\n\n> **Lightweight, portable Windows utility for Hypervisor, VBS & HVCI management.**\n*Single-file native `.exe` (`2.2 MB`) • Zero installation • Modern Dark UI*\n\n---\n\n### 🛡️ What is HV Bypass Tool?\nA specialized system utility designed to safely inspect, toggle, and configure Windows Virtualization-Based Security (**VBS**), Hypervisor-Protected Code Integrity (**HVCI**), and Test Signing modes—featuring automated bootloader sanitation to prevent boot recovery loops.\n\n---\n\n### ⚙️ Core Functions & Features\n\n- **⚡ 1-Click Auto Setup (`Enter`)**\n  Automated setup pipeline: automatically generates a restore snapshot, tunes kernel isolation parameters, and safely disengages VBS/HVCI without causing Windows Hello PIN lockouts.\n\n- **🔄 Safe Revert to Defaults (`R`)**\n  Instantly restores stock Windows security parameters for **Valorant / Vanguard / FACEIT**. Purges stale BCD redirects so your PC never gets trapped in recovery loops (`0xc0000189`).\n\n- **💻 Interactive Console (`V`)**\n  Launch the low-level `VBS.cmd` maintenance console directly from within the app.\n\n- **📊 Live Ring-0 & Hardware Telemetry**\n  Real-time audit of your CPU virtualization (`VT-x / AMD-V`), Secure Boot state, DSE bypass, Test Signing, and HVCI memory isolation.\n\n- **🚀 Direct BIOS / UEFI Reboot**\n  1-click restart directly into motherboard UEFI/BIOS firmware without spamming keyboard keys.\n\n- **💾 System Restore Point Guard**\n  Create immediate native Windows System Restore snapshots before applying modifications.\n\n- **🔄 Built-In Hot-Swap Auto-Updater**\n  Verifies releases against the repository and self-updates in seconds with zero manual downloads.\n\n---\n\n### ⌨️ Quick Hotkeys\n- `Enter` ➔ Run 1-Click Auto Setup\n- `R` ➔ Safe Revert to Stock Settings\n- `V` ➔ Open Interactive VBS Script\n\n---\n*Portable standalone executable • Run as Administrator • Windows 10/11 x64*\n\n---\n\n``bcdedit /import C:\\HV_BCD_Backup.bcd /clean`` Just in case need restore boot at Troubleshoot ➔ Advanced options ➔ Command Prompt\n\n---\n\n![Attached Image](assets/hv-tools-legacy_1563510338190573578.gif)\n\n---\n\nNEW Interface,How to use it\n\n![Attached Image](assets/hv-tools-legacy_1578462308986916944.gif)\n\n---\n\n[Download HVBypassTool.exe (2.5 MB)](assets/hv-tools-legacy_1578694909265969162.exe)\n\n---\n\n**📢 Future Update Notice**\n\nStarting from this version, updating is fully automatic:\n\n1. Click **`Check Update`** inside the app.\n2. The app will automatically download the new build.\n3. Old files will be replaced automatically.\n\nNo need to re-download manually or replace folders yourself! 🚀\n\n---\n\nHow To Find One Click Setup\n\n![Attached Image](assets/hv-tools-legacy_1580140618775134281.gif)\n"
   },
   {
     "id": "anydesk-toolkit",
@@ -208,6 +254,20 @@
     "content": "\n# DS4 auto setup\n\n....\n\n![Attached Image](assets/ds4-auto-setup_1560003476426072134.png)\n"
   },
   {
+    "id": "wand-pro-impulse-flingtrainer-nexus-downloader",
+    "appId": null,
+    "title": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
+    "game": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
+    "desc": "📢 Wand / WeMod Patcher — Repository & Update Notice",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-14",
+    "content": "\n# Wand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n## 📢 Wand / WeMod Patcher — Repository & Update Notice\n\nDue to a **DMCA notice**, I have decided to set the repository to **private** for the time being. \n\nThank you for your patience and continued support! Stay tuned for further updates\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\nWand Pro\n\n---\n\nWand Pro / Impulse\n\n---\n\n# How To Install Wand\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Click** ```1-click Auto patch```\n\n> ℹ️ *The system will automatically decide whether it needs to download the latest files or apply a patch.*\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581982323941965968.gif)\n\n---\n\n# How To Install Impulse\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Impulse```\n**5️⃣ Click** ```1-click Auto patch```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581984253410025502.gif)\n\n---\n\n# How To Install FlingTrainer\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Fling```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582006571368583208.gif)\n\n---\n\nWand Pro / Impulse / FlingTrainer\n\n---\n\n# How To Update Patches In Wand\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582008545056915509.gif)\n\n---\n\nGot this error? Make sure you install SUO before using it.\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582017495965900820.png)\n\n---\n\n## ⚔️ Wand / WeMod vs. Impulse — What's the Difference?\n\n### ⚡ Wand / WeMod (Patched)\n- Official Wand/WeMod desktop UI with **Pro unlocked**\n- Full **Interactive Maps** & **Highlights**\n- **Phone Remote Control** + **Live Session Timer** + **Ambient Poster Theme**\n- **In-App Gear Icon (`⚙`)** for update checks & 1-click re-patch\n- Native **`Alt+W`** overlay & hotkeys\n\n### 🚀 Impulse\n- **Ultra-lightweight** alternative Windows client for Wand/WeMod trainers\n- Uses your Wand/WeMod account/trainer service (no separate trainer database)\n- **Fast `Launch + Attach`** to any `.exe` or running game\n- Built-in **`Ctrl+Shift+O`** in-game overlay & **QR Phone Remote Control**\n- Best if you want low RAM/CPU usage without the heavy Electron UI\n\n---\n\nWand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n---\n\n# How To Install Nexus Downloader\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Nexus```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585190757021523968.gif)\n\n---\n\n# 🔑 How to Get Your Nexus Session\n\nFollow the steps below to grab your Nexus session cookie using the Cookie-Editor extension.\n\n### 📥 Step 1: Install the Extension\nInstall **Cookie-Editor** from the Chrome Web Store:\n<https://chromewebstore.google.com/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm>\n\n### 🌐 Step 2: Log In to Nexus\n1. Open Nexus in your browser and make sure you are **fully logged in**.\n2. Keep the Nexus tab open and active.\n\n### 🍪 Step 3: Copy the Session Cookie\n1. Click the **Cookie-Editor** icon in your browser toolbar *(you may need to click the puzzle piece icon 🧩 to find it)*.\n2. Use the search bar inside the extension or scroll to find your **session** cookie.\n3. Click on it to expand its details.\n4. Copy the text inside the **`Value`** box.\n\n---\n\n> ⚠️ **Important Security Reminder:**\n> Never share your session cookie publicly or paste it in public Discord channels. Anyone with this value can access your account\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585192544411586651.gif)\n\n---\n\nHow To download Using Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205171485548695.gif)\n\n---\n\nHow To Download Nexus Collection in Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205968424276029.gif)\n\n---\n\nV2.4.7\n\n[Download WandPro.exe (4.2 MB)](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585206902315556944.exe)\n"
+  },
+  {
     "id": "wand-pro",
     "appId": null,
     "title": "Wand Pro",
@@ -234,64 +294,5 @@
     "version": "1.0",
     "date": "2026-10-14",
     "content": "\n# Wand\n\n# 🪄 Wand / WeMod Auto-Updater & Tools\n\n• **Auto-Update:** Automatically downloads and updates Wand/WeMod to the latest version.\n• **Self-Healing:** Built-in auto-patch, reinstall, and repair capabilities.\n• **Custom UI:** Clean **Steam Theme** integration.\n• **Remote Ready:** Full support for **Wand Remote**.\n\n---\n\n> 💡 **Notice:** The Wand/WeMod patch is **100% free and open-source**. If you paid for this tool, you have been scammed!\n\n![Attached Image](assets/wand_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\n### 🚨 **Pro Subscription Notice Fix**\n\nIf you encounter this popup:\n> `\"You No Longer Pro\"`\n\n### 📋 **Summary: Patch vs. Crack**\n* **Patch:** Modifies specific files on your official app to bypass restrictions. Safe, but updates break it.\n* **Crack:** Replaces the entire app with a modified pirated version. Risky (potential malware) and harder to update.\n\n### 🛠️ **How to fix it:**\n1. Run your tools again.\n2. Click **Enhance**.\n3. Tick **Disable Update**.\n4. Click **Start**.\n\n> **Note:** This is a patch and not a cracked app. Any new software updates will require you to apply the patch again.\n\n---\n\n🚀 **Check out WandEnhancer — Open Source Wand / WeMod Companion Tool!**\n\nLooking to get more out of Wand? **WandEnhancer** is an open-source tool that adds remote mobile controls, unlocks pro features, and automates patching:\n\n👉 **GitHub:** <https://github.com/k1tbyte/Wand-Enhancer>\n\n**Key Features:**\n🔹 **Mobile / Web Remote Control:** Control cheats from your phone via local Wi-Fi & QR code\n🔹 **Pro Unlocked:** Full interactive controls and sliders unlocked client-side\n🔹 **1-Click Auto Patch:** Fast, reliable patching with backup and auto-repair\n🔹 **Update-Proof:** Auto-reapplies when the app updates\n🔹 **DevTools Enabled:** Press `F12` to inspect the UI\n🔹 **100% Free & Open-Source:** No shady installers, no paid keys, clean code\n\nDownload the latest release here:\n\n[Download WandEnhancer.exe (3.8 MB)](assets/wand_1560673704625573888.exe)\n"
-  },
-  {
-    "id": "wand-wemod-pro",
-    "appId": null,
-    "title": "Wand/Wemod Pro",
-    "game": "Wand/Wemod Pro",
-    "desc": "🪄 Wand / WeMod AutoUpdater & Tools",
-    "tags": [
-      "general"
-    ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
-    "version": "1.0",
-    "date": "2026-10-14",
-    "content": "\n# Wand/Wemod Pro\n\n# 🪄 Wand / WeMod Auto-Updater & Tools\n\n• **Auto-Update:** Automatically downloads and updates Wand/WeMod to the latest version.\n• **Self-Healing:** Built-in auto-patch, reinstall, and repair capabilities.\n• **Custom UI:** Clean **Steam Theme** integration.\n• **Remote Ready:** Full support for **Wand Remote**.\n\n---\n\n> 💡 **Notice:** The Wand/WeMod patch is **100% free and open-source**. If you paid for this tool, you have been scammed!\n"
-  },
-  {
-    "id": "star-wars-outlaws-2842040",
-    "appId": 2842040,
-    "title": "Star Wars Outlaws - 2842040",
-    "game": "Star Wars Outlaws",
-    "desc": "1. Make sure the game version is locked",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-10-12",
-    "content": "\n# Star Wars Outlaws - 2842040\n\n1. Make sure the game version is locked\n2. Click Bypass Game from Steam Unlock Onennabe Library \n3. Make sure antivirus is off\n4. run game from Steam Unlock, click PLAY, choose .exe\n5. choose Outlaws.exe\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430399602758.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430806712350.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220431217623051.png)\n"
-  },
-  {
-    "id": "general-knowledge",
-    "appId": null,
-    "title": "#General Knowledge",
-    "game": "General Knowledge",
-    "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
-    "tags": [
-      "online",
-      "bypass",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-10-11",
-    "content": "\n# #General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n\n# Error 54, 86, 6005432\nUse Steamless on the game, refer to the guide\nhttps://steamunlockonennabe.click/docs/library-tab/#steamless-remove-steam-drm\n\n---\n\n#General Knowledge\n"
-  },
-  {
-    "id": "general-knowledge",
-    "appId": null,
-    "title": "General Knowledge",
-    "game": "General Knowledge",
-    "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-10-11",
-    "content": "\n# General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n"
   }
 ]
