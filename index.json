@@ -1,5 +1,18 @@
 [
   {
+    "id": "tiktok-live-voice",
+    "appId": null,
+    "title": "TikTok Live Voice",
+    "game": "TikTok Live Voice",
+    "desc": "🎙️ TikTok Live Voice — Android APK (v1.6.7)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-24"
+  },
+  {
     "id": "suo-plugin",
     "appId": null,
     "title": "SUO PLUGIN",
@@ -27,7 +40,7 @@
   },
   {
     "id": "steamcloudmanager",
-    "appId": null,
+    "appId": 760,
     "title": "SteamCloudManager",
     "game": "SteamCloudManager",
     "desc": "New project to replace broken CloudRedirect",
