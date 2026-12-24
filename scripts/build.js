@@ -141,7 +141,11 @@ function extractAppId(fm, filename, title, game, body) {
   const mAppWord = fullText.match(/(?:appid|app\s*id|steam_appid)\s*[:=]?\s*(\d{3,9})\b/i);
   if (mAppWord) return parseInt(mAppWord[1], 10);
 
-  const mParen = fullText.match(/[\(\[]\s*(\d{3,9})\s*[\)\]]/);
+  // Leading AppID in filename or title (e.g. "1250410 Microsoft Flight Simulator (2020)")
+  const mLeading = (filename || '').match(/^\s*(\d{4,9})\b/) || (title || '').match(/^\s*(\d{4,9})\b/);
+  if (mLeading) return parseInt(mLeading[1], 10);
+
+  const mParen = fullText.match(/[\(\[]\s*(\d{5,9})\s*[\)\]]/);
   if (mParen) return parseInt(mParen[1], 10);
 
   const mDash = fullText.match(/[-:]\s*(\d{3,9})\b/);

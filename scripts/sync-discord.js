@@ -142,7 +142,10 @@ function extractAppId(filename, title, game, body) {
   if (mAppWord) return parseInt(mAppWord[1], 10);
 
   // 3. Parentheses or brackets: (1234560) or [1234560]
-  const mParen = fullText.match(/[\(\[]\s*(\d{3,9})\s*[\)\]]/);
+  const mLeading = (filename || '').match(/^\s*(\d{4,9})\b/) || (title || '').match(/^\s*(\d{4,9})\b/);
+  if (mLeading) return parseInt(mLeading[1], 10);
+
+  const mParen = fullText.match(/[\(\[]\s*(\d{5,9})\s*[\)\]]/);
   if (mParen) return parseInt(mParen[1], 10);
 
   // 4. Dash or colon suffix: - 1234560 or : 1234560
@@ -709,7 +712,7 @@ async function processTextChannel(channelId, channelInfo, authHeader, state) {
     const lastEdited = msg.edited_timestamp || msg.timestamp;
     const prev = state.syncedItems[msg.id];
 
-    const firstLine = msg.content.split('\n')[0].replace(/^[#*\s]+/, '').trim();
+    const firstLine = (msg.content || '').split('\n')[0].replace(/^[#*\s]+/, '').trim();
     const gameTitle = firstLine.slice(0, 80) || `Guide-${msg.id}`;
     const safeBase = sanitizeFilename(gameTitle);
     const slug = slugify(gameTitle);

@@ -9,7 +9,7 @@ on:
       force_overwrite:
         description: 'Force overwrite and re-download all guides'
         required: false
-        default: 'true'
+        default: 'false'
       channel_ids:
         description: 'Channel IDs to scrape (comma-separated, default is online-bypass-tutorial)'
         required: false
@@ -48,7 +48,7 @@ jobs:
           DISCORD_CHANNEL_IDS: ${{ inputs.channel_ids || '1498980524297818142' }}
           DISCORD_GUILD_ID: '333191744873299978'
           EXTRA_THREAD_IDS: ${{ inputs.extra_threads || '1512676091373031507' }}
-          OVERWRITE_ALL: ${{ inputs.force_overwrite || 'true' }}
+          OVERWRITE_ALL: ${{ inputs.force_overwrite || 'false' }}
         run: node scripts/sync-discord.js
 
       - name: Split Upload and Commit Changes
