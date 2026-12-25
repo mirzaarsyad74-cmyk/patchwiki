@@ -1,294 +1,283 @@
 [
   {
-    "id": "f1-25-3059520",
-    "appId": 3059520,
-    "title": "F1 25 - 3059520",
-    "game": "F1 25",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "id": "streets-of-rogue-512900",
+    "appId": 512900,
+    "title": "Streets of Rogue Online Fix",
+    "game": "Streets of Rogue",
+    "desc": "Streets of Rogue Online Fix",
     "tags": [
-      "bypass",
-      "crack",
-      "drm"
+      "online"
     ],
-    "author": "Ryunosuke",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-04",
-    "content": "\n# F1 25 - 3059520\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nF1 25 - 3059520\n"
+    "date": "2026-08-11",
+    "content": "\n# Streets of Rogue Online Fix\n\n# Streets of Rogue Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "grand-theft-auto-v-legacy-271590",
-    "appId": 271590,
-    "title": "Grand Theft Auto V Legacy - 271590",
-    "game": "Grand Theft Auto V Legacy",
-    "desc": "GTA V Online Private Server",
+    "id": "scum-513710",
+    "appId": 513710,
+    "title": "SCUM Online Fix",
+    "game": "SCUM",
+    "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
-      "drm"
+      "online"
     ],
-    "author": "Ryunosuke",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-04",
-    "content": "\n# Grand Theft Auto V Legacy - 271590\n\n# **GTA V Online Private Server**\n\nChoose properties, then under General, and type `-nobattleye` in the launch options\n"
+    "date": "2026-08-11",
+    "content": "\n# SCUM Online Fix\n\n# SCUM Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "prison-architect-233450",
-    "appId": 233450,
-    "title": "Prison Architect - 233450",
-    "game": "Prison Architect",
-    "desc": "Bypass for Prison Architect (online not possible for latest version)",
+    "id": "f1-2017-515220",
+    "appId": 515220,
+    "title": "F1 2017 Online Fix",
+    "game": "F1 2017",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# F1 2017 Online Fix\n\n# F1 2017 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "my-summer-car-516750",
+    "appId": 516750,
+    "title": "My Summer Car Online Fix",
+    "game": "My Summer Car",
+    "desc": "My Summer Car Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# My Summer Car Online Fix\n\n# My Summer Car Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "just-cause-4-517630",
+    "appId": 517630,
+    "title": "Just Cause 4 Bypass",
+    "game": "Just Cause 4",
+    "desc": "1. Download the game from Steam.",
     "tags": [
       "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-04",
-    "content": "\n# Prison Architect - 233450\n\nBypass for Prison Architect (online not possible for latest version)\n\n1. Apply Bypass\n2. Run game from folder\n3. Can use Onennabe Play button for .exe (as shown in picture)\n\n![Attached Image](assets/prison-architect-233450_1511931956953092248.png)\n\n---\n\n![Attached Image](assets/prison-architect-233450_1511932226990903306.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Just Cause 4 Bypass\n\n# Just Cause 4 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "007-first-light-lampu-pertama-3768760",
-    "appId": 3768760,
-    "title": "007 First Light (Lampu Pertama) - 3768760",
-    "game": "007 First Light (Lampu Pertama)",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
+    "id": "hypercharge-unboxed-523660",
+    "appId": 523660,
+    "title": "HYPERCHARGE: Unboxed Online Fix",
+    "game": "HYPERCHARGE: Unboxed",
+    "desc": "HYPERCHARGE: Unboxed Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# HYPERCHARGE: Unboxed Online Fix\n\n# HYPERCHARGE: Unboxed Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "satisfactory-526870",
+    "appId": 526870,
+    "title": "Satisfactory Online Fix",
+    "game": "Satisfactory",
+    "desc": "Satisfactory Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Satisfactory Online Fix\n\n# Satisfactory Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "dying-light-2-reloaded-edition-534380",
+    "appId": 534380,
+    "title": "Dying Light 2: Reloaded Edition Online Fix",
+    "game": "Dying Light 2: Reloaded Edition",
+    "desc": "Dying Light 2: Reloaded Edition Online Fix",
     "tags": [
       "bypass",
-      "drm"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-26",
-    "content": "\n# 007 First Light (Lampu Pertama) - 3768760\n\ngoodluck Mat Bond\n\n![Attached Image](assets/007-first-light-lampu-pertama-3768760_1508860156451094649.png)\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n\n---\n\nMake sure game already enables auto update\n ```SUO > Tools > Game Auto Update > smart apply/Enable update```\nhttps://steamunlockonennabe.click/docs/bypass-and-online-patch/#step-1-smart-apply-tools\n\n1) Add game from SUO\n2) Download game from steam\n3) play from steam\n\n---\n\n# **If you still use HV/bypass version previously,Is better to make clean install (uninstall>delete game folder>install)**\n"
+    "date": "2026-08-11",
+    "content": "\n# Dying Light 2: Reloaded Edition Online Fix\n\n# Dying Light 2: Reloaded Edition Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "2215200-lego-batman-legacy-of-the-dark-knight",
-    "appId": 2215200,
-    "title": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
-    "game": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
-    "desc": "1) Unlock game  install at right SSD /HDD depends on requirements",
+    "id": "soulcalibur-vi-544750",
+    "appId": 544750,
+    "title": "SOULCALIBUR VI Online Fix",
+    "game": "SOULCALIBUR VI",
+    "desc": "SOULCALIBUR VI Online Fix",
     "tags": [
-      "bypass",
-      "drm"
+      "online"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-24",
-    "content": "\n# 2215200- LEGO® Batman™: Legacy of the Dark Knight\n\n1) Unlock game - install at right SSD /HDD depends on requirements\n\n2) off antivirus ( bypass game will actually prepared windows exclusion) \n\n3) play from steam\n\n---\n\n2215200- LEGO® Batman™: Legacy of the Dark Knight\n\n---\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+    "date": "2026-08-11",
+    "content": "\n# SOULCALIBUR VI Online Fix\n\n# SOULCALIBUR VI Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "forza-horizon-6-2483190-release-date-19-05-2026",
-    "appId": 2483190,
-    "title": "Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)",
-    "game": "Forza Horizon 6",
-    "desc": "Press Win + R  steam://install/480",
+    "id": "left-4-dead-2-550",
+    "appId": 550,
+    "title": "Left 4 Dead 2 Online Fix",
+    "game": "Left 4 Dead 2",
+    "desc": "Left 4 Dead 2 Online Fix",
     "tags": [
-      "online",
-      "bypass",
-      "drm"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-17",
-    "content": "\n# Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)\n\nPress Win + R -> steam://install/480\nBypass Game, open Game folder and then run **Enable_Invites_FH6.bat**\nPlay the game and sign in to your Microsoft account.\n\n![Attached Image](assets/forza-horizon-6-2483190-release-date-19-05-2026_1505408943189397624.png)\n\n---\n\nFix for Invalid Gaming Service Detected\nhttps://www.youtube.com/watch?v=2ZguhQxFNkE\n\n---\n\nRun the game from steam\n\n---\n\n## One-Time Guide,After that **play game from steam**\n\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Press Win + R and type `steam://install/480` hit enter\n4) Update Xbox app at Microsoft store\n5) Unlock game update ```SUO > Tools > Game Auto Update > Click Open > Click Smart Apply```\n6) Download game from steam\n7) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online Patch```\n8) Open Game folder and then run **Enable_Invites_FH6.bat** as admin\n9) Play from steam and sign-in using Microsoft account\n\n---\n\n<a:8010sussy:1239135973674323998>\n\n---\n\n# INSTALL DS4WINDOWS HERE\n\nhttps://ds4-windows.com\n\n---\n\n3rd June 2026, Updated online patch, redo online patch for latest game update\n"
+    "date": "2026-08-11",
+    "content": "\n# Left 4 Dead 2 Online Fix\n\n# Left 4 Dead 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "blades-of-fire-2091020",
-    "appId": 2091020,
-    "title": "Blades Of Fire - 2091020",
-    "game": "Blades Of Fire",
-    "desc": "Added Bypass for latest game version. Play from Steam",
+    "id": "dark-souls-remastered-570940",
+    "appId": 570940,
+    "title": "DARK SOULS™: REMASTERED Online Fix",
+    "game": "DARK SOULS™: REMASTERED",
+    "desc": "DARK SOULS™: REMASTERED Online Fix",
     "tags": [
-      "bypass"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-16",
-    "content": "\n# Blades Of Fire - 2091020\n\nAdded Bypass for latest game version. Play from Steam\n"
+    "date": "2026-08-11",
+    "content": "\n# DARK SOULS™: REMASTERED Online Fix\n\n# DARK SOULS™: REMASTERED Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "appid-812140-assassins-creed-odyssey",
-    "appId": 812140,
-    "title": "AppID : 812140 (Assassins Creed Odyssey)",
-    "game": "AppID (Assassins Creed Odyssey)",
-    "desc": "3. click !RUNTHIS from inside game folder",
+    "id": "golf-it-571740",
+    "appId": 571740,
+    "title": "Golf It! Online Fix",
+    "game": "Golf It!",
+    "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
-      "bypass"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-11",
-    "content": "\n# AppID : 812140 (Assassins Creed Odyssey)\n\nAssassin's Creed Odyssey\n\n1. Bypass Game\n2. Open game folder \n3. click !RUN_THIS from inside game folder\n4. wait for 2GB download, if download is slow, on WARP and try again.\n5. Total parts is 22 parts of .rar file.\n\nRUN GAME FROM STEAM after complete\n\n![Attached Image](assets/appid-812140-assassins-creed-odyssey_1503426079912886272.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Golf It! Online Fix\n\n# Golf It! Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "split-fiction-co-op",
-    "appId": null,
-    "title": "SPLIT FICTION CO-OP",
-    "game": "SPLIT FICTION CO-OP",
-    "desc": "Bypass Game after download",
-    "tags": [
-      "online",
-      "bypass",
-      "coop"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-10",
-    "content": "\n# SPLIT FICTION CO-OP\n\n# SPLIT FICTION ONLINE CO-OP\n- Bypass Game after download\n- Now go to Split Fiction Steam store page\n- Add Friend's Pass to your Library (Ignore the error)\n- Run the game through Steam\n- Host Steam game and invite your friend\n\n![Attached Image](assets/split-fiction-co-op_1502954283832971284.png)\n"
-  },
-  {
-    "id": "bus-bound-2095420",
-    "appId": 2095420,
-    "title": "Bus Bound - 2095420",
-    "game": "Bus Bound",
-    "desc": "Tutorial and guide for Bus Bound.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Bus Bound - 2095420\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
-    "id": "gamble-with-your-friends-3892270",
-    "appId": 3892270,
-    "title": "Gamble With Your Friends - 3892270",
-    "game": "Gamble With Your Friends",
-    "desc": "Tutorial and guide for Gamble With Your Friends.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Gamble With Your Friends - 3892270\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
-    "id": "rest-area-simulator-3732960",
-    "appId": 3732960,
-    "title": "Rest Area Simulator - 3732960",
-    "game": "Rest Area Simulator",
-    "desc": "Tutorial and guide for Rest Area Simulator.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Rest Area Simulator - 3732960\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
-    "id": "1222700-a-way-out-bypass",
-    "appId": 1222700,
-    "title": "1222700 A WAY OUT BYPASS",
-    "game": "A WAY OUT",
-    "desc": "or Play using https://parsec.app/",
-    "tags": [
-      "bypass",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 1222700 A WAY OUT BYPASS\n\nor Play using https://parsec.app/\n\n---\n\n## **​Launch the Game**:\n```\\SteamLibrary\\steamapps\\common\\AWayOut\\Haze1\\Binaries\\Win64```\n​Double-click `AWayOut.exe` inside game folder to start the game\n\n## Skip this if Offline/SP\nInstall the Steam Demo:\n1) Open your games installation folder\n2) ​Double-click the `install_game.bat` file\n\nNote: This adds the \"Blastzone 2 Demo\" to your Steam account, which is required to trick Steam into allowing Remote Play.\n​Navigate to the Game\n\n## ​Invite Your Friend:\n1) ​Select the Play Local option in the main menu\n2) ​Open the Steam Overlay by pressing SHIFT + TAB\n3) ​Right-click your friend's name in your friends list and select Remote Play Together to invite them\n"
-  },
-  {
-    "id": "1659040-hitman-world-of-assassination",
-    "appId": 1659040,
-    "title": "1659040 HITMAN WORLD OF ASSASSINATION",
-    "game": "HITMAN WORLD OF ASSASSINATION",
-    "desc": "3. The official launcher will pop up",
+    "id": "assassin-s-creed-origins-582160",
+    "appId": 582160,
+    "title": "Assassin's Creed Origins Bypass",
+    "game": "Assassin's Creed Origins",
+    "desc": "Assassin's Creed Origins Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 1659040 HITMAN WORLD OF ASSASSINATION\n\nGEGE\n\n---\n\n1. Bypass Game\n2. Play from Steam\n3. The official launcher will pop up\n4. Play as usual, everything already set up by Bypass\n"
+    "date": "2026-08-11",
+    "content": "\n# Assassin's Creed Origins Bypass\n\n# Assassin's Creed Origins Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "1702010-sengoku-dynasty",
-    "appId": 1702010,
-    "title": "1702010 SENGOKU DYNASTY",
-    "game": "SENGOKU DYNASTY",
-    "desc": "Tutorial and guide for SENGOKU DYNASTY.",
+    "id": "derail-valley-588030",
+    "appId": 588030,
+    "title": "Derail Valley Online Fix",
+    "game": "Derail Valley",
+    "desc": "Derail Valley Online Fix",
     "tags": [
-      "general"
+      "online"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 1702010 SENGOKU DYNASTY\n\n\n"
+    "date": "2026-08-11",
+    "content": "\n# Derail Valley Online Fix\n\n# Derail Valley Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "243470-watch-dogs",
-    "appId": 243470,
-    "title": "243470 WATCH DOGS",
-    "game": "WATCH DOGS",
-    "desc": "Tutorial and guide for WATCH DOGS.",
+    "id": "attack-on-titan-2-a-o-t-2-601050",
+    "appId": 601050,
+    "title": "Attack on Titan 2 - A.O.T.2 Online Fix",
+    "game": "Attack on Titan 2 - A.O.T.2",
+    "desc": "Attack on Titan 2 - A.O.T.2 Online Fix",
     "tags": [
-      "general"
+      "online"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 243470 WATCH DOGS\n\n\n"
+    "date": "2026-08-11",
+    "content": "\n# Attack on Titan 2 - A.O.T.2 Online Fix\n\n# Attack on Titan 2 - A.O.T.2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "311210-cod-black-ops-3-online-bypass",
-    "appId": 311210,
-    "title": "311210 COD BLACK OPS 3 ONLINE BYPASS",
-    "game": "COD BLACK OPS 3",
-    "desc": "311210 COD BLACK OPS 3 ONLINE BYPASS",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 311210 COD BLACK OPS 3 ONLINE BYPASS\n\n311210 COD BLACK OPS 3 ONLINE BYPASS\n"
-  },
-  {
-    "id": "939960-far-cry-new-dawn-bypass",
-    "appId": 939960,
-    "title": "939960 FAR CRY NEW DAWN BYPASS",
-    "game": "FAR CRY NEW DAWN",
-    "desc": "Screen might flicker few times. Just press Alt+Tab to the game mulitple times.",
+    "id": "devil-may-cry-5-601150",
+    "appId": 601150,
+    "title": "Devil May Cry 5 Bypass",
+    "game": "Devil May Cry 5",
+    "desc": "Devil May Cry 5 Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 939960 FAR CRY NEW DAWN BYPASS\n\nPATCH USING BHSPT\n\n*Run game through Steam \n\n*Screen might flicker few times. Just press Alt+Tab to the game mulitple times.\n"
+    "date": "2026-08-11",
+    "content": "\n# Devil May Cry 5 Bypass\n\n# Devil May Cry 5 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "1114150-carx-street-bypass-update-1-10-1",
-    "appId": 1114150,
-    "title": "1114150 CARX STREET BYPASS UPDATE 1.10.1",
-    "game": "CARX STREET",
-    "desc": "After patching, open game folder and run the game from CarX Street.exe",
+    "id": "barotrauma-602960",
+    "appId": 602960,
+    "title": "Barotrauma Online Fix",
+    "game": "Barotrauma",
+    "desc": "Barotrauma Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Barotrauma Online Fix\n\n# Barotrauma Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "hobo-tough-life-632300",
+    "appId": 632300,
+    "title": "Hobo: Tough Life Online Fix",
+    "game": "Hobo: Tough Life",
+    "desc": "Hobo: Tough Life Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Hobo: Tough Life Online Fix\n\n# Hobo: Tough Life Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "the-crew-2-646910",
+    "appId": 646910,
+    "title": "The Crew 2 Bypass",
+    "game": "The Crew 2",
+    "desc": "1. Download the game from Steam.",
     "tags": [
       "bypass"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 1114150 CARX STREET BYPASS UPDATE 1.10.1\n\n-After patching, open game folder and run the game from CarX Street.exe\n"
+    "date": "2026-08-11",
+    "content": "\n# The Crew 2 Bypass\n\n# The Crew 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "1134570-f1-2021-bypass-denuv",
-    "appId": 1134570,
-    "title": "1134570 F1 2021 BYPASS DENUV",
-    "game": "F1 2021 DENUV",
-    "desc": "Tutorial and guide for F1 2021 DENUV.",
+    "id": "raft-648800",
+    "appId": 648800,
+    "title": "Raft Online Fix",
+    "game": "Raft",
+    "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
-      "bypass"
+      "online"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 1134570 F1 2021 BYPASS DENUV\n\nrun game from steam\n"
+    "date": "2026-08-11",
+    "content": "\n# Raft Online Fix\n\n# Raft Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

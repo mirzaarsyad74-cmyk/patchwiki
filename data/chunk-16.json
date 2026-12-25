@@ -1,233 +1,93 @@
 [
   {
-    "id": "soulmask-2646460",
-    "appId": 2646460,
-    "title": "Soulmask Online Fix",
-    "game": "Soulmask",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Soulmask Online Fix\n\n# Soulmask Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "icbm-escalation-2647680",
-    "appId": 2647680,
-    "title": "ICBM: Escalation Online Fix",
-    "game": "ICBM: Escalation",
-    "desc": "ICBM: Escalation Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# ICBM: Escalation Online Fix\n\n# ICBM: Escalation Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "grounded-2-2661300",
-    "appId": 2661300,
-    "title": "Grounded 2 Online Fix",
-    "game": "Grounded 2",
-    "desc": "Grounded 2 Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Grounded 2 Online Fix\n\n# Grounded 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "supermarket-simulator-2670630",
-    "appId": 2670630,
-    "title": "Supermarket Simulator Online Fix",
-    "game": "Supermarket Simulator",
-    "desc": "Supermarket Simulator Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Supermarket Simulator Online Fix\n\n# Supermarket Simulator Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "outbound-2681030",
-    "appId": 2681030,
-    "title": "Outbound Online Fix",
-    "game": "Outbound",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Outbound Online Fix\n\n# Outbound Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "ale-tale-tavern-2683150",
-    "appId": 2683150,
-    "title": "Ale & Tale Tavern Online Fix",
-    "game": "Ale & Tale Tavern",
-    "desc": "Ale & Tale Tavern Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Ale & Tale Tavern Online Fix\n\n# Ale & Tale Tavern Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "voyagers-of-nera-2686630",
-    "appId": 2686630,
-    "title": "Voyagers of Nera Online Fix",
-    "game": "Voyagers of Nera",
-    "desc": "Voyagers of Nera Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Voyagers of Nera Online Fix\n\n# Voyagers of Nera Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "godbreakers-2687400",
-    "appId": 2687400,
-    "title": "GODBREAKERS Online Fix",
-    "game": "GODBREAKERS",
-    "desc": "GODBREAKERS Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# GODBREAKERS Online Fix\n\n# GODBREAKERS Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "gladio-mori-2689120",
-    "appId": 2689120,
-    "title": "Gladio Mori Online Fix",
-    "game": "Gladio Mori",
-    "desc": "Gladio Mori Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Gladio Mori Online Fix\n\n# Gladio Mori Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "contractville-2698780",
-    "appId": 2698780,
-    "title": "ContractVille Online Fix",
-    "game": "ContractVille",
-    "desc": "ContractVille Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# ContractVille Online Fix\n\n# ContractVille Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "rooftops-alleys-the-parkour-game-2703850",
-    "appId": 2703850,
-    "title": "Rooftops & Alleys: The Parkour Game Online Fix",
-    "game": "Rooftops & Alleys: The Parkour Game",
-    "desc": "Rooftops & Alleys: The Parkour Game Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Rooftops & Alleys: The Parkour Game Online Fix\n\n# Rooftops & Alleys: The Parkour Game Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "american-truck-simulator-270880",
-    "appId": 270880,
-    "title": "American Truck Simulator Online Fix",
-    "game": "American Truck Simulator",
-    "desc": "American Truck Simulator Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# American Truck Simulator Online Fix\n\n# American Truck Simulator Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "kalpa-cosmic-symphony-2717010",
-    "appId": 2717010,
-    "title": "KALPA: Cosmic Symphony Bypass",
-    "game": "KALPA: Cosmic Symphony",
-    "desc": "KALPA: Cosmic Symphony Bypass",
+    "id": "assassin-s-creed-iii-208480",
+    "appId": 208480,
+    "title": "Assassin's Creed® III Bypass",
+    "game": "Assassin's Creed® III",
+    "desc": "Assassin's Creed® III Bypass",
     "tags": [
       "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# KALPA: Cosmic Symphony Bypass\n\n# KALPA: Cosmic Symphony Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+    "content": "\n# Assassin's Creed® III Bypass\n\n# Assassin's Creed® III Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "samurai-warriors-4-dx-2719200",
-    "appId": 2719200,
-    "title": "SAMURAI WARRIORS 4 DX Online Fix",
-    "game": "SAMURAI WARRIORS 4 DX",
-    "desc": "SAMURAI WARRIORS 4 DX Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# SAMURAI WARRIORS 4 DX Online Fix\n\n# SAMURAI WARRIORS 4 DX Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "stellaris-nexus-playtest-2723680",
-    "appId": 2723680,
-    "title": "Stellaris Nexus Playtest Bypass",
-    "game": "Stellaris Nexus Playtest",
-    "desc": "Stellaris Nexus Playtest Bypass",
+    "id": "alpha-response-2089250",
+    "appId": 2089250,
+    "title": "Alpha Response Bypass",
+    "game": "Alpha Response",
+    "desc": "Alpha Response Bypass",
     "tags": [
       "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# Stellaris Nexus Playtest Bypass\n\n# Stellaris Nexus Playtest Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+    "content": "\n# Alpha Response Bypass\n\n# Alpha Response Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "naruto-shippuden-ultimate-ninja-storm-revolution-272510",
-    "appId": 272510,
-    "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution Online Fix",
-    "game": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution",
-    "desc": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution Online Fix",
+    "id": "street-fighter-x-tekken-209120",
+    "appId": 209120,
+    "title": "Street Fighter X Tekken Bypass",
+    "game": "Street Fighter X Tekken",
+    "desc": "Street Fighter X Tekken Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Street Fighter X Tekken Bypass\n\n# Street Fighter X Tekken Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "kithack-model-club-2107090",
+    "appId": 2107090,
+    "title": "KitHack Model Club Online Fix",
+    "game": "KitHack Model Club",
+    "desc": "KitHack Model Club Online Fix",
     "tags": [
       "online"
     ],
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution Online Fix\n\n# NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# KitHack Model Club Online Fix\n\n# KitHack Model Club Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "prisoners-2725200",
-    "appId": 2725200,
-    "title": "Prisoners Online Fix",
-    "game": "Prisoners",
+    "id": "touge-shakai-2113900",
+    "appId": 2113900,
+    "title": "Touge Shakai Online Fix",
+    "game": "Touge Shakai",
+    "desc": "Touge Shakai Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Touge Shakai Online Fix\n\n# Touge Shakai Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "project-unknown-2115390",
+    "appId": 2115390,
+    "title": "Project Unknown Online Fix",
+    "game": "Project Unknown",
+    "desc": "Project Unknown Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Project Unknown Online Fix\n\n# Project Unknown Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "misery-2119830",
+    "appId": 2119830,
+    "title": "MISERY Online Fix",
+    "game": "MISERY",
     "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
       "online"
@@ -235,41 +95,69 @@
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# Prisoners Online Fix\n\n# Prisoners Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# MISERY Online Fix\n\n# MISERY Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "everybody-s-golf-hot-shots-2730810",
-    "appId": 2730810,
-    "title": "EVERYBODY'S GOLF HOT SHOTS Online Fix",
-    "game": "EVERYBODY'S GOLF HOT SHOTS",
-    "desc": "EVERYBODY'S GOLF HOT SHOTS Online Fix",
+    "id": "sonic-all-stars-racing-transformed-collection-212480",
+    "appId": 212480,
+    "title": "Sonic & All-Stars Racing Transformed Collection Online Fix",
+    "game": "Sonic & All-Stars Racing Transformed Collection",
+    "desc": "Sonic & All-Stars Racing Transformed Collection Online Fix",
     "tags": [
       "online"
     ],
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# EVERYBODY'S GOLF HOT SHOTS Online Fix\n\n# EVERYBODY'S GOLF HOT SHOTS Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# Sonic & All-Stars Racing Transformed Collection Online Fix\n\n# Sonic & All-Stars Racing Transformed Collection Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "crime-simulator-2737070",
-    "appId": 2737070,
-    "title": "Crime Simulator Online Fix",
-    "game": "Crime Simulator",
-    "desc": "Crime Simulator Online Fix",
+    "id": "the-amazing-spider-man-212580",
+    "appId": 212580,
+    "title": "The Amazing Spider-Man Bypass",
+    "game": "The Amazing Spider-Man",
+    "desc": "The Amazing Spider-Man Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# The Amazing Spider-Man Bypass\n\n# The Amazing Spider-Man Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "tom-clancy-s-ghost-recon-future-soldier-212630",
+    "appId": 212630,
+    "title": "Tom Clancy's Ghost Recon Future Soldier Bypass",
+    "game": "Tom Clancy's Ghost Recon Future Soldier",
+    "desc": "Tom Clancy's Ghost Recon Future Soldier Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Tom Clancy's Ghost Recon Future Soldier Bypass\n\n# Tom Clancy's Ghost Recon Future Soldier Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "backrooms-escape-together-2141730",
+    "appId": 2141730,
+    "title": "Backrooms: Escape Together Online Fix",
+    "game": "Backrooms: Escape Together",
+    "desc": "Backrooms: Escape Together Online Fix",
     "tags": [
       "online"
     ],
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# Crime Simulator Online Fix\n\n# Crime Simulator Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# Backrooms: Escape Together Online Fix\n\n# Backrooms: Escape Together Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "granvir-2743460",
-    "appId": 2743460,
-    "title": "Granvir Online Fix",
-    "game": "Granvir",
+    "id": "taora-2165470",
+    "appId": 2165470,
+    "title": "Taora Online Fix",
+    "game": "Taora",
     "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
       "online"
@@ -277,6 +165,118 @@
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# Granvir Online Fix\n\n# Granvir Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# Taora Online Fix\n\n# Taora Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "forgotten-seas-2168260",
+    "appId": 2168260,
+    "title": "Forgotten Seas Bypass",
+    "game": "Forgotten Seas",
+    "desc": "Forgotten Seas Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Forgotten Seas Bypass\n\n# Forgotten Seas Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "resident-evil-5-21690",
+    "appId": 21690,
+    "title": "Resident Evil 5 Bypass",
+    "game": "Resident Evil 5",
+    "desc": "Resident Evil 5 Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Resident Evil 5 Bypass\n\n# Resident Evil 5 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "worms-armageddon-217200",
+    "appId": 217200,
+    "title": "Worms Armageddon Online Fix",
+    "game": "Worms Armageddon",
+    "desc": "Worms Armageddon Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Worms Armageddon Online Fix\n\n# Worms Armageddon Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "warhammer-40-000-space-marine-2-2183900",
+    "appId": 2183900,
+    "title": "Warhammer 40,000: Space Marine 2 Bypass",
+    "game": "Warhammer 40,000: Space Marine 2",
+    "desc": "Warhammer 40,000: Space Marine 2 Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Warhammer 40,000: Space Marine 2 Bypass\n\n# Warhammer 40,000: Space Marine 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "contain-2186700",
+    "appId": 2186700,
+    "title": "Contain Online Fix",
+    "game": "Contain",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Contain Online Fix\n\n# Contain Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "the-black-pool-2189670",
+    "appId": 2189670,
+    "title": "The Black Pool Online Fix",
+    "game": "The Black Pool",
+    "desc": "The Black Pool Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# The Black Pool Online Fix\n\n# The Black Pool Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "wizard-of-legend-2-2193540",
+    "appId": 2193540,
+    "title": "Wizard of Legend 2 Online Fix",
+    "game": "Wizard of Legend 2",
+    "desc": "Wizard of Legend 2 Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Wizard of Legend 2 Online Fix\n\n# Wizard of Legend 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "songs-of-silence-2195410",
+    "appId": 2195410,
+    "title": "Songs Of Silence Online Fix",
+    "game": "Songs Of Silence",
+    "desc": "Songs Of Silence Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Songs Of Silence Online Fix\n\n# Songs Of Silence Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

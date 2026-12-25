@@ -1,9 +1,274 @@
 [
   {
-    "id": "zephon-1481170",
-    "appId": 1481170,
-    "title": "ZEPHON Online Fix",
-    "game": "ZEPHON",
+    "id": "star-wars-outlaws-2842040",
+    "appId": 2842040,
+    "title": "Star Wars Outlaws - 2842040",
+    "game": "Star Wars Outlaws",
+    "desc": "1. Make sure the game version is locked",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-12",
+    "content": "\n# Star Wars Outlaws - 2842040\n\n1. Make sure the game version is locked\n2. Click Bypass Game from Steam Unlock Onennabe Library \n3. Make sure antivirus is off\n4. run game from Steam Unlock, click PLAY, choose .exe\n5. choose Outlaws.exe\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430399602758.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430806712350.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220431217623051.png)\n"
+  },
+  {
+    "id": "general-knowledge",
+    "appId": null,
+    "title": "#General Knowledge",
+    "game": "General Knowledge",
+    "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
+    "tags": [
+      "online",
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-11",
+    "content": "\n# #General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n\n# Error 54, 86, 6005432\nUse Steamless on the game, refer to the guide\nhttps://steamunlockonennabe.click/docs/library-tab/#steamless-remove-steam-drm\n\n---\n\n#General Knowledge\n"
+  },
+  {
+    "id": "general-knowledge",
+    "appId": null,
+    "title": "General Knowledge",
+    "game": "General Knowledge",
+    "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
+    "tags": [
+      "online",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-11",
+    "content": "\n# General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n"
+  },
+  {
+    "id": "suo-remote",
+    "appId": null,
+    "title": "SUO Remote",
+    "game": "SUO Remote",
+    "desc": "ONLINE ONLY, if you go OFFLINE, game will turn purchase.",
+    "tags": [
+      "crack",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-06",
+    "content": "\n# SUO Remote\n\n# Experimental features\n# ONLINE ONLY, if you go OFFLINE, game will turn purchase.\n**Remote game unlocking to your steam**\n\nGo to this website\nhttps://onennabe.duckdns.org/dashboard\n\n1. Sign in using your own steam account, it will auto detect of for existing user. (can be done on phone/tablet/macbook/iphone duo 1tb whichever u preferred).\n2. Then back to your PC/Desktop/Laptop/ whatever top you have.\n3. Open powershell , type powershell at start menu or WIN + R, type powershell \n4. Copy this ``irm onennabe.duckdns.org | iex``\n5. Paste in the powershell, press enter\n6. Steam will restart\n7. You can start using the website to unlock your game remotely, or you can go to the game store page, there will be \"UNLOCK VIA ONENNABE\" next to the Community Hub button. \n\nP/S:\n- Please take note, Unlocking game sometimes takes longer to appear in steam depend on your internet, its 15 seconds to 30 seconds\n- There is no auto update features.\n- Denuv0 games are excluded.\n- if the server crash, it's your fault.\n- No need to open SUO at all.\n- No, we do not store your login information and credentials, we just store your steamid64 to cross check with server for activation.\n\n![Attached Image](assets/suo-remote_1557071487213764788.webp)\n\n\n![Attached Image](assets/suo-remote_1557071488841027604.png)\n\n\n![Attached Image](assets/suo-remote_1557071490799632434.gif)\n\n\n![Attached Image](assets/suo-remote_1557071491437436970.gif)\n\n\n![Attached Image](assets/suo-remote_1557071493026811904.gif)\n\n---\n\nWhen Click **Reinstall steam**/Click **Fix Unlock** at SUO\n\nmake sure run ``irm onennabe.duckdns.org | iex`` cmd again at windows powershell\n"
+  },
+  {
+    "id": "minecraft-dungeon-2-1912410",
+    "appId": 1912410,
+    "title": "Minecraft Dungeon 2 - 1912410",
+    "game": "Minecraft Dungeon 2",
+    "desc": "Make sure Game Already Locked Version(by default is locked)",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-04",
+    "content": "\n# Minecraft Dungeon 2 - 1912410\n\nMake sure Game Already **Locked** Version(by default is locked)\n\n1) Add game from SUO/SUO Remote\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n"
+  },
+  {
+    "id": "test-480",
+    "appId": 480,
+    "title": "test - 480",
+    "game": "test",
+    "desc": "Tutorial and guide for test.",
+    "tags": [
+      "general"
+    ],
+    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
+    "version": "1.0",
+    "date": "2026-10-04",
+    "content": "\n# test - 480\n\nNothing to see here\n\n---\n\nBot test\n\n---\n\ntest - 480\n"
+  },
+  {
+    "id": "dying-light-the-beast-3008130",
+    "appId": 3008130,
+    "title": "Dying Light: The Beast - 3008130",
+    "game": "Dying Light: The Beast",
+    "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
+    "tags": [
+      "online"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-02",
+    "content": "\n# Dying Light: The Beast - 3008130\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted\n\n# Installation\n1. Off Antivirus/Smart App Control\n2. Unlock game from steam Unlock(make sure game is disable auto update)\n3. Download game from Steam\n4. After Game done download go to ```Steam Unlock > library > game name > click online patch```\n5. And Play games from steam\n"
+  },
+  {
+    "id": "ace-combat-8-wings-of-theve-2288380",
+    "appId": 2288380,
+    "title": "ACE COMBAT 8: WINGS OF THEVE - 2288380",
+    "game": "ACE COMBAT 8: WINGS OF THEVE",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-01",
+    "content": "\n# ACE COMBAT 8: WINGS OF THEVE - 2288380\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from Steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
+  },
+  {
+    "id": "fc-27-4080220",
+    "appId": 4080220,
+    "title": "FC 27 - 4080220",
+    "game": "FC 27",
+    "desc": "⚠️ Before Downloading game at steam make sure game already lock version at SUO",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
+    "version": "1.0",
+    "date": "2026-09-28",
+    "content": "\n# FC 27 - 4080220\n\n## **Prequisites Guide**\n**⚠️ Before** Downloading game at steam make sure game **already lock version** at SUO \n```SUO > Tools > Game Auto Update > click open > click Smart Apply``` \n\n## **Bypass Hypervisor Guide**\n1. Find Core Isolation and Turn off Memory Intergrity (by default it should be off)\n2. Turn off Antivirus (real-time protection) and Smart App Control (Win 11)\n3. Check Virtualization Enable/Disable\n**Ctrl + Shift + Esc** it will open ```Task manager > Performance > CPU > Virtualization: Enable```\n*if not found that words mean is been disabled\n4. Skip this if already enable. Else ,please enable VT-x / SVM in your BIOS (Search at Youtube your Motherboard brand)\n5. Run <#1534218459045433504>  / <#1512676091373031507> (Run Script)  and Choose 1, after that Choose 1 again to restart pc\n6. Press F7(driver Signature Enforcement)\n7. Add Game From SUO\n8. Download game** [GAMENAME]** from Steam\n9. Click Hypervisor Bypass Game in SUO (SUO>Library>**[GAMENAME]**)\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat /HV-Launcher.bat or  **[GAMENAME].exe**\n3. Open game from steam but need run```SUO > Tools > inject HV launch Option```\n\n---\n\nOFFLINE only\n"
+  },
+  {
+    "id": "dragon-s-dogma-2-2054970",
+    "appId": 2054970,
+    "title": "Dragon's Dogma 2- 2054970",
+    "game": "Dragon's Dogma 2",
+    "desc": "1. Close down steam completely, exit Steam client",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-09-10",
+    "content": "\n# Dragon's Dogma 2- 2054970\n\nAfter bypass\n1. Close down steam completely, exit Steam client\n2. Open game from Steam Unlock > Choose.exe > select DD2.exe\n"
+  },
+  {
+    "id": "onimusha-way-of-the-sword-2638890",
+    "appId": 2638890,
+    "title": "Onimusha: Way of the Sword - 2638890",
+    "game": "Onimusha: Way of the Sword",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-09-06",
+    "content": "\n# Onimusha: Way of the Sword - 2638890\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nmake sure to remove hypervisor patch and then delete hv-plugnplay.bat\n"
+  },
+  {
+    "id": "planet-coaster-493340",
+    "appId": 493340,
+    "title": "PLANET COASTER - 493340",
+    "game": "PLANET COASTER",
+    "desc": "2. Click Bypass Game once installed.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-29",
+    "content": "\n# PLANET COASTER - 493340\n\n1. Unlocked game via SUO.\n2. Click Bypass Game once installed.\n3. Play from Steam\n\nNote: this bypass is 7 years ago, if it does not work, dont complaint. its meant for WINDOWS 10.\n"
+  },
+  {
+    "id": "halo-campaign-evolved-bypass-2806050",
+    "appId": 2806050,
+    "title": "Halo: Campaign Evolved Bypass : 2806050",
+    "game": "Halo: Campaign Evolved",
+    "desc": "1) Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-08-18",
+    "content": "\n# Halo: Campaign Evolved Bypass : 2806050\n\nInstructions:-\n\n1) Download the game from Steam.\n\n2) Click Bypass Game in Steam Unlock.\n\n3)  Launch the game normally.\n\nEnjoy!\n"
+  },
+  {
+    "id": "need-for-speed-undercover-17430",
+    "appId": 17430,
+    "title": "Need for Speed: Undercover - 17430",
+    "game": "Need for Speed: Undercover",
+    "desc": "Bypass the game, run game from folder or SUO choose .exe, run from nfs.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-17",
+    "content": "\n# Need for Speed: Undercover - 17430\n\nBypass the game, run game from folder or SUO choose .exe, run from **nfs.exe**\n"
+  },
+  {
+    "id": "call-of-duty-world-at-war-10090",
+    "appId": 10090,
+    "title": "Call of Duty: World at War - 10090",
+    "game": "Call of Duty: World at War",
+    "desc": "The bypass is working for solo game, online coop is not tested, but you can read the README  COD WAW ONLINE CRACK.txt",
+    "tags": [
+      "online",
+      "bypass",
+      "coop"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-14",
+    "content": "\n# Call of Duty: World at War - 10090\n\nThe bypass is working for solo game, online co-op is not tested, but you can read the README - COD WAW ONLINE CRACK.txt\n# Open Game Folder\n# Step 1\n1. Double Click *Activate Steam key.bat*\n2. Follow on screen instructions, i choose activate key with Zarus's cd key\n3. You dont need to change Steam ID if Solo Play is intended.\n\n# Step 2\n1. Upon activation, it will automatically prompt you to either launch offline solo play or online play\n\n# Step 3\n1. Launch the game by choosing either\n- Play Call of Duty World at War - LAUNCH ONLY WITH THIS.bat\nor \n- Play MULTIPLAYER - with PunkBuster.bat\n\n![Attached Image](assets/call-of-duty-world-at-war-10090_1537886698967535707.png)\n"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-2-2009-10180",
+    "appId": 10180,
+    "title": "Call of Duty: Modern Warfare 2 (2009) Bypass",
+    "game": "Call of Duty: Modern Warfare 2",
+    "desc": "Call of Duty: Modern Warfare 2 (2009) Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Call of Duty: Modern Warfare 2 (2009) Bypass\n\n# Call of Duty: Modern Warfare 2 (2009) Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "hollow-knight-silksong-1030300",
+    "appId": 1030300,
+    "title": "Hollow Knight: Silksong Online Fix",
+    "game": "Hollow Knight: Silksong",
+    "desc": "Hollow Knight: Silksong Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Hollow Knight: Silksong Online Fix\n\n# Hollow Knight: Silksong Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "earth-defense-force-iron-rain-1039890",
+    "appId": 1039890,
+    "title": "EARTH DEFENSE FORCE: IRON RAIN Online Fix",
+    "game": "EARTH DEFENSE FORCE: IRON RAIN",
+    "desc": "EARTH DEFENSE FORCE: IRON RAIN Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# EARTH DEFENSE FORCE: IRON RAIN Online Fix\n\n# EARTH DEFENSE FORCE: IRON RAIN Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "dinkum-1062520",
+    "appId": 1062520,
+    "title": "Dinkum Online Fix",
+    "game": "Dinkum",
     "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
       "online"
@@ -11,27 +276,13 @@
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# ZEPHON Online Fix\n\n# ZEPHON Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# Dinkum Online Fix\n\n# Dinkum Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "the-king-of-fighters-xv-1498570",
-    "appId": 1498570,
-    "title": "THE KING OF FIGHTERS XV Bypass",
-    "game": "THE KING OF FIGHTERS XV",
-    "desc": "THE KING OF FIGHTERS XV Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# THE KING OF FIGHTERS XV Bypass\n\n# THE KING OF FIGHTERS XV Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "trackdayr-1511630",
-    "appId": 1511630,
-    "title": "TrackDayR Online Fix",
-    "game": "TrackDayR",
+    "id": "monaco-2-1063030",
+    "appId": 1063030,
+    "title": "Monaco 2 Online Fix",
+    "game": "Monaco 2",
     "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
       "online"
@@ -39,244 +290,6 @@
     "author": "ProSub",
     "version": "1.0",
     "date": "2026-08-11",
-    "content": "\n# TrackDayR Online Fix\n\n# TrackDayR Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "hyper-light-breaker-1534840",
-    "appId": 1534840,
-    "title": "Hyper Light Breaker Online Fix",
-    "game": "Hyper Light Breaker",
-    "desc": "Hyper Light Breaker Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Hyper Light Breaker Online Fix\n\n# Hyper Light Breaker Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "lego-voyagers-1538550",
-    "appId": 1538550,
-    "title": "LEGO® Voyagers Online Fix",
-    "game": "LEGO® Voyagers",
-    "desc": "LEGO® Voyagers Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# LEGO® Voyagers Online Fix\n\n# LEGO® Voyagers Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "grand-theft-auto-iii-the-definitive-edition-1546970",
-    "appId": 1546970,
-    "title": "Grand Theft Auto III - The Definitive Edition Bypass",
-    "game": "Grand Theft Auto III - The Definitive Edition",
-    "desc": "Grand Theft Auto III - The Definitive Edition Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Grand Theft Auto III - The Definitive Edition Bypass\n\n# Grand Theft Auto III - The Definitive Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "grand-theft-auto-vice-city-the-definitive-edition-1546990",
-    "appId": 1546990,
-    "title": "Grand Theft Auto: Vice City - The Definitive Edition Bypass",
-    "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-    "desc": "Grand Theft Auto: Vice City - The Definitive Edition Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Grand Theft Auto: Vice City - The Definitive Edition Bypass\n\n# Grand Theft Auto: Vice City - The Definitive Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "grand-theft-auto-san-andreas-the-definitive-edition-1547000",
-    "appId": 1547000,
-    "title": "Grand Theft Auto: San Andreas - The Definitive Edition Bypass",
-    "game": "Grand Theft Auto: San Andreas - The Definitive Edition",
-    "desc": "Grand Theft Auto: San Andreas - The Definitive Edition Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Grand Theft Auto: San Andreas - The Definitive Edition Bypass\n\n# Grand Theft Auto: San Andreas - The Definitive Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "six-days-in-fallujah-1548850",
-    "appId": 1548850,
-    "title": "Six Days in Fallujah Online Fix",
-    "game": "Six Days in Fallujah",
-    "desc": "Six Days in Fallujah Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Six Days in Fallujah Online Fix\n\n# Six Days in Fallujah Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "aliens-fireteam-elite-1549970",
-    "appId": 1549970,
-    "title": "Aliens: Fireteam Elite Online Fix",
-    "game": "Aliens: Fireteam Elite",
-    "desc": "Aliens: Fireteam Elite Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Aliens: Fireteam Elite Online Fix\n\n# Aliens: Fireteam Elite Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "forza-horizon-5-1551360",
-    "appId": 1551360,
-    "title": "Forza Horizon 5 Online Fix",
-    "game": "Forza Horizon 5",
-    "desc": "Forza Horizon 5 Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Forza Horizon 5 Online Fix\n\n# Forza Horizon 5 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "forewarned-1562420",
-    "appId": 1562420,
-    "title": "FOREWARNED Online Fix",
-    "game": "FOREWARNED",
-    "desc": "FOREWARNED Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# FOREWARNED Online Fix\n\n# FOREWARNED Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "the-dark-pictures-anthology-the-devil-in-me-1567020",
-    "appId": 1567020,
-    "title": "The Dark Pictures Anthology: The Devil in Me Online Fix",
-    "game": "The Dark Pictures Anthology: The Devil in Me",
-    "desc": "The Dark Pictures Anthology: The Devil in Me Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# The Dark Pictures Anthology: The Devil in Me Online Fix\n\n# The Dark Pictures Anthology: The Devil in Me Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "the-quarry-1577120",
-    "appId": 1577120,
-    "title": "The Quarry Online Fix",
-    "game": "The Quarry",
-    "desc": "The Quarry Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# The Quarry Online Fix\n\n# The Quarry Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "spirit-of-the-island-1592110",
-    "appId": 1592110,
-    "title": "Spirit Of The Island Online Fix",
-    "game": "Spirit Of The Island",
-    "desc": "Spirit Of The Island Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Spirit Of The Island Online Fix\n\n# Spirit Of The Island Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "sackboy-a-big-adventure-1599660",
-    "appId": 1599660,
-    "title": "Sackboy™: A Big Adventure Online Fix",
-    "game": "Sackboy™: A Big Adventure",
-    "desc": "Sackboy™: A Big Adventure Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Sackboy™: A Big Adventure Online Fix\n\n# Sackboy™: A Big Adventure Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "v-rising-1604030",
-    "appId": 1604030,
-    "title": "V Rising Online Fix",
-    "game": "V Rising",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# V Rising Online Fix\n\n# V Rising Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "broken-arrow-1604270",
-    "appId": 1604270,
-    "title": "Broken Arrow Bypass",
-    "game": "Broken Arrow",
-    "desc": "1. Download the game from Steam.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Broken Arrow Bypass\n\n# Broken Arrow Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "ghost-exorcism-inc-1618540",
-    "appId": 1618540,
-    "title": "Ghost Exorcism INC Online Fix",
-    "game": "Ghost Exorcism INC",
-    "desc": "Ghost Exorcism INC Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Ghost Exorcism INC Online Fix\n\n# Ghost Exorcism INC Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "swat-commander-1619310",
-    "appId": 1619310,
-    "title": "SWAT Commander Online Fix",
-    "game": "SWAT Commander",
-    "desc": "SWAT Commander Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# SWAT Commander Online Fix\n\n# SWAT Commander Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+    "content": "\n# Monaco 2 Online Fix\n\n# Monaco 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

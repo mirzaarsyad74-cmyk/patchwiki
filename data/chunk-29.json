@@ -1,298 +1,282 @@
 [
   {
-    "id": "2239550-watch-dogs-legion",
-    "appId": 2239550,
-    "title": "2239550 WATCH DOGS LEGION",
-    "game": "WATCH DOGS LEGION",
-    "desc": "After Bypass Game. Start Game from Steam.",
+    "id": "call-of-duty-black-ops-42700",
+    "appId": 42700,
+    "title": "Call of Duty: Black Ops Bypass",
+    "game": "Call of Duty: Black Ops",
+    "desc": "Call of Duty: Black Ops Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-09",
-    "content": "\n# 2239550 WATCH DOGS LEGION\n\nAfter Bypass Game. Start Game from Steam.\n\n![Attached Image](assets/2239550-watch-dogs-legion_1524640046198685706.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Call of Duty: Black Ops Bypass\n\n# Call of Duty: Black Ops Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "assassin-s-creed-black-flag-resynced-3751950",
-    "appId": 3751950,
-    "title": "Assassin's Creed Black Flag Resynced - 3751950",
-    "game": "Assassin's Creed Black Flag Resynced",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-07-09",
-    "content": "\n# Assassin's Creed Black Flag Resynced - 3751950\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/assassin-s-creed-black-flag-resynced-3751950_1524840572177617027.jpg)\n\n---\n\nGame Updated to use normal bypass, run game from steam or game .exe\n"
-  },
-  {
-    "id": "dead-or-alive-6-last-round-4144680",
-    "appId": 4144680,
-    "title": "Dead or Alive 6 Last Round- 4144680",
-    "game": "Dead or Alive 6 Last Round",
-    "desc": "Add this game version  into your library by using WIN + R and copy below and paste into it",
+    "id": "abiotic-factor-427410",
+    "appId": 427410,
+    "title": "Abiotic Factor Online Fix",
+    "game": "Abiotic Factor",
+    "desc": "Abiotic Factor Online Fix",
     "tags": [
       "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-08",
-    "content": "\n# Dead or Alive 6 Last Round- 4144680\n\nAdd this game version  into your library by using WIN + R and copy below and paste into it\n\n```steam://subscriptioninstall/1698936```\n\nor go to the game store page and click add to library\nhttps://store.steampowered.com/app/4144680/DEAD_OR_ALIVE_6_Last_Round/\n\nAfter online patch, play game from Steam and play online\n\n![Attached Image](assets/dead-or-alive-6-last-round-4144680_1524449320978481232.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Abiotic Factor Online Fix\n\n# Abiotic Factor Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "lies-of-p-1627720-seamless-co-op",
-    "appId": 1627720,
-    "title": "Lies of P - 1627720 Seamless CO-OP",
-    "game": "Lies of P",
-    "desc": "1. After Bypass Game, Open game Folder",
+    "id": "golf-with-your-friends-431240",
+    "appId": 431240,
+    "title": "Golf With Your Friends Online Fix",
+    "game": "Golf With Your Friends",
+    "desc": "Golf With Your Friends Online Fix",
     "tags": [
-      "bypass",
-      "coop"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-08",
-    "content": "\n# Lies of P - 1627720 Seamless CO-OP\n\n1. After Bypass Game, Open game Folder\n2. Go to this folder and run the game via  **LiesofP\\Binaries\\Win64\\LOP-Win64-Shipping.exe**\n3. Load to the main menu, and exit the game. This Step is only once.\n4. Launch the game via** LOP.exe**\n\n**Host a Game** --> Next --> Enter the Lobby Password --> Host --> Waiting for another player to connect.\n\n**Join a Game** --> Next --> Enter your friend's Lobby Password --> Join.\n\n![Attached Image](assets/lies-of-p-1627720-seamless-co-op_1524444544098238666.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Golf With Your Friends Online Fix\n\n# Golf With Your Friends Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "atomic-heart-668580",
-    "appId": 668580,
-    "title": "ATOMIC HEART - 668580",
-    "game": "ATOMIC HEART",
-    "desc": "1. Unlock Game in Steam via Steam Unlock",
+    "id": "conan-exiles-440900",
+    "appId": 440900,
+    "title": "Conan Exiles Online Fix",
+    "game": "Conan Exiles",
+    "desc": "Conan Exiles Online Fix",
     "tags": [
-      "bypass"
+      "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-05",
-    "content": "\n# ATOMIC HEART - 668580\n\n1. Unlock Game in Steam via Steam Unlock\n2. Use Bypass Game button in Library tab to apply patch\n3. Make sure to turn off antivirus or follow the step to automatically add the game folder to exclusion after installation.\n4. Run game from Steam.\n\n![Attached Image](assets/atomic-heart-668580_1523203290727190688.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Conan Exiles Online Fix\n\n# Conan Exiles Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "total-war-saga-troy-1099410",
-    "appId": 1099410,
-    "title": "TOTAL WAR SAGA : TROY - 1099410",
-    "game": "TOTAL WAR SAGA : TROY",
-    "desc": "Unlocking Game and Preparation",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-04",
-    "content": "\n# TOTAL WAR SAGA : TROY - 1099410\n\n**Unlocking Game and Preparation**\n1. Unlock Game in Steam Unlock\n2. Install Game \n3. Follow guide in  https://discord.com/channels/333191744873299978/1499122656686116944\na. Enable Virtualization\nb. Disable Memory Core integrity\nc. Disable Driver Signature Enforcement\n\n**For easier where and which step you havent do, download this tool.**\n1. Download #HV Tools https://discord.com/channels/333191744873299978/1512676091373031507\n2. Run HV Tools and then see which one is in red text, you know that you havent done the step.\n\nRun game from HV-PlugNPlay.bat after all the above step\n\n![Attached Image](assets/total-war-saga-troy-1099410_1522969637854248980.png)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "f1-22-1692250",
-    "appId": 1692250,
-    "title": "F1 22 - 1692250",
-    "game": "F1 22",
-    "desc": "Unlock the game via Steam Unlock",
+    "id": "grid-2-44350",
+    "appId": 44350,
+    "title": "GRID 2 Bypass",
+    "game": "GRID 2",
+    "desc": "1. Download the game from Steam.",
     "tags": [
       "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-02",
-    "content": "\n# F1 22 - 1692250\n\nUnlock the game via Steam Unlock\n1. Click Update Game in Library if you previously downloaded it via other method\n2. Bypass the game\n3. Open the game Folder\n4. Delete 2 things\n- sl.dlss.dll\n- egodumper.exe\n5. Run game from Steam.\n\n![Attached Image](assets/f1-22-1692250_1522183738409353346.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# GRID 2 Bypass\n\n# GRID 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "assassin-s-creed-rogue-311560",
-    "appId": 311560,
-    "title": "Assassin's Creed Rogue - 311560",
-    "game": "Assassin's Creed Rogue",
-    "desc": "1) Unlock the Game, Make sure the game is locked under Game update section in SUO (SteamUnlock Onennabe)",
+    "id": "attack-on-titan-a-o-t-wings-of-freedom-449800",
+    "appId": 449800,
+    "title": "Attack on Titan / A.O.T. Wings of Freedom Online Fix",
+    "game": "Attack on Titan / A.O.T. Wings of Freedom",
+    "desc": "Attack on Titan / A.O.T. Wings of Freedom Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Attack on Titan / A.O.T. Wings of Freedom Online Fix\n\n# Attack on Titan / A.O.T. Wings of Freedom Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "a-game-about-chopping-trees-4512570",
+    "appId": 4512570,
+    "title": "A Game About Chopping Trees Online Fix",
+    "game": "A Game About Chopping Trees",
+    "desc": "A Game About Chopping Trees Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# A Game About Chopping Trees Online Fix\n\n# A Game About Chopping Trees Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "company-of-heroes-legacy-edition-4560",
+    "appId": 4560,
+    "title": "Company of Heroes - Legacy Edition Bypass",
+    "game": "Company of Heroes - Legacy Edition",
+    "desc": "Company of Heroes - Legacy Edition Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "MinamiRX20",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-30",
-    "content": "\n# Assassin's Creed Rogue - 311560\n\n1) Unlock the Game, Make sure the game is locked under Game update section in SUO (SteamUnlock Onennabe) \n\n2) Install, Off Antivirus and bypass the game as pernormal. \nOpen the folder after successful bypass from there either double click or open as administrator (LumaPlay_x64.exe ). \n\nDisclaimer : DLC won't work\n\nThanks. Have a nice day <:5726toothymaw:1239134161835655198>\n\n![Attached Image](assets/assassin-s-creed-rogue-311560_1521542257180934144.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Company of Heroes - Legacy Edition Bypass\n\n# Company of Heroes - Legacy Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "solo-leveling-2373990",
-    "appId": 2373990,
-    "title": "Solo Leveling 2373990",
-    "game": "Solo Leveling 2373990",
-    "desc": "Game is not online, the bypass is just merely making the game offline, no you cannot play with friends. Bypass the game and enjoy Solo Leveling, uh i mean.. I m",
+    "id": "dragonsword-awakening-4570720",
+    "appId": 4570720,
+    "title": "DragonSword : Awakening Online Fix",
+    "game": "DragonSword : Awakening",
+    "desc": "DragonSword : Awakening Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# DragonSword : Awakening Online Fix\n\n# DragonSword : Awakening Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "red-flag-4601770",
+    "appId": 4601770,
+    "title": "Red Flag Online Fix",
+    "game": "Red Flag",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Red Flag Online Fix\n\n# Red Flag Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "tom-clancy-s-ghost-recon-wildlands-460930",
+    "appId": 460930,
+    "title": "Tom Clancy's Ghost Recon® Wildlands Bypass",
+    "game": "Tom Clancy's Ghost Recon® Wildlands",
+    "desc": "Tom Clancy's Ghost Recon® Wildlands Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-29",
-    "content": "\n# Solo Leveling 2373990\n\nGame is not online, the bypass is just merely making the game offline, no you cannot play with friends. Bypass the game and enjoy Solo Leveling, uh i mean.. I mean playing solo..\n\n![Attached Image](assets/solo-leveling-2373990_1521001516268388513.png)\n\n---\n\nSolo Leveling 2373990\n"
+    "date": "2026-08-11",
+    "content": "\n# Tom Clancy's Ghost Recon® Wildlands Bypass\n\n# Tom Clancy's Ghost Recon® Wildlands Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "responding-2658040",
-    "appId": 2658040,
-    "title": "RESPONDING - 2658040",
-    "game": "RESPONDING",
-    "desc": "Make sure game has been Enable Game Auto Update in Tools Section.",
-    "tags": [
-      "online",
-      "crack",
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-06-28",
-    "content": "\n# RESPONDING - 2658040\n\nDone install \n\nMake sure game has been Enable Game Auto Update in Tools Section. \n\nEnable Online Function in games library at SUO ( SteamUnlock Onennabe.\n\nPlay from Steam \n\nhttps://steamdb.info/tech/SDK/EpicOnlineServices\n\nIf game found in this list and unable to launch/play online try \"Enable Online Fix\"\n\n![Attached Image](assets/responding-2658040_1520648218558599289.png)\n"
-  },
-  {
-    "id": "hogwarts-legacy-990080",
-    "appId": 990080,
-    "title": "Hogwarts Legacy - 990080",
-    "game": "Hogwarts Legacy",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-27",
-    "content": "\n# Hogwarts Legacy - 990080\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
-  },
-  {
-    "id": "the-adventure-of-elliot-the-millennium-tales-3483510",
-    "appId": 3483510,
-    "title": "THE ADVENTURE OF ELLIOT: THE MILLENNIUM TALES - 3483510",
-    "game": "THE ADVENTURE OF ELLIOT: THE MILLENNIUM TALES",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-19",
-    "content": "\n# THE ADVENTURE OF ELLIOT: THE MILLENNIUM TALES - 3483510\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "bmx-streets-871540",
-    "appId": 871540,
-    "title": "BMX Streets - 871540",
-    "game": "BMX Streets",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
-    "tags": [
-      "online",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-15",
-    "content": "\n# BMX Streets - 871540\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online patch```\n5) play from steam\n"
-  },
-  {
-    "id": "242760-the-forest",
-    "appId": 242760,
-    "title": "242760 ( The Forest)",
-    "game": "The Forest",
-    "desc": "1. Unlock the game from SUO.",
-    "tags": [
-      "online",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-06-13",
-    "content": "\n# 242760 ( The Forest)\n\n1. Unlock the game from SUO.\n\n2. Download and install as usual.\n\n3. Temporarily disable your antivirus, especially Real-time Protection:\n*Open Windows Security\n*Go to Virus & threat protection\n*Click Manage settings\n*Turn Real-time Protection OFF\n\n4. Apply the online patch.\n\n5. Verify integrity of game files at steam at game properties.\n\n6. Go to your game installation folder:\n*Steam → steamapps → common → The Forest\n*Locate TheForest32.exe\n*Right-click TheForest32.exe → Properties → Compatibility\nTick \"Run this program as an administrator\"\n*Click Apply → OK\n\n7. Launch the game from Steam.\n\n![Attached Image](assets/242760-the-forest_1515383560373276733.png)\n\n---\n\n![Attached Image](assets/242760-the-forest_1515384473313738893.png)\n\n---\n\nSila hold shift bila run exe juga untuk memaksa pop up ni.\n\n![Attached Image](assets/242760-the-forest_1515390327849095278.png)\n"
-  },
-  {
-    "id": "company-of-heroes-3-1677280",
-    "appId": 1677280,
-    "title": "Company of Heroes 3 - 1677280",
-    "game": "Company of Heroes 3",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-12",
-    "content": "\n# Company of Heroes 3 - 1677280\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
-  },
-  {
-    "id": "meccha-chameleon-4704690",
-    "appId": 4704690,
-    "title": "Meccha Chameleon - 4704690",
-    "game": "Meccha Chameleon",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
-    "tags": [
-      "online",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-12",
-    "content": "\n# Meccha Chameleon - 4704690\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online Patch```\n5) play from steam\n"
-  },
-  {
-    "id": "pes2013-221430",
-    "appId": 221430,
-    "title": "PES2013 - 221430",
-    "game": "PES2013",
-    "desc": "3. Click RunThisFirst, install it",
+    "id": "dead-space-2-47780",
+    "appId": 47780,
+    "title": "Dead Space 2 Bypass",
+    "game": "Dead Space 2",
+    "desc": "1. Download the game from Steam.",
     "tags": [
       "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-07",
-    "content": "\n# PES2013 - 221430\n\n1. Bypass Game\n2. Open game folder\n3. Click RunThisFirst, install it\n4. Run game from inside folder via pes2013.exe\n"
+    "date": "2026-08-11",
+    "content": "\n# Dead Space 2 Bypass\n\n# Dead Space 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "hv-tools",
-    "appId": null,
-    "title": "#HV Tools",
-    "game": "HV Tools",
-    "desc": "• Automatically Detects Motherboard Brand",
+    "id": "need-for-speed-hot-pursuit-47870",
+    "appId": 47870,
+    "title": "Need for Speed_ Hot Pursuit Bypass",
+    "game": "Need for Speed_ Hot Pursuit",
+    "desc": "Need for Speed_ Hot Pursuit Bypass",
     "tags": [
       "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-06",
-    "content": "\n# #HV Tools\n\n• Automatically Detects Motherboard Brand\n• Auto-Detect BIOS Boot Types (UEFI/Legacy)\n• Auto-detect DSE/Virtualization\n• Automatically find a YouTube link to guide on enabling virtualization\n• Auto Refresh Panel\n• More Error Handler\n• Window Hello detection\n• Testing Mode ON/OFF\n• Add Win Hello Disable guide/bypass\n• Dynamic Run VBS button\n• Auto Detect Custom OS\n• CLI mode added\n• SUO setup\n• Latest VBS 1.9\n# **Please Off Antivirus before using it**\n\n---\n\n#HV Tools\n\n---\n\nlatest version. just need 1 click then restart. after that can play HV game via PlugNPlay.bat\n\n[Download Tools_V4.0.exe (0.1 MB)](assets/hv-tools_1545081721014456330.exe)\n\n---\n\n![Attached Image](assets/hv-tools_1545272878981849208.png)\n\n---\n\nV4.0.1 added automation on Windows Hello fix to un-gray remove button on the VBS step\n\n[Download Tools_V4.0.1.exe (0.1 MB)](assets/hv-tools_1545705780647301140.exe)\n\n\n![Attached Image](assets/hv-tools_1545705781062672434.png)\n\n---\n\nV4.0.2 update for MSI afterburner user conflict with HV, add BIG indicator PC can run HV game\n\n![Attached Image](assets/hv-tools_1546931346662760499.png)\n\n\n[Download Tools_V4.0.2.exe (0.1 MB)](assets/hv-tools_1546931347459805244.exe)\n\n---\n\n# **Changed in V4.0.3**\n* 1 Click button - add auto restart PC \n* Fix HV error `0xC035001E` \"*hypervisor feature is not available to the user*\" at launch crash.\n* Cleaned Up UI - less clutter.\n* New Status Badge: [Not Ready For Hypervisor]\n* Telemetry - Fix false-positive detection Windows Hyper-V\n\n![Attached Image](assets/hv-tools_1548014219545280633.png)\n\n\n[Download Tools_V4.0.3.exe (0.1 MB)](assets/hv-tools_1548014219851468870.exe)\n\n---\n\n[Download Tools_V4.0.4.exe (0.1 MB)](assets/hv-tools_1563939947889565796.exe)\n\n---\n\n[Download Tools_V4.0.5.exe (0.1 MB)](assets/hv-tools_1563955140879458356.exe)\n\n\n![Attached Image](assets/hv-tools_1563955150328955031.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Need for Speed_ Hot Pursuit Bypass\n\n# Need for Speed_ Hot Pursuit Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "nba-2k14-255480",
-    "appId": 255480,
-    "title": "NBA 2K14 - 255480",
-    "game": "NBA 2K14",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
+    "id": "assassin-s-creed-brotherhood-48190",
+    "appId": 48190,
+    "title": "Assassin's Creed Brotherhood Bypass",
+    "game": "Assassin's Creed Brotherhood",
+    "desc": "Assassin's Creed Brotherhood Bypass",
     "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-06",
-    "content": "\n# NBA 2K14 - 255480\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
-  },
-  {
-    "id": "inazuma-eleven-victory-road-2799860",
-    "appId": 2799860,
-    "title": "INAZUMA ELEVEN: Victory Road - 2799860",
-    "game": "INAZUMA ELEVEN: Victory Road",
-    "desc": "After online patch, open game folder, find game .exe via SUO, choose nie.exe",
-    "tags": [
-      "online",
       "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-06-05",
-    "content": "\n# INAZUMA ELEVEN: Victory Road - 2799860\n\nAfter online patch, open game folder, find game .exe via SUO, choose nie.exe\n\nOnline Patch the game, after online patch, fix the controller doing the below method.\n\n\nFor those having controller issues, this video worked for me: https://youtu.be/RRcKSSXUdJQ\nThe key was copying steam_action_manifest.vdf instead of steam_input_manifast.vdf AND Mapping spacewar buttons with your controller.\n"
+    "date": "2026-08-11",
+    "content": "\n# Assassin's Creed Brotherhood Bypass\n\n# Assassin's Creed Brotherhood Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "company-of-heroes-3-final-stand-4836540",
+    "appId": 4836540,
+    "title": "Company of Heroes 3: Final Stand Bypass",
+    "game": "Company of Heroes 3: Final Stand",
+    "desc": "Company of Heroes 3: Final Stand Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Company of Heroes 3: Final Stand Bypass\n\n# Company of Heroes 3: Final Stand Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "south-park-the-fractured-but-whole-488790",
+    "appId": 488790,
+    "title": "South Park The Fractured But Whole Bypass",
+    "game": "South Park The Fractured But Whole",
+    "desc": "South Park The Fractured But Whole Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# South Park The Fractured But Whole Bypass\n\n# South Park The Fractured But Whole Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "gtfo-493520",
+    "appId": 493520,
+    "title": "GTFO Online Fix",
+    "game": "GTFO",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# GTFO Online Fix\n\n# GTFO Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "marvel-vs-capcom-infinite-493840",
+    "appId": 493840,
+    "title": "Marvel vs. Capcom: Infinite Online Fix",
+    "game": "Marvel vs. Capcom: Infinite",
+    "desc": "Marvel vs. Capcom: Infinite Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Marvel vs. Capcom: Infinite Online Fix\n\n# Marvel vs. Capcom: Infinite Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "left-4-dead-500",
+    "appId": 500,
+    "title": "Left 4 Dead Online Fix",
+    "game": "Left 4 Dead",
+    "desc": "Left 4 Dead Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Left 4 Dead Online Fix\n\n# Left 4 Dead Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "last-year-the-nightmare-511440",
+    "appId": 511440,
+    "title": "Last Year_ The Nightmare Online Fix",
+    "game": "Last Year_ The Nightmare",
+    "desc": "Last Year_ The Nightmare Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Last Year_ The Nightmare Online Fix\n\n# Last Year_ The Nightmare Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

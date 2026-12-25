@@ -1,5 +1,1449 @@
 [
   {
+    "id": "ace-combat-8-wings-of-theve-2288340",
+    "appId": 2288340,
+    "title": "ACE COMBAT 8: WINGS OF THEVE - 2288340",
+    "game": "ACE COMBAT 8: WINGS OF THEVE",
+    "desc": "Default bypass guide for ACE COMBAT 8: WINGS OF THEVE using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "atmosfar-1798230",
+    "appId": 1798230,
+    "title": "ATMOSFAR - 1798230",
+    "game": "ATMOSFAR",
+    "desc": "Default online co-op guide for ATMOSFAR using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "aliens-fireteam-elite-2-3448650",
+    "appId": 3448650,
+    "title": "Aliens: Fireteam Elite 2 - 3448650",
+    "game": "Aliens: Fireteam Elite 2",
+    "desc": "Default online co-op guide for Aliens: Fireteam Elite 2 using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "assassin-s-creed-revelations-201870",
+    "appId": 201870,
+    "title": "Assassin's Creed Revelations - 201870",
+    "game": "Assassin's Creed Revelations",
+    "desc": "Default bypass guide for Assassin's Creed Revelations using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "atomfall-801800",
+    "appId": 801800,
+    "title": "Atomfall - 801800",
+    "game": "Atomfall",
+    "desc": "Default bypass guide for Atomfall using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "bombanana-4656000",
+    "appId": 4656000,
+    "title": "BOMBANANA! - 4656000",
+    "game": "BOMBANANA!",
+    "desc": "Default online co-op guide for BOMBANANA! using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "bookshop-simulator-3467040",
+    "appId": 3467040,
+    "title": "Bookshop Simulator - 3467040",
+    "game": "Bookshop Simulator",
+    "desc": "Default online co-op guide for Bookshop Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "brick-by-brick-tidy-up-the-small-town-5228920",
+    "appId": 5228920,
+    "title": "Brick by Brick: Tidy Up the Small Town! - 5228920",
+    "game": "Brick by Brick: Tidy Up the Small Town!",
+    "desc": "Default online co-op guide for Brick by Brick: Tidy Up the Small Town! using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "captain-tsubasa-2-world-fighters-2172910",
+    "appId": 2172910,
+    "title": "CAPTAIN TSUBASA 2: WORLD FIGHTERS - 2172910",
+    "game": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
+    "desc": "Default bypass guide for CAPTAIN TSUBASA 2: WORLD FIGHTERS using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "code-vein-678960",
+    "appId": 678960,
+    "title": "CODE VEIN - 678960",
+    "game": "CODE VEIN",
+    "desc": "Easy step-by-step Denuvo guide for CODE VEIN (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "crack-4312190",
+    "appId": 4312190,
+    "title": "CRACK - 4312190",
+    "game": "CRACK",
+    "desc": "Default online co-op guide for CRACK using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "call-of-duty-1938090",
+    "appId": 1938090,
+    "title": "Call of Duty - 1938090",
+    "game": "Call of Duty",
+    "desc": "Default bypass guide for Call of Duty using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "clawed-3394840",
+    "appId": 3394840,
+    "title": "Clawed - 3394840",
+    "game": "Clawed",
+    "desc": "Default online co-op guide for Clawed using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "crimson-moon-4317690",
+    "appId": 4317690,
+    "title": "Crimson Moon - 4317690",
+    "game": "Crimson Moon",
+    "desc": "Default online co-op guide for Crimson Moon using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "deathloop-1252330",
+    "appId": 1252330,
+    "title": "DEATHLOOP - 1252330",
+    "game": "DEATHLOOP",
+    "desc": "Easy step-by-step Denuvo guide for DEATHLOOP (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "dirt-5-1038250",
+    "appId": 1038250,
+    "title": "DIRT 5 - 1038250",
+    "game": "DIRT 5",
+    "desc": "Easy step-by-step Denuvo guide for DIRT 5 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "dead-rising-4-543460",
+    "appId": 543460,
+    "title": "Dead Rising 4 - 543460",
+    "game": "Dead Rising 4",
+    "desc": "Easy step-by-step Denuvo guide for Dead Rising 4 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "dead-rising-deluxe-remaster-2527390",
+    "appId": 2527390,
+    "title": "Dead Rising Deluxe Remaster - 2527390",
+    "game": "Dead Rising Deluxe Remaster",
+    "desc": "Easy step-by-step Denuvo guide for Dead Rising Deluxe Remaster (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "dub-together-5020310",
+    "appId": 5020310,
+    "title": "Dub Together - 5020310",
+    "game": "Dub Together",
+    "desc": "Default online co-op guide for Dub Together using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "dune-awakening-1172710",
+    "appId": 1172710,
+    "title": "Dune: Awakening - 1172710",
+    "game": "Dune: Awakening",
+    "desc": "Default bypass guide for Dune: Awakening using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "ea-sports-college-football-27-4032350",
+    "appId": 4032350,
+    "title": "EA SPORTS College Football 27 - 4032350",
+    "game": "EA SPORTS College Football 27",
+    "desc": "Default bypass guide for EA SPORTS College Football 27 using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-2011-44360",
+    "appId": 44360,
+    "title": "F1 2011 - 44360",
+    "game": "F1 2011",
+    "desc": "Default bypass guide for F1 2011 using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-23-2108330",
+    "appId": 2108330,
+    "title": "F1 23 - 2108330",
+    "game": "F1 23",
+    "desc": "Easy step-by-step Denuvo guide for F1 23 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-24-2488620",
+    "appId": 2488620,
+    "title": "F1 24 - 2488620",
+    "game": "F1 24",
+    "desc": "Easy step-by-step Denuvo guide for F1 24 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-manager-2022-1708520",
+    "appId": 1708520,
+    "title": "F1 Manager 2022 - 1708520",
+    "game": "F1 Manager 2022",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2022 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-manager-2023-2287220",
+    "appId": 2287220,
+    "title": "F1 Manager 2023 - 2287220",
+    "game": "F1 Manager 2023",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2023 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f1-manager-2024-2591280",
+    "appId": 2591280,
+    "title": "F1 Manager 2024 - 2591280",
+    "game": "F1 Manager 2024",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2024 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "final-fantasy-xv-windows-edition-637650",
+    "appId": 637650,
+    "title": "FINAL FANTASY XV WINDOWS EDITION - 637650",
+    "game": "FINAL FANTASY XV WINDOWS EDITION",
+    "desc": "Easy step-by-step Denuvo guide for FINAL FANTASY XV WINDOWS EDITION (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "finals-week-4715160",
+    "appId": 4715160,
+    "title": "Finals Week - 4715160",
+    "game": "Finals Week",
+    "desc": "Default online co-op guide for Finals Week using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "football-manager-2024-2252570",
+    "appId": 2252570,
+    "title": "Football Manager 2024 - 2252570",
+    "game": "Football Manager 2024",
+    "desc": "Easy step-by-step Denuvo guide for Football Manager 2024 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "football-manager-26-3551340",
+    "appId": 3551340,
+    "title": "Football Manager 26 - 3551340",
+    "game": "Football Manager 26",
+    "desc": "Easy step-by-step Denuvo guide for Football Manager 26 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "friendly-steps-4279630",
+    "appId": 4279630,
+    "title": "Friendly Steps - 4279630",
+    "game": "Friendly Steps",
+    "desc": "Default online co-op guide for Friendly Steps using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "hatsune-miku-project-diva-mega-mix-1761390",
+    "appId": 1761390,
+    "title": "Hatsune Miku: Project DIVA Mega Mix+ - 1761390",
+    "game": "Hatsune Miku: Project DIVA Mega Mix+",
+    "desc": "Easy step-by-step Denuvo guide for Hatsune Miku: Project DIVA Mega Mix+ (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "how-they-built-the-pyramids-5458210",
+    "appId": 5458210,
+    "title": "How They Built the Pyramids - 5458210",
+    "game": "How They Built the Pyramids",
+    "desc": "Default online co-op guide for How They Built the Pyramids using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "how-to-fish-4001890",
+    "appId": 4001890,
+    "title": "How to Fish - 4001890",
+    "game": "How to Fish",
+    "desc": "Default online co-op guide for How to Fish using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "how-to-train-your-cock-3673060",
+    "appId": 3673060,
+    "title": "How to Train Your Cock - 3673060",
+    "game": "How to Train Your Cock",
+    "desc": "Default online co-op guide for How to Train Your Cock using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "injustice-2-627270",
+    "appId": 627270,
+    "title": "Injustice 2 - 627270",
+    "game": "Injustice 2",
+    "desc": "Easy step-by-step Denuvo guide for Injustice 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "japanese-ramen-simulator-4968640",
+    "appId": 4968640,
+    "title": "Japanese Ramen Simulator - 4968640",
+    "game": "Japanese Ramen Simulator",
+    "desc": "Default online co-op guide for Japanese Ramen Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "jurassic-world-evolution-2-1244460",
+    "appId": 1244460,
+    "title": "Jurassic World Evolution 2 - 1244460",
+    "game": "Jurassic World Evolution 2",
+    "desc": "Easy step-by-step Denuvo guide for Jurassic World Evolution 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "kitchen-wars-2955840",
+    "appId": 2955840,
+    "title": "Kitchen Wars - 2955840",
+    "game": "Kitchen Wars",
+    "desc": "Default online co-op guide for Kitchen Wars using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "last-pirates-die-together-4317790",
+    "appId": 4317790,
+    "title": "Last Pirates: Die Together - 4317790",
+    "game": "Last Pirates: Die Together",
+    "desc": "Default online co-op guide for Last Pirates: Die Together using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "life-is-strange-2-532210",
+    "appId": 532210,
+    "title": "Life is Strange 2 - 532210",
+    "game": "Life is Strange 2",
+    "desc": "Default bypass guide for Life is Strange 2 using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "like-a-dragon-gaiden-the-man-who-erased-his-name-2375550",
+    "appId": 2375550,
+    "title": "Like a Dragon Gaiden: The Man Who Erased His Name - 2375550",
+    "game": "Like a Dragon Gaiden: The Man Who Erased His Name",
+    "desc": "Easy step-by-step Denuvo guide for Like a Dragon Gaiden: The Man Who Erased His Name (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "like-a-dragon-infinite-wealth-2072450",
+    "appId": 2072450,
+    "title": "Like a Dragon: Infinite Wealth - 2072450",
+    "game": "Like a Dragon: Infinite Wealth",
+    "desc": "Easy step-by-step Denuvo guide for Like a Dragon: Infinite Wealth (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "like-a-dragon-pirate-yakuza-in-hawaii-3061810",
+    "appId": 3061810,
+    "title": "Like a Dragon: Pirate Yakuza in Hawaii - 3061810",
+    "game": "Like a Dragon: Pirate Yakuza in Hawaii",
+    "desc": "Easy step-by-step Denuvo guide for Like a Dragon: Pirate Yakuza in Hawaii (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "lords-of-the-fallen-265300",
+    "appId": 265300,
+    "title": "Lords Of The Fallen - 265300",
+    "game": "Lords Of The Fallen",
+    "desc": "Easy step-by-step Denuvo guide for Lords Of The Fallen (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "lost-judgment-2058190",
+    "appId": 2058190,
+    "title": "Lost Judgment - 2058190",
+    "game": "Lost Judgment",
+    "desc": "Easy step-by-step Denuvo guide for Lost Judgment (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "lost-judgment-the-kaito-files-story-expansion-2060280",
+    "appId": 2060280,
+    "title": "Lost Judgment - The Kaito Files Story Expansion - 2060280",
+    "game": "Lost Judgment - The Kaito Files Story Expansion",
+    "desc": "Easy step-by-step Denuvo guide for Lost Judgment - The Kaito Files Story Expansion (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "monopoly-2024-2929170",
+    "appId": 2929170,
+    "title": "MONOPOLY 2024 - 2929170",
+    "game": "MONOPOLY 2024",
+    "desc": "Easy step-by-step Denuvo guide for MONOPOLY 2024 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "marvel-s-midnight-suns-368260",
+    "appId": 368260,
+    "title": "Marvel's Midnight Suns - 368260",
+    "game": "Marvel's Midnight Suns",
+    "desc": "Easy step-by-step Denuvo guide for Marvel's Midnight Suns (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "might-magic-heroes-vi-48220",
+    "appId": 48220,
+    "title": "Might & Magic: Heroes VI - 48220",
+    "game": "Might & Magic: Heroes VI",
+    "desc": "Default bypass guide for Might & Magic: Heroes VI using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "mimic-party-5053820",
+    "appId": 5053820,
+    "title": "Mimic Party - 5053820",
+    "game": "Mimic Party",
+    "desc": "Default online co-op guide for Mimic Party using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "monopoly-madness-2383760",
+    "appId": 2383760,
+    "title": "Monopoly Madness - 2383760",
+    "game": "Monopoly Madness",
+    "desc": "Easy step-by-step Denuvo guide for Monopoly Madness (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "moon-sweepers-5335510",
+    "appId": 5335510,
+    "title": "Moon Sweepers - 5335510",
+    "game": "Moon Sweepers",
+    "desc": "Default online co-op guide for Moon Sweepers using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "mortal-kombat-1-1971870",
+    "appId": 1971870,
+    "title": "Mortal Kombat 1 - 1971870",
+    "game": "Mortal Kombat 1",
+    "desc": "Default bypass guide for Mortal Kombat 1 using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "motion-soccer-3137350",
+    "appId": 3137350,
+    "title": "Motion Soccer - 3137350",
+    "game": "Motion Soccer",
+    "desc": "Default online co-op guide for Motion Soccer using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "nba-2k27-4356430",
+    "appId": 4356430,
+    "title": "NBA 2K27 - 4356430",
+    "game": "NBA 2K27",
+    "desc": "Default bypass guide for NBA 2K27 using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "no-asteroids-5527800",
+    "appId": 5527800,
+    "title": "No Asteroids - 5527800",
+    "game": "No Asteroids",
+    "desc": "Default online co-op guide for No Asteroids using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "one-more-lawn-5378110",
+    "appId": 5378110,
+    "title": "One More Lawn - 5378110",
+    "game": "One More Lawn",
+    "desc": "Default online co-op guide for One More Lawn using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "onimusha-2-samurai-s-destiny-3046600",
+    "appId": 3046600,
+    "title": "Onimusha 2: Samurai's Destiny - 3046600",
+    "game": "Onimusha 2: Samurai's Destiny",
+    "desc": "Easy step-by-step Denuvo guide for Onimusha 2: Samurai's Destiny (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "pc-store-together-4990940",
+    "appId": 4990940,
+    "title": "PC Store Together - 4990940",
+    "game": "PC Store Together",
+    "desc": "Default online co-op guide for PC Store Together using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "party-animals-1260320",
+    "appId": 1260320,
+    "title": "Party Animals - 1260320",
+    "game": "Party Animals",
+    "desc": "Default online co-op guide for Party Animals using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "persona-3-portable-1809700",
+    "appId": 1809700,
+    "title": "Persona 3 Portable - 1809700",
+    "game": "Persona 3 Portable",
+    "desc": "Easy step-by-step Denuvo guide for Persona 3 Portable (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "persona-3-reload-2161700",
+    "appId": 2161700,
+    "title": "Persona 3 Reload - 2161700",
+    "game": "Persona 3 Reload",
+    "desc": "Default bypass guide for Persona 3 Reload using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "persona-4-arena-ultimax-1602010",
+    "appId": 1602010,
+    "title": "Persona 4 Arena Ultimax - 1602010",
+    "game": "Persona 4 Arena Ultimax",
+    "desc": "Easy step-by-step Denuvo guide for Persona 4 Arena Ultimax (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "persona-5-tactica-2254740",
+    "appId": 2254740,
+    "title": "Persona 5 Tactica - 2254740",
+    "game": "Persona 5 Tactica",
+    "desc": "Easy step-by-step Denuvo guide for Persona 5 Tactica (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "pizza-house-simulator-4132330",
+    "appId": 4132330,
+    "title": "Pizza House Simulator - 4132330",
+    "game": "Pizza House Simulator",
+    "desc": "Default online co-op guide for Pizza House Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "shinobi-art-of-vengeance-2361770",
+    "appId": 2361770,
+    "title": "SHINOBI: Art of Vengeance - 2361770",
+    "game": "SHINOBI: Art of Vengeance",
+    "desc": "Easy step-by-step Denuvo guide for SHINOBI: Art of Vengeance (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "shred-a-billion-5472080",
+    "appId": 5472080,
+    "title": "SHRED A BILLION - 5472080",
+    "game": "SHRED A BILLION",
+    "desc": "Default online co-op guide for SHRED A BILLION using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "sonic-x-shadow-generations-2513280",
+    "appId": 2513280,
+    "title": "SONIC X SHADOW GENERATIONS - 2513280",
+    "game": "SONIC X SHADOW GENERATIONS",
+    "desc": "Easy step-by-step Denuvo guide for SONIC X SHADOW GENERATIONS (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "super-robot-wars-y-1909950",
+    "appId": 1909950,
+    "title": "SUPER ROBOT WARS Y - 1909950",
+    "game": "SUPER ROBOT WARS Y",
+    "desc": "Easy step-by-step Denuvo guide for SUPER ROBOT WARS Y (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "safari-tv-5118500",
+    "appId": 5118500,
+    "title": "Safari-TV - 5118500",
+    "game": "Safari-TV",
+    "desc": "Default online co-op guide for Safari-TV using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "serious-sam-shatterverse-2067210",
+    "appId": 2067210,
+    "title": "Serious Sam: Shatterverse - 2067210",
+    "game": "Serious Sam: Shatterverse",
+    "desc": "Default online co-op guide for Serious Sam: Shatterverse using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "shin-megami-tensei-v-vengeance-1875830",
+    "appId": 1875830,
+    "title": "Shin Megami Tensei V: Vengeance - 1875830",
+    "game": "Shin Megami Tensei V: Vengeance",
+    "desc": "Easy step-by-step Denuvo guide for Shin Megami Tensei V: Vengeance (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "sid-meier-s-civilization-vii-1295660",
+    "appId": 1295660,
+    "title": "Sid Meier's Civilization VII - 1295660",
+    "game": "Sid Meier's Civilization VII",
+    "desc": "Easy step-by-step Denuvo guide for Sid Meier's Civilization VII (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "sniper-elite-5-1029690",
+    "appId": 1029690,
+    "title": "Sniper Elite 5 - 1029690",
+    "game": "Sniper Elite 5",
+    "desc": "Easy step-by-step Denuvo guide for Sniper Elite 5 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "sniper-elite-resistance-2169200",
+    "appId": 2169200,
+    "title": "Sniper Elite: Resistance - 2169200",
+    "game": "Sniper Elite: Resistance",
+    "desc": "Easy step-by-step Denuvo guide for Sniper Elite: Resistance (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "soul-hackers-2-1777620",
+    "appId": 1777620,
+    "title": "Soul Hackers 2 - 1777620",
+    "game": "Soul Hackers 2",
+    "desc": "Easy step-by-step Denuvo guide for Soul Hackers 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "street-fighter-6-1364780",
+    "appId": 1364780,
+    "title": "Street Fighter 6 - 1364780",
+    "game": "Street Fighter 6",
+    "desc": "Easy step-by-step Denuvo guide for Street Fighter 6 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "supermarket-chaos-4800590",
+    "appId": 4800590,
+    "title": "Supermarket Chaos - 4800590",
+    "game": "Supermarket Chaos",
+    "desc": "Default online co-op guide for Supermarket Chaos using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "the-crew-motorfest-2698940",
+    "appId": 2698940,
+    "title": "The Crew Motorfest - 2698940",
+    "game": "The Crew Motorfest",
+    "desc": "Default online co-op guide for The Crew Motorfest using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "the-lord-of-the-rings-war-in-the-north-legacy-edition-2523770",
+    "appId": 2523770,
+    "title": "The Lord of the Rings: War in the North - Legacy Edition - 2523770",
+    "game": "The Lord of the Rings: War in the North - Legacy Edition",
+    "desc": "Default online co-op guide for The Lord of the Rings: War in the North - Legacy Edition using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "topspin-2k25-1785650",
+    "appId": 1785650,
+    "title": "TopSpin 2K25 - 1785650",
+    "game": "TopSpin 2K25",
+    "desc": "Easy step-by-step Denuvo guide for TopSpin 2K25 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "total-war-pharaoh-1937780",
+    "appId": 1937780,
+    "title": "Total War: PHARAOH - 1937780",
+    "game": "Total War: PHARAOH",
+    "desc": "Easy step-by-step Denuvo guide for Total War: PHARAOH (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "total-war-warhammer-364360",
+    "appId": 364360,
+    "title": "Total War: WARHAMMER - 364360",
+    "game": "Total War: WARHAMMER",
+    "desc": "Easy step-by-step Denuvo guide for Total War: WARHAMMER (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "total-war-warhammer-ii-594570",
+    "appId": 594570,
+    "title": "Total War: WARHAMMER II - 594570",
+    "game": "Total War: WARHAMMER II",
+    "desc": "Easy step-by-step Denuvo guide for Total War: WARHAMMER II (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "total-war-warhammer-iii-1142710",
+    "appId": 1142710,
+    "title": "Total War: WARHAMMER III - 1142710",
+    "game": "Total War: WARHAMMER III",
+    "desc": "Easy step-by-step Denuvo guide for Total War: WARHAMMER III (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "tourist-bus-simulator-953580",
+    "appId": 953580,
+    "title": "Tourist Bus Simulator - 953580",
+    "game": "Tourist Bus Simulator",
+    "desc": "Easy step-by-step Denuvo guide for Tourist Bus Simulator (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "train-sim-world-2-1282590",
+    "appId": 1282590,
+    "title": "Train Sim World 2 - 1282590",
+    "game": "Train Sim World 2",
+    "desc": "Easy step-by-step Denuvo guide for Train Sim World 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "twisted-party-4332910",
+    "appId": 4332910,
+    "title": "Twisted Party - 4332910",
+    "game": "Twisted Party",
+    "desc": "Default online co-op guide for Twisted Party using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "two-point-campus-1649080",
+    "appId": 1649080,
+    "title": "Two Point Campus - 1649080",
+    "game": "Two Point Campus",
+    "desc": "Easy step-by-step Denuvo guide for Two Point Campus (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "undisputed-1451190",
+    "appId": 1451190,
+    "title": "Undisputed - 1451190",
+    "game": "Undisputed",
+    "desc": "Easy step-by-step Denuvo guide for Undisputed (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "vacation-cafe-simulator-3196440",
+    "appId": 3196440,
+    "title": "Vacation Cafe Simulator - 3196440",
+    "game": "Vacation Cafe Simulator",
+    "desc": "Default online co-op guide for Vacation Cafe Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "waterpark-simulator-3293260",
+    "appId": 3293260,
+    "title": "Waterpark Simulator - 3293260",
+    "game": "Waterpark Simulator",
+    "desc": "Default online co-op guide for Waterpark Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "yakuza-kiwami-3-dark-ties-3937550",
+    "appId": 3937550,
+    "title": "Yakuza Kiwami 3 & Dark Ties - 3937550",
+    "game": "Yakuza Kiwami 3 & Dark Ties",
+    "desc": "Easy step-by-step Denuvo guide for Yakuza Kiwami 3 & Dark Ties (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "zone-of-the-enders-the-2nd-runner-mars-650510",
+    "appId": 650510,
+    "title": "ZONE OF THE ENDERS THE 2nd RUNNER : MARS - 650510",
+    "game": "ZONE OF THE ENDERS THE 2nd RUNNER : MARS",
+    "desc": "Easy step-by-step Denuvo guide for ZONE OF THE ENDERS THE 2nd RUNNER : MARS (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "iracing-studios-nascar-26-4883590",
+    "appId": 4883590,
+    "title": "iRacing Studios NASCAR 26 - 4883590",
+    "game": "iRacing Studios NASCAR 26",
+    "desc": "Default online co-op guide for iRacing Studios NASCAR 26 using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "over-the-hill-2929250",
+    "appId": 2929250,
+    "title": "over the hill - 2929250",
+    "game": "over the hill",
+    "desc": "Default online co-op guide for over the hill using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
     "id": "tiktok-live-voice",
     "appId": null,
     "title": "TikTok Live Voice",
@@ -684,21 +2128,6 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-10-01"
-  },
-  {
-    "id": "ea-sports-fc-27-4080220",
-    "appId": 4080220,
-    "title": "EA SPORTS FC™ 27 - 4080220",
-    "game": "EA SPORTS FC™ 27",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-09-28"
   },
   {
     "id": "fc-27-4080220",
@@ -7544,19 +8973,6 @@
     "date": "2026-07-18"
   },
   {
-    "id": "ea-sports-college-football-27-4032350",
-    "appId": 4032350,
-    "title": "EA SPORTS™ College Football 27 - 4032350",
-    "game": "EA SPORTS™ College Football 27",
-    "desc": "\"Tools Game Auto Update  Smart Apply\" is completed",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-16"
-  },
-  {
     "id": "unravel-two-1225570",
     "appId": 1225570,
     "title": "Unravel Two - 1225570",
@@ -7928,20 +9344,6 @@
     "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-05-26"
-  },
-  {
-    "id": "2215200-lego-batman-legacy-of-the-dark-knight",
-    "appId": 2215200,
-    "title": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
-    "game": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
-    "desc": "1) Unlock game  install at right SSD /HDD depends on requirements",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-24"
   },
   {
     "id": "forza-horizon-6-2483190-release-date-19-05-2026",
@@ -8382,21 +9784,6 @@
     "date": "2026-05-05"
   },
   {
-    "id": "borderlands-4-1285190",
-    "appId": 1285190,
-    "title": "Borderlands® 4 - 1285190",
-    "game": "Borderlands® 4",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-05"
-  },
-  {
     "id": "1020790-naruto-x-boruto-ultimate-ninja-storm-connections-online-patch",
     "appId": 1020790,
     "title": "1020790 NARUTO X BORUTO ULTIMATE NINJA STORM CONNECTIONS ONLINE PATCH",
@@ -8698,21 +10085,6 @@
     "date": "2026-05-04"
   },
   {
-    "id": "need-for-speed-unbound-1846380",
-    "appId": 1846380,
-    "title": "Need for Speed™ Unbound - 1846380",
-    "game": "Need for Speed™ Unbound",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-03"
-  },
-  {
     "id": "anno-117-pax-romana-3274580",
     "appId": 3274580,
     "title": "Anno 117 : Pax Romana - 3274580",
@@ -8901,19 +10273,6 @@
       "bypass"
     ],
     "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30"
-  },
-  {
-    "id": "added-mass-effect-andromeda-ea-bypass-1238000",
-    "appId": 1238000,
-    "title": "Added Mass Effect™: Andromeda EA Bypass - 1238000",
-    "game": "Mass Effect™: Andromeda",
-    "desc": "After patching, open game folder and run the game using MassEffectAndromeda.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-04-30"
   },
@@ -9181,19 +10540,6 @@
     "date": "2026-04-29"
   },
   {
-    "id": "added-call-of-duty-black-ops-6-campaign-1938090",
-    "appId": 1962663,
-    "title": "Added Call of Duty®: Black Ops 6 - Campaign - 1938090",
-    "game": "Call of Duty®: Black Ops 6 - Campaign",
-    "desc": "Game should be in Call of Duty (1938090), download the whole thing, make sure this 3 DLC is ticked",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
     "id": "added-denu-bypass-for-doom-the-dark-ages-3017860",
     "appId": 3017860,
     "title": "Added DENU bypass for Doom: The Dark Ages - 3017860",
@@ -9216,19 +10562,6 @@
       "online"
     ],
     "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
-    "id": "added-my-hero-academia-all-s-justice-online-patch-2362050",
-    "appId": 2362050,
-    "title": "Added  MY HERO ACADEMIA: All’s Justice online patch - 2362050",
-    "game": "MY HERO ACADEMIA: All’s Justice",
-    "desc": "open game folder and Launch the game via HeroGame\\Binaries\\Win64\\AJGAME.exe",
-    "tags": [
-      "online"
-    ],
-    "author": "MinamiRX20",
     "version": "1.0",
     "date": "2026-04-29"
   },
@@ -9474,19 +10807,6 @@
     "date": "2026-04-29"
   },
   {
-    "id": "dragon-age-inquisition-denuv0-and-ea-bypass-1222690",
-    "appId": 1222690,
-    "title": "Dragon Age™ Inquisition DENUV0 and EA bypass - 1222690",
-    "game": "Dragon Age™ Inquisition DENUV0 and",
-    "desc": "run game from inside folder DragonAgeInquisition.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
     "id": "echoes-of-elysium-online-patch-2644050",
     "appId": 2644050,
     "title": "Echoes of Elysium Online Patch  (2644050)",
@@ -9687,32 +11007,6 @@
       "coop"
     ],
     "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
-    "id": "star-wars-jedi-survivor-1774580",
-    "appId": 1774580,
-    "title": "STAR WARS Jedi: Survivor™ - 1774580",
-    "game": "STAR WARS Jedi: Survivor™",
-    "desc": "open SwGame/Binaries/Win64",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
-    "id": "stellar-blade-3489700",
-    "appId": 3489700,
-    "title": "Stellar Blade™ - 3489700",
-    "game": "Stellar Blade™",
-    "desc": "1. Download game Stellar Blade from Steam",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-04-29"
   },

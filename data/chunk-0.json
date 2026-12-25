@@ -1,293 +1,320 @@
 [
   {
-    "id": "tiktok-live-voice",
-    "appId": null,
-    "title": "TikTok Live Voice",
-    "game": "TikTok Live Voice",
-    "desc": "🎙️ TikTok Live Voice — Android APK (v1.6.7)",
+    "id": "ace-combat-8-wings-of-theve-2288340",
+    "appId": 2288340,
+    "title": "ACE COMBAT 8: WINGS OF THEVE - 2288340",
+    "game": "ACE COMBAT 8: WINGS OF THEVE",
+    "desc": "Default bypass guide for ACE COMBAT 8: WINGS OF THEVE using SUO.",
     "tags": [
-      "general"
+      "bypass",
+      "drm"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-12-24",
-    "content": "\n# TikTok Live Voice\n\n# 🎙️ TikTok Live Voice — Android APK (v1.6.7)\nHands-free voice assistant that reads your **TikTok LIVE** comments aloud in real time!\n\n### ✨ What It Can Do\n• **Live Comment Reader** — Paste `@username`, Live link, or share straight from TikTok\n• **Smart Fast Queue** — Automatically speeds up (`1.12x`–`1.42x`) when chat gets busy, drops stale comments & spam, keeps pitch natural\n• **Online & Offline Neural Voices** — Natural **Malay & English** (Male/Female) + 24+ downloadable offline Sherpa-ONNX packs\n• **Bluetooth Speaker Routing** — Auto-switches to BT speaker, volume slider & separate Alarm channel (mute TikTok, keep voice loud)\n• **Bad-Word Filter + Real 1000 Hz Beep** — Skip bad comments or censor with a beep + link/emoji/cooldown filter\n• **Shortform Auto-Sync** — Expands Malay/EN chat shortforms (`abg` → `abang`, `brp` → `berapa`)\n• **2 Live Modes:**\n  - **Live Product** — Buyer thank-yous, chime, order popups & quick manual shoutout\n  - **Live Streaming** — Hides all purchase UI, keeps comments, follows, shares & gifts\n\n### 📱 Quick Setup\n1. Download & install **TikTokVoice.apk** (Android 8.0+, ~45 MB)\n2. Pick **Live Product** or **Live Streaming**, paste your Live link / `@username`\n3. In **Settings**, choose speaker, language & voice, tap **Test Voice**\n4. Tap **Start Assistant** and go LIVE!\n\n### ⬇️ Download\n**Website:** https://tiktok-live-voice.pages.dev\n**Direct APK:** https://tiktok-live-voice.pages.dev/TikTokVoice.apk\n\n*(Play Protect friendly — no Notification Access required)*\n"
+    "date": "2026-12-25",
+    "content": "\n# ACE COMBAT 8: WINGS OF THEVE — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > ACE COMBAT 8: WINGS OF THEVE > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "suo-plugin",
-    "appId": null,
-    "title": "SUO PLUGIN",
-    "game": "SUO PLUGIN",
-    "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-21",
-    "content": "\n# SUO PLUGIN\n\n# 🎮 SUO Quick Button + Millennium Setup (Standalone)\n\nOne-click installer for **non-SCM users** — no extra folders or setup needed, just **one `.bat` file** with a clean Steam Dark GUI.\n\n### ✨ Features\n- 🖥️ ** ⚡ **One-click Install**: downloads & installs latest Steam Millennium + auto-enables **SUO Quick Button**\n- 🔎 **Direct CyberSteam Vault lookup**: shows SUO button on Steam Store game pages, search dropdown, and category/featured cards (snapped next to the price box)\n- 🔄 **Smart detection**: auto-detects Steam path, existing `SUO` / `SUO.star`, and SCM users (with safety warnings)\n- 📊 **Live progress bar** for download, install, and uninstall\n- 🧹 **Clean uninstall**: remove SUO only or both Millennium + SUO cleanly\n\n### 📥 How to Use\n1. Download `SUO-Millennium-Setup.bat`\n2. Double-click it (click **Yes** on the Admin prompt)\n3. Click **Install Millennium + SUO Plugin (Recommended)**\n4. Done — Steam restarts automatically!\n\n> ℹ️ **Already using SteamCloudManager (SCM)?** You don't need this tool — SCM already installs and manages the SUO plugin automatically.\n\n![Attached Image](assets/suo-plugin_1584506913339736064.png)\n\n---\n\nWhat This Tools Do?\n\n![Attached Image](assets/suo-plugin_1584510412106371175.gif)\n\n---\n\nHow To Install SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584513525278052454.gif)\n\n---\n\nHow To Uninstall SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584514997214515262.gif)\n\n---\n\n[Download SUO-Millennium-Setup.bat (0.0 MB)](assets/suo-plugin_1584515942451257374.bat)\n"
-  },
-  {
-    "id": "god-eater-2-rage-burst-438490",
-    "appId": 438490,
-    "title": "GOD EATER 2 Rage Burst - 438490",
-    "game": "GOD EATER 2 Rage Burst",
-    "desc": "Tutorial and guide for GOD EATER 2 Rage Burst.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-12-18",
-    "content": "\n# GOD EATER 2 Rage Burst - 438490\n\n1. Click bypass\n2. Play from Steam\n"
-  },
-  {
-    "id": "steamcloudmanager",
-    "appId": 760,
-    "title": "SteamCloudManager",
-    "game": "SteamCloudManager",
-    "desc": "New project to replace broken CloudRedirect",
+    "id": "atmosfar-1798230",
+    "appId": 1798230,
+    "title": "ATMOSFAR - 1798230",
+    "game": "ATMOSFAR",
+    "desc": "Default online co-op guide for ATMOSFAR using SUO.",
     "tags": [
       "online",
-      "bypass",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-10",
-    "content": "\n# SteamCloudManager\n\nNew project to replace broken CloudRedirect\n\n![Attached Image](assets/steamcloudmanager_1580559162734149642.png)\n\n---\n\n🚀 **SteamCloudManager v0.0.11 Released!**\n\n> **100% FREE Tool** — If anyone charges you for SteamCloudManager, it is a scam.\n\n### ✨ New Features\n- **SteamCloudManager Rebrand (`v0.0.11`):** Updated app identity, process naming, and public auto-updater endpoints\n- **G-Drive Sync & Failover:** Connect up to 3 Google Drive accounts with QR phone sign-in, snapshot history, and Auto Backup on Exit\n- **P2P Sync & Game Transfer:** Transfer saves and downloaded games across PCs/handhelds on your network, or move installed games between local drives with auto manifest registration\n- **Gamepad Hub:** Live controller battery level, button/stick/rumble tester, calibration, Steam Community layouts, and separate DS4/DS5 setup & pairing guides\n- **SUO Installer & Game Tags:** Install, Overwrite, Clean Install, or Uninstall SUO Engine with live status detection and CyberSteam Vault tags (`Bypass`, `Online`, `HV`, `Denuvo`)\n- **UI & Feedback:** Shell32-style animated transfer progress bar, online/offline header badge, and redesigned Interactive Guide\n\n### 🛠️ Bug Fixes & Improvements\n- Migrated Native Cloud save prefix from `cr/` to `st/` with automatic handling\n- Faster game launch by skipping blocking Valve cloud checks and handling Steam restart cloud sync cleanly\n- Fixed duplicate achievement entries, added delete warnings, and redesigned all popup/conflict/update dialogs\n- Enabled elevated admin execution and live dev test commands\n\n---\n\nHello and Happy Friday! These are my tools, modified (from open-source CloudRedirect) for our SUO community. Feel free to test them and give feedback; these tools are completely free.\n\nSupports bypass/online/HV save files.\n\n**Be the boss of your save data and handle it like a pro 😎**\n\n---\n\nHow To Move Game\n\n![Attached Image](assets/steamcloudmanager_1581337416327762070.gif)\n\n---\n\nHow To Verify File Integrity\n\n![Attached Image](assets/steamcloudmanager_1581514405844099113.gif)\n\n---\n\nHow To Uninstall Game\n\n![Attached Image](assets/steamcloudmanager_1581514933135212717.gif)\n\n---\n\nHow To Share Game Save\n\n![Attached Image](assets/steamcloudmanager_1581515477036048424.gif)\n\n---\n\nHow To Redeem Game Save\n\n![Attached Image](assets/steamcloudmanager_1581516014670323793.gif)\n\n---\n\nHow To See Playtime\n\n![Attached Image](assets/steamcloudmanager_1581517461340033074.gif)\n\n---\n\nHow To See Achievement and Reset It\n\n![Attached Image](assets/steamcloudmanager_1581518168730640384.gif)\n\n---\n\nHow To Setup Controller/GamePad\n\n![Attached Image](assets/steamcloudmanager_1581519257576013895.gif)\n\n---\n\nHow To Use SUO Installer\n\n![Attached Image](assets/steamcloudmanager_1581524369329492028.gif)\n\n---\n\nHow To Use Manifest Pinning(Advance User Only)\n\n![Attached Image](assets/steamcloudmanager_1581524998936592477.gif)\n\n---\n\nHow To Add Game Using Latest SCM\n\n![Attached Image](assets/steamcloudmanager_1584434803317678150.gif)\n\n---\n\nHow To Add Game Using Latest SCM (Steam Search Bar)\n\n![Attached Image](assets/steamcloudmanager_1584487302636380250.gif)\n\n---\n\n### New Features\n\n- Embedded Remote Save Monitor web dashboard (Grid & List views, vertical Steam posters via local librarycache + multi-CDN fallback, horizontal headers in List view, per-game LuaCloud-style detail page with Backups & Current Files download)\n- Remote title bar button & QR dialog for one-tap LAN Wi-Fi or Cloudflare Tunnel access (with Start/Stop Cloudflare button)\n- Pre-Rollback Diff Preview dialog showing Added, Overwrite, Local-only, and Identical files before restoring snapshots\n- In-Flight Exit Sync Barrier tracking background exit syncs, Drive backups, achievements, and P2P pushes with live title bar/tray status and safe updater waiting\n- Central AtomicFileWriter (.tmp + WriteThrough + atomic rename) and startup orphan snapshot reaper\n- Sudden shrink / all-zero SaveSafetyGuard blocking wiped or corrupted saves from overwriting cloud backups\n- SteamPipeWaitDialog warning popup that auto-closes and refreshes once Steam Cloud IPC (760) is online\n\n### Bug Fixes & Improvements\n\n- Engine-aware junk save filter blocking Godot/Vulkan shader caches, analytics/error logs, crash reports, and telemetry markers\n- Tightened fuzzy save folder matching, Roman numeral normalization, generic exe guards, and learned_save_paths.json sanity checks\n- Responsive Dashboard UniformGrid auto-filling rows cleanly across all screen resolutions\n- Hardened SUO uninstaller/clean install against file locks (process-tree kill, read-only clearing, retry loop)\n- Fixed Cloudflare Tunnel remote auth detection (CF-Connecting-IP / X-Forwarded-For) and duplicate AppID grouping in Remote monitor\n- Fixed 22+ audit bugs across C#, C++20, Lua plugins, and Python LZ4 packaging (including tooltip crash, DnsSwitcher quoting, P2P path traversal, achievement relock, AppUpdater 0.x.x comparison, and Native Cloud 760 syncstate repair) (v0.6.0)\n\n[Download SteamCloudManager.exe (18.4 MB)](assets/steamcloudmanager_1585565017410117735.exe)\n"
-  },
-  {
-    "id": "suo-tutorial",
-    "appId": null,
-    "title": "SUO Tutorial",
-    "game": "SUO",
-    "desc": "How To Add Folder Exclusion",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-06",
-    "content": "\n# SUO Tutorial\n\nNewbie Look Here ٩(^ᴗ^)۶\n\n---\n\nHow To off Antivirus\n\n![Attached Image](assets/suo-tutorial_1579145161944866846.gif)\n\n---\n\nHow To Add Folder Exclusion\n\n![Attached Image](assets/suo-tutorial_1579148345719390449.gif)\n\n---\n\nHow To Off Smart App Control(SAC)(Windows 11+)\n\n![Attached Image](assets/suo-tutorial_1579150603421225040.gif)\n\n---\n\nHow To Install SUO using Installer <#1571420255010422895>\n\n![Attached Image](assets/suo-tutorial_1579152683867181167.gif)\n\n---\n\nHow to add a game to Steam using SUO\n\n![Attached Image](assets/suo-tutorial_1579201163579101214.gif)\n\n---\n\nHow To Use Smart Apply\n\n![Attached Image](assets/suo-tutorial_1579208658544369704.gif)\n\n---\n\nHow To Enable Auto Update\n\n![Attached Image](assets/suo-tutorial_1582810042963464252.gif)\n\n---\n\nHow To Disable Auto Update\n\n![Attached Image](assets/suo-tutorial_1582810920294289500.gif)\n\n---\n\nHow To Verify File Integrity (right click)\n\n![Attached Image](assets/suo-tutorial_1582811559917518848.gif)\n\n---\n\nHow To Open Game Folder (right click)\n\n![Attached Image](assets/suo-tutorial_1582812249402114201.gif)\n\n---\n\nHow To Remove Game From SUO\n\n![Attached Image](assets/suo-tutorial_1582812976803618917.gif)\n\n---\n\nHow To Hide NSFW List\n\n![Attached Image](assets/suo-tutorial_1582813797603868872.gif)\n\n---\n\nHow To Change Into UI Big Picture\n\n![Attached Image](assets/suo-tutorial_1582819684586361033.gif)\n"
-  },
-  {
-    "id": "dragon-quest-monsters-the-withered-world-3681610",
-    "appId": 3681610,
-    "title": "DRAGON QUEST MONSTERS: The Withered World - 3681610",
-    "game": "DRAGON QUEST MONSTERS: The Withered World",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-04",
-    "content": "\n# DRAGON QUEST MONSTERS: The Withered World - 3681610\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/dragon-quest-monsters-the-withered-world-3681610_1578321955126509718.jpg)\n"
-  },
-  {
-    "id": "rayman-legends-retold-4084710",
-    "appId": 4084710,
-    "title": "Rayman Legends Retold - 4084710",
-    "game": "Rayman Legends Retold",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-04",
-    "content": "\n# Rayman Legends Retold - 4084710\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/rayman-legends-retold-4084710_1578467466785595442.jpg)\n"
-  },
-  {
-    "id": "rayman-origins-enhanced-edition-4315530",
-    "appId": 4315530,
-    "title": "Rayman Origins Enhanced Edition - 4315530",
-    "game": "Rayman Origins Enhanced Edition",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-04",
-    "content": "\n# Rayman Origins Enhanced Edition - 4315530\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/rayman-origins-enhanced-edition-4315530_1578467919762030652.jpg)\n"
-  },
-  {
-    "id": "hela-of-mice-magic-3161310",
-    "appId": 3161310,
-    "title": "Hela: of Mice & Magic - 3161310",
-    "game": "Hela: of Mice & Magic",
-    "desc": "1. Prepare EPIC GAMES account, sign up for an account.",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-12-03",
-    "content": "\n# Hela: of Mice & Magic - 3161310\n\nPrequisites\n1. Prepare EPIC GAMES account, sign up for an account.\n\nHow to Play\n1. Run game from inside the folder, click Hela.exe\n2. It will open web browser\n3. Login to Epic Games Account in the browser\n4. switch back to game\n5. Play online.\n\n![Attached Image](assets/hela-of-mice-magic-3161310_1578034131592421466.png)\n\n---\n\n> ⚠️ **BEFORE DOWNLOADING ON STEAM:**\n> You must unlock the game version in SUO first! Go to:\n> `SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 📋 **What You Need First**\n* **An Epic Games Account:** You will need this to play online. Make sure you create a free account before starting.\n\n### 🎮 **How to Play**\n1. **Launch the game:** Open your game folder and double-click **`Hela.exe`**.\n2. **Wait for your browser:** Your internet browser will pop up automatically.\n3. **Log in:** Sign in to your **Epic Games Account** on the webpage that opened.\n4. **Go back to the game:** Click back into the game window (or Alt+Tab to it).\n5. **Play:** You are now connected and ready to play online!\n"
-  },
-  {
-    "id": "optiscaler",
-    "appId": null,
-    "title": "OptiScaler",
-    "game": "OptiScaler",
-    "desc": "🚀 Boost Game FPS Easily with OptiClick (1Click OptiScaler)",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-29",
-    "content": "\n# OptiScaler\n\n# 🚀 Boost Game FPS Easily with OptiClick (1-Click OptiScaler)\n\n**OptiClick** is a simple app that automatically installs and manages **OptiScaler** for your games—giving you **DLSS, FSR, XeSS, and Frame Generation** for higher FPS without manually moving game files!\n\n### 💻 What Windows PCs Are Supported?\n* **OS:** **Windows 10** (64-bit) & **Windows 11** (including Windows handhelds like ROG Ally & Legion Go).\n* **GPU:** **NVIDIA** (GTX 10-series & all RTX), **AMD Radeon** (RX 5000+ & Ryzen handhelds), and **Intel Arc**.\n* **Games:** Automatically detects games from **Steam, Epic, GOG, and Xbox** that support DLSS, FSR 2+, or XeSS.\n\n> ⚠️ **WARNING: Single-Player Games Only!**\n> Do **NOT** use this in online multiplayer games (Valorant, Call of Duty, Fortnite, etc.). Anti-cheat systems will flag it and can ban your account.\n\n### 📥 Step 1: Download & Open OptiClick\n1. Go to the official page: <https://github.com/onehoon/OptiClick>\n2. Click **Releases** on the right side, download the latest Windows version, and extract/open **OptiClick**.\n\n### ⚙️ Step 2: 1-Click Install to Your Game\n1. OptiClick will automatically scan and list your installed PC games.\n2. Click the game you want to boost and hit **Install / Apply** (it downloads and sets up OptiScaler for you automatically).\n\n### 🎮 Step 3: Turn It On In-Game\n1. Launch your game and enable **DLSS** (or **FSR / XeSS**) in **Graphics Settings**.\n2. Press **`Insert`** while playing to open the OptiScaler menu, choose your upscaler / **Frame Generation**, and click **Save INI**!\n"
-  },
-  {
-    "id": "spotify-pro",
-    "appId": null,
-    "title": "Spotify Pro",
-    "game": "Spotify Pro",
-    "desc": "🎵 How to Get AdFree Spotify (Windows & Android)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-29",
-    "content": "\n# Spotify Pro\n\n# 🎵 How to Get Ad-Free Spotify (Windows & Android)\n\nFollow these simple steps to block ads and unlock extra features on Spotify.\n\n### 💻 For Windows PC\n1. **Install the right Spotify:** Make sure you downloaded Spotify from their official website (not the Microsoft Store app).\n2. **Open PowerShell:** Click your Windows **Start** button, type `PowerShell`, and open it (the blue window).\n3. **Copy, Paste & Run:** Hover over the box below, click the **Copy** icon on the right, paste it into PowerShell, and press **Enter**:\n```powershell\niex \"& { $(iwr -useb 'https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1') } -new_theme\"\"\n```\n4. **Follow the prompts:** Type `Y` and press **Enter** whenever it asks a question. Once finished, Spotify will launch ad-free!\n* **Official Page:** <https://github.com/SpotX-Official/SpotX>\n\n### 📱 For Android Phones\n1. **Delete your current Spotify:** Uninstall the regular Spotify app from your phone first (the patched app won't install if the original is still there).\n2. **Download the Patcher:** Open the link below to get **Morphe Manager** and follow the on-screen guide to build your ad-free Spotify app:\n* **Official Page:** <https://github.com/spicetify/morphe-patches>\n3. **Install & Log In:** Once it finishes building, tap **Install**, open the app, and log into your Spotify account as usual.\n"
-  },
-  {
-    "id": "fix-unknown-error",
-    "appId": null,
-    "title": "Fix Unknown Error",
-    "game": "Unknown Error",
-    "desc": "🛠️ Steam \"Unknown Error\" / Error 518 Fix (FixSteamUnknownError.bat)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-26",
-    "content": "\n# Fix Unknown Error\n\n## 🛠️ Steam \"Unknown Error\" / Error 518 Fix (`Fix-Steam-Unknown-Error.bat`)\n\nStill getting **Unknown Error** when downloading, updating, or launching a game on Steam?\nDownload and run **`Fix-Steam-Unknown-Error.bat`** attached below to safely repair or rebuild stuck `.acf` manifests.\n\n### 📋 How to Use\n1. Download **`Fix-Steam-Unknown-Error.bat`** and double-click it to run.\n2. The script scans all your Steam library folders and lists any stuck or errored games.\n3. Choose an option:\n   - **`[1]` Smart Heal Stuck `.acf` + Clear Cache** — Best first try. Clears `downloading`/`temp`/`httpcache`, fixes `StateFlags` & `UpdateResult`, and keeps games installed.\n   - **`[2]` Backup & Delete Stuck `.acf` Files** — Use this if Unknown Error keeps coming back. Deletes broken `.acf` files (with automatic backups) and refreshes Steam cache.\n   - **`[3]` Backup & Delete Specific AppID** — Enter a game's Steam AppID manually (e.g. `3241660`) to reset just that game's `.acf`.\n   - **`[4]` Restore Backed-Up `.acf` Files** — One-click undo if you want to restore deleted `.acf` files.\n\n### ⚠️ After Using Option `[2]` or `[3]`\n- Wait for Steam to finish restarting, then click **Install** on the game into the **same Steam library folder**.\n- Steam will say **\"Discovering existing files\"** and rebuild a clean `.acf` without redownloading your game.\n\n### 🔒 Safe Mode Guarantee\n- Your game files (`steamapps\\common`), saves, and Lua scripts are **never touched**.\n- Every deleted `.acf` is automatically backed up to `<Steam>\\cloud_redirect\\acf_backups\\`.\n\n![Attached Image](assets/fix-unknown-error_1575455035243102249.png)\n\n---\n\n[Download Fix-Steam-Unknown-Error.bat (0.0 MB)](assets/fix-unknown-error_1575474109880475668.bat)\n"
-  },
-  {
-    "id": "hoard-cloud-saves",
-    "appId": null,
-    "title": "Hoard - Cloud Saves",
-    "game": "Hoard - Cloud Saves",
-    "desc": "📦 Hoard Setup & Usage Guide",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-24",
-    "content": "\n# Hoard - Cloud Saves\n\n# 📦 Hoard Setup & Usage Guide\n-# Automatic, versioned game save backup & cross-device sync (Windows, Linux, SteamOS & macOS)\n\n## 📋 Overview\nHoard automatically detects 22,000+ games and emulators, watches your save folders in the background, and keeps a full version history so you can sync across PCs or roll back corrupted saves anytime.\n* **Hoard One (Cloud):** Free tier includes **2 GB storage**, up to **3 devices**, and full version history.\n* **Self-Hosted:** Run your own server via Docker/Unraid with no account or storage limits.\n\n## 1️⃣ Step 1: Download & Install\n1. Grab the desktop installer for your OS from [hoard.services](<https://hoard.services/>).\n2. Launch Hoard—it runs quietly in your system tray and starts automatically on boot.\n3. **Sign In:** Log in with Google or an email magic link for **Hoard One**, or enter your custom server URL and token if self-hosting.\n\n## 2️⃣ Step 2: Detect Your Games & Emulators\n1. Hoard automatically scans Steam, Epic, GOG, Xbox, Proton/Wine prefixes, and 20+ emulators using the Ludusavi database.\n2. If a title or emulator isn't listed automatically, add its save folder path manually in the **Library** tab.\n\n## 3️⃣ Step 3: Automatic Sync & Version Rollback\n* **Auto-Backup:** Every time your game saves, Hoard creates a verified snapshot in the background without touching open game files.\n* **Cross-Device Sync:** Close your game on one PC, let the tray icon finish syncing, and your latest save will be waiting on your second PC or Steam Deck.\n* **Roll Back a Save:** Close the game, open Hoard's **Library**, select the game, and restore any earlier snapshot version.\n\n![Attached Image](assets/hoard-cloud-saves_1574786593485492285.webp)\n"
-  },
-  {
-    "id": "impulse-trainer",
-    "appId": null,
-    "title": "Impulse Trainer",
-    "game": "Impulse Trainer",
-    "desc": "⚡ Impulse Setup & Usage Guide",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-24",
-    "content": "\n# Impulse Trainer\n\n# ⚡ Impulse Setup & Usage Guide\n-# Lightweight Windows client for game trainers (Overlay, Hotkeys & Phone Remote)\n\n## 1️⃣ Step 1: Set Up Official Wand (WeMod) First\nImpulse contains **no trainer binaries** of its own—it borrows your official Wand installation and login session.\n1. Download and install the official **Wand (WeMod)** desktop app from [wand.com/download](<https://www.wand.com/download>) (Windows 10/11 64-bit).\n2. Open **Wand** and **sign in** to your account *(a free account works)*.\n3. **Close Wand completely** *(check your Windows System Tray in the bottom-right corner and quit it if it's still running in the background)*.\n\n## 2️⃣ Step 2: Download & Launch Impulse\n1. Grab the latest `Impulse.exe` from [GitHub Releases](<https://github.com/tweak-for-me/impulse/releases>).\n2. Run `Impulse.exe` *(right-click -> **Run as administrator** if your game runs with elevated permissions)*.\n3. Impulse will automatically detect your Wand login and installed games.\n\n## 3️⃣ Step 3: Load a Game & Attach\n1. Pick a game from your library list, or click **`+ Add`** to manually browse and select your game's `.exe` file.\n2. Click **`Launch + Attach`** to start the game with mods ready, or launch your game normally first and click **`Attach`**.\n3. *(First-time use)* Wait a few seconds while Impulse downloads the trainer files for that specific game.\n\n## 🎮 Controls & Shortcuts\n* **In-Game Overlay:** Press `Ctrl + Shift + O` while in-game to open movable panels for mods, maps, and minimaps.\n* **Phone Remote:** Click the **Phone icon** in the top title bar -> toggle **Phone access** ON -> scan the QR code *(PC & phone must share the same Wi-Fi)*.\n* **Hotkeys & Presets:** Rebind mod hotkeys, pin favorites, or save mod states as **Collections**\n\n![Attached Image](assets/impulse-trainer_1574781477789630606.png)\n"
-  },
-  {
-    "id": "ludusavi-cloud-saves",
-    "appId": null,
-    "title": "Ludusavi - Cloud Saves",
-    "game": "Ludusavi - Cloud Saves",
-    "desc": "🛡️ Ludusavi Setup & Usage Guide",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-24",
-    "content": "\n# Ludusavi - Cloud Saves\n\n# 🛡️ Ludusavi Setup & Usage Guide\n-# Open-source PC game save backup & restore tool (Windows, Linux & macOS)\n\n## 📋 Overview\nLudusavi scans your PC for installed games across Steam, Epic, GOG, Ubisoft, EA, Xbox, Proton/Wine prefixes, and emulators—letting you back up all your local save files in one click without needing an account.\n\n## 1️⃣ Step 1: Download & Launch\n1. Grab the latest release for your OS from [GitHub Releases](<https://github.com/mtkennerly/ludusavi/releases>).\n2. Unzip the files into a permanent folder *(e.g., `C:\\Tools\\Ludusavi`)* and launch the Ludusavi app.\n3. *(Optional)* In the **Other** tab, set your preferred **Backup target directory** (such as a secondary drive, USB drive, or synced cloud folder like Google Drive/OneDrive).\n\n## 2️⃣ Step 2: Scan & Back Up Saves\n1. Open the **Backup** tab and click **`Preview`** to scan your system for all detected game saves.\n2. Uncheck any games you want to skip, or leave everything selected.\n3. Click **`Back up`** to copy all selected saves into clean, organized backup folders.\n\n## 3️⃣ Step 3: Restore Saves\n1. Close the game first so none of its save files are locked.\n2. Open the **Restore** tab and click **`Preview`** to list your available backups.\n3. Select the game (and snapshot version, if multiple exist) and click **`Restore`**.\n\n## 💡 Useful Tips\n* **Custom Save Paths:** If a game isn't detected automatically, add its save folder or registry path manually under the **Custom Games** tab.\n* **Cloud Sync Workaround:** Point Ludusavi's backup folder inside your local **OneDrive, Google Drive, or Dropbox** folder to automatically sync your backups across PCs.\n* **Playnite / Steam Deck:** Ludusavi integrates directly with Playnite and runs natively on Linux/SteamOS via Flatpak or AppImage.\n\n![Attached Image](assets/ludusavi-cloud-saves_1574787532388831272.gif)\n"
-  },
-  {
-    "id": "opensave-cloud-saves",
-    "appId": null,
-    "title": "OpenSave - Cloud Saves",
-    "game": "OpenSave - Cloud Saves",
-    "desc": "💾 OpenSave Setup & Usage Guide",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-24",
-    "content": "\n# OpenSave - Cloud Saves\n\n# 💾 OpenSave Setup & Usage Guide\n-# Open-source Steam save manager, backup tool & save swapper for Windows\n\n## 📋 Prerequisites\n* **OS:** Windows 10 or 11 (64-bit)\n* **Steam:** Installed locally with your game saves synced/downloaded *(close your game before restoring or swapping saves)*.\n\n## 1️⃣ Step 1: Download & Launch OpenSave\n1. Download the latest release ZIP/EXE from [GitHub Releases](<https://github.com/Liquid-co/OpenSave/releases>).\n2. Extract the archive to a permanent folder *(e.g., `C:\\Tools\\OpenSave`)* and run **`OpenSave.exe`**.\n3. OpenSave will automatically scan your Steam installation, user accounts, and detected game save folders.\n\n## 2️⃣ Step 2: Back Up & Restore Saves\n1. **Select Account & Game:** Choose your Steam profile (if multiple exist) and pick a game from the detected list.\n2. **Create Backup:** Click **`Backup`** to save a clean, timestamped snapshot of your current local save files.\n3. **Restore Save:** Select any previous snapshot from your backup list and click **`Restore`** *(always close the game first so Steam doesn't overwrite your restored files)*.\n\n## 3️⃣ Step 3: Import / Swap External Saves\n1. Download or extract the external save files you want to use.\n2. **Back up your existing save first** so you don't lose your original progress.\n3. Open the game's save directory directly via OpenSave's **Open Folder** button (or import the save archive) and replace the files with the new save.\n\n## 💡 Important Tips\n* **Steam Cloud Warning:** If Steam Cloud is enabled, launch the game immediately after restoring a save—or temporarily toggle off **Steam Cloud** in *Steam -> Game Properties -> General*—so Steam Cloud doesn't revert your local save back to the older cloud version.\n* **Custom Games:** If a non-Steam or custom game isn't auto-detected, add its save folder path manually in OpenSave.\n\n![Attached Image](assets/opensave-cloud-saves_1574784869341601955.png)\n\n---\n\nOpenSave - Cloud Saves\n"
-  },
-  {
-    "id": "call-of-duty-modern-warfare-2-10180",
-    "appId": 10180,
-    "title": "Call of Duty: Modern Warfare 2 - 10180",
-    "game": "Call of Duty: Modern Warfare 2",
-    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-23",
-    "content": "\n# Call of Duty: Modern Warfare 2 - 10180\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Extract folder and copy to game folder\n5) Play from steam\n\n![Attached Image](assets/call-of-duty-modern-warfare-2-10180_1574465336080863434.jpg)\n\n---\n\n[Download 2630.rar (0.0 MB)](assets/call-of-duty-modern-warfare-2-10180_1574465667216969888.rar)\n"
-  },
-  {
-    "id": "watermarkhide",
-    "appId": null,
-    "title": "WaterMarkHide",
-    "game": "WaterMarkHide",
-    "desc": "🛠️ Hide \"Test Mode\" & \"Windows Insider\" Watermark (While Keeping Test Mode ON)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-18",
-    "content": "\n# WaterMarkHide\n\n## 🛠️ Hide \"Test Mode\" & \"Windows Insider\" Watermark (While Keeping Test Mode ON)\n\nNeed `testsigning on` for unsigned drivers, mods, or custom tools—but tired of the **Test Mode** / **Windows Insider Preview** text sitting in the bottom-right corner of your desktop?\n\nStandard `bcdedit` commands turn off Test Mode completely, and third-party patchers often break on newer builds. This standalone `.bat` script patches Windows' local UI strings directly so the desktop stays clean while **Test Mode stays active**.\n\n---\n\n### ✨ What This Script Does\n* **Keeps `testsigning` Enabled:** Leaves your BCD boot configuration untouched so unsigned drivers continue working normally.\n* **Strips Both Watermarks:** Removes `Test Mode`, `Evaluation copy.`, and `Windows 10/11 Insider Preview` text from `shell32.dll.mui` and `basebrd.dll.mui`.\n* **100% Offline & Self-Contained:** No external downloads, no `winget` errors, and no third-party `.exe` files required.\n* **Auto-Detects Language & Admin Rights:** Automatically requests UAC elevation and detects your active Windows display language (`en-US`, `en-GB`, etc.).\n* **Safe Backup Included:** Saves untouched `.old` copies of the original `.mui` files before patching.\n\n---\n\n### 🚀 How to Run\n1. Download the attached **`Hide_Watermark.bat`** file \n2. **Double-click** `Hide_Watermark.bat` and click **Yes** on the Administrator prompt.\n3. Wait 2–3 seconds while Windows Explorer automatically restarts.\n4. Check the bottom-right corner—the watermark will be gone, and the terminal window will confirm `testsigning Yes`.\n\n> ⚠️ **Note:** Major Windows updates overwrite system UI files. If the watermark ever comes back after an update, just double-click the `.bat` file again.\n\n![Attached Image](assets/watermarkhide_1572902854887342170.png)\n\n\n[Download HideWatermark_Universal.bat (0.0 MB)](assets/watermarkhide_1572902855285936188.bat)\n\n---\n\nDeprecated , Please use <#1562130729255567360>\n"
-  },
-  {
-    "id": "suo-installer",
-    "appId": null,
-    "title": "SUO Installer",
-    "game": "SUO Installer",
-    "desc": "🎮 SUO Installer — Official Release",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-15",
-    "content": "\n# SUO Installer\n\n# 🎮 SUO Installer — Official Release\n\nA modernized, standalone desktop installer and manager featuring a clean dark UI, automated system diagnostics, and one-click maintenance.\n\n---\n\n### ✨ Key Features\n* 🔍 **Smart Client Detection** — Automatically detects your installation path and client process state.\n* ⚡ **One-Click Installation Modes**:\n  * `Overwrite Install` — Update existing files in place while preserving custom folders.\n  * `Clean Install` — Complete reset and fresh setup.\n  * `Remove / Uninstall` — Clean removal of all tool components.\n* 🛡️ **System Pre-Flight Checks** — Live indicators for network connectivity and Windows Defender / SAC protection layers.\n* 📦 **Auto-Fetch Releases** — Direct sync with the latest build payloads and release tags.\n* 📜 **Integrated Activity Console** — Real-time progress tracking, streaming downloads, and diagnostics.\n\n---\n\n### 📋 Requirements\n* **OS:** Windows 10 / 11 (x64)\n* **Runtime:** [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)\n\n---\n\n### 📥 Download\nGrab the latest standalone `.exe` from the attachments or releases channel below:\n\n![Attached Image](assets/suo-installer_1571421514585219093.png)\n\n---\n\n• Add persist Task Kill for SUO leftover\n• Rename \"Remove\" to \"Uninstall\" button\n\n[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1585324844432498848.exe)\n"
-  },
-  {
-    "id": "emulator",
-    "appId": null,
-    "title": "Emulator",
-    "game": "Emulator",
-    "desc": "🎮 Ultimate Windows Emulator Directory",
-    "tags": [
       "coop",
-      "crack",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# ATMOSFAR — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > ATMOSFAR > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "aliens-fireteam-elite-2-3448650",
+    "appId": 3448650,
+    "title": "Aliens: Fireteam Elite 2 - 3448650",
+    "game": "Aliens: Fireteam Elite 2",
+    "desc": "Default online co-op guide for Aliens: Fireteam Elite 2 using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Aliens: Fireteam Elite 2 — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Aliens: Fireteam Elite 2 > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "assassin-s-creed-revelations-201870",
+    "appId": 201870,
+    "title": "Assassin's Creed Revelations - 201870",
+    "game": "Assassin's Creed Revelations",
+    "desc": "Default bypass guide for Assassin's Creed Revelations using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Assassin's Creed Revelations — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Assassin's Creed Revelations > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "atomfall-801800",
+    "appId": 801800,
+    "title": "Atomfall - 801800",
+    "game": "Atomfall",
+    "desc": "Default bypass guide for Atomfall using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Atomfall — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Atomfall > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "bombanana-4656000",
+    "appId": 4656000,
+    "title": "BOMBANANA! - 4656000",
+    "game": "BOMBANANA!",
+    "desc": "Default online co-op guide for BOMBANANA! using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# BOMBANANA! — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > BOMBANANA! > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "bookshop-simulator-3467040",
+    "appId": 3467040,
+    "title": "Bookshop Simulator - 3467040",
+    "game": "Bookshop Simulator",
+    "desc": "Default online co-op guide for Bookshop Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Bookshop Simulator — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Bookshop Simulator > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "brick-by-brick-tidy-up-the-small-town-5228920",
+    "appId": 5228920,
+    "title": "Brick by Brick: Tidy Up the Small Town! - 5228920",
+    "game": "Brick by Brick: Tidy Up the Small Town!",
+    "desc": "Default online co-op guide for Brick by Brick: Tidy Up the Small Town! using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Brick by Brick: Tidy Up the Small Town! — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Brick by Brick: Tidy Up the Small Town! > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "captain-tsubasa-2-world-fighters-2172910",
+    "appId": 2172910,
+    "title": "CAPTAIN TSUBASA 2: WORLD FIGHTERS - 2172910",
+    "game": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
+    "desc": "Default bypass guide for CAPTAIN TSUBASA 2: WORLD FIGHTERS using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# CAPTAIN TSUBASA 2: WORLD FIGHTERS — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > CAPTAIN TSUBASA 2: WORLD FIGHTERS > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "code-vein-678960",
+    "appId": 678960,
+    "title": "CODE VEIN - 678960",
+    "game": "CODE VEIN",
+    "desc": "Easy step-by-step Denuvo guide for CODE VEIN (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
       "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-11-08",
-    "content": "\n# Emulator\n\n# 🎮 Ultimate Windows Emulator Directory\n> Complete collection of active emulators for PC. Click hyperlinked names to visit official repos & sites.\n\n### 🕹️ Multi-System & Arcades\n* [RetroArch](<https://www.retroarch.com/>) — Unified frontend running cores for 8-bit through 32-bit consoles.\n* [MAME](<https://www.mamedev.org/>) — Reference arcade & vintage computer hardware emulator.\n* [Ares](<https://ares-emu.net/>) — High-accuracy multi-system emulator (cycle-accurate).\n* [Mednafen](<https://mednafen.github.io/>) — Multi-system CLI emulator (PS1, Saturn, GBA, PC Engine).\n\n### 🟥 Nintendo Consoles\n* **NES:** [Mesen](<https://www.mesen.ca/>) • [FCEUX](<https://fceux.com/>)\n* **SNES:** [bsnes](<https://github.com/bsnes-emu/bsnes>) • [Snes9x](<https://www.snes9x.com/>)\n* **N64:** [Simple64](<https://simple64.github.io/>) • [Project64](<https://www.pj64-emu.com/>)\n* **GameCube / Wii:** [Dolphin](<https://dolphin-emu.org/>) — 4K+ upscaling, netplay, texture mods.\n* **Wii U:** [Cemu](<https://cemu.info/>) — 4K/60FPS+, motion controls, custom graphics packs.\n* **Switch:**\n  * [Eden / Eden-NX2](<https://github.com/>) — Standalone Yuzu continuation with Switch 2 experimental research.\n  * [Ryujinx](<https://ryujinx.org/>) — Accuracy-focused modern Switch emulation.\n  * [Torzu](<https://github.com/>) — Community fork with ongoing compatibility patches.\n\n### 🎒 Nintendo Handhelds\n* **GB / GBC / GBA:** [mGBA](<https://mgba.io/>) • [SameBoy](<https://sameboy.github.io/>)\n* **Nintendo DS:** [melonDS](<https://melonds.kuribo64.net/>) • [DeSmuME](<http://desmume.org/>)\n* **Nintendo 3DS:** [Lime3DS](<https://lime3ds.github.io/>) • [Panda3DS](<https://panda3ds.com/>)\n\n---\n\n### 🟦 Sony PlayStation\n\n**Classic & Handhelds:**\n* **PS1:** [DuckStation](<https://github.com/stenzek/duckstation>) — Upscaling, PGXP wobble fix, modern UI.\n* **PS2:** [PCSX2](<https://pcsx2.net/>) — Vulkan/DX12, widescreen, 60fps patches.\n* **PS3:** [RPCS3](<https://rpcs3.net/>) — High compatibility, 4K/60FPS upscaling.\n* **PSP:** [PPSSPP](<https://www.ppsspp.org/>) — Fast, lightweight, 4K rendering.\n* **PS Vita:** [Vita3K](<https://vita3k.org/>) — Experimental PS Vita emulator.\n\n**PS4 (Active Development):**\n* [shadPS4](<https://shadps4.net/>) — Leading PS4 emulator; boots 3D commercial titles (*Bloodborne*).\n* [fpPS4](<https://github.com/red-prig/fpPS4>) — Pascal-based layer; runs hundreds of 2D & indie games.\n* [Kyty](<https://github.com/Inori/Kyty>) — Early experimental PS4/PS5 compatibility layer.\n\n**⚠️ PS5 (Early Research & Experimental):**\n> *PS5 emulation is in its research infancy. Only homebrew, menus, and select light 2D software boot. Beware of fake .exe installer scams online.*\n* [KytyPS5](<https://github.com/>) — Community branch targeting PS5 graphics shaders & ELF booting.\n* [SharpEmu](<https://github.com/>) — C# open-source PS5 emulator with compatibility tracking.\n* [RPCSX](<https://github.com/>) — Experimental low-level PS4/PS5 layer by RPCS3 developers.\n* [Prosperity](<https://github.com/>) — Open-source low-level PS4/PS5 reverse-engineering emulator.\n\n---\n\n### 🟩 Microsoft Xbox\n* **Original Xbox:** [xemu](<https://xemu.app/>) — Low-level original Xbox emulation with upscaling.\n* **Xbox 360:** [Xenia](<https://xenia.jp/>) • [Xenia Canary](<https://github.com/xenia-canary/xenia-canary>) — Broad game patches, unlocked framerates, mouse hook.\n\n### 🌀 Sega\n* **Genesis / Mega Drive:** [BlastEm](<https://www.retrodev.com/blastem/>) • [Kega Fusion](<https://www.carpeludum.com/kega-fusion/>)\n* **Saturn:** [SSF](<http://retrowiki.net/>) • [YabaSanshiro](<https://uoyabause.org/>)\n* **Dreamcast:** [Flycast](<https://github.com/flyinghead/flycast>) • [Redream](<https://redream.io/>)\n\n### 🤖 Android on PC\n* [Google Play Games PC](<https://play.google.com/googleplaygames>) — Google's official native PC gaming platform.\n* [BlueStacks 5](<https://www.bluestacks.com/>) — High feature set, keymapping, multi-instance.\n* [MuMu Player](<https://www.mumuplayer.com/>) — Lightweight Android 12 environment by NetEase.\n* [LDPlayer](<https://www.ldplayer.net/>) — Optimized for high-framerate mobile titles.\n\n### 💾 Classic Computer & DOS\n* **MS-DOS:** [DOSBox-Staging](<https://dosbox-staging.github.io/>) • [DOSBox-X](<https://dosbox-x.com/>)\n* **Amiga / Commodore:** [WinUAE](<https://www.winuae.net/>) • [VICE](<https://vice-emu.sourceforge.io/>)\n\n---\n\n### 🛠️ All-In-One Emulation Hubs & Setup Tools\n* [EmuDeck](<https://www.emudeck.com/>) — Automated emulation manager that installs, configures, and maps controllers for all major emulators and frontends in one setup.\n* [RetroBat](<https://www.retrobat.org/>) — Dedicated Windows frontend suite based on EmulationStation, pre-configured with RetroArch and standalone emulators.\n* [LaunchBox](<https://www.launchbox-app.com/>) — Comprehensive game launcher and metadata manager for Windows.\n\n---\n\n### 📲 PC-on-Mobile Translation & Compatibility Layers\n> *Tools running x86/x64 Windows PC games on Android ARM devices via Wine, Box64/FEX, and DXVK.*\n* [Winlator](<https://github.com/brunodev85/winlator>) — Full Wine/Box86/Box64 container layer to run PC games on Android.\n* [Mobox](<https://github.com/olegos2/mobox>) — High-performance Termux-based PC gaming translation layer.\n* [Horizon-Emu](<https://github.com/>) — Lightweight Android container for running DirectX/Vulkan PC titles.\n* [GameHub](<https://github.com/tkashkin/GameHub>) — Open-source unified game library aggregator and frontend.\n* [DroidDeck](<https://github.com/>) — Automated emulator configuration and directory hub for Android handhelds.\n*  [Bannerlator](<https://github.com/The412Banner/Bannerlator>) — Shortcut and banner APK generator for Winlator containers to launch PC games directly from Android home screens.\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play CODE VEIN — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **CODE VEIN**.\n\n**2. Download the game**\nOpen **Steam**, find **CODE VEIN**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **CODE VEIN** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "crack-4312190",
+    "appId": 4312190,
+    "title": "CRACK - 4312190",
+    "game": "CRACK",
+    "desc": "Default online co-op guide for CRACK using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# CRACK — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > CRACK > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "call-of-duty-1938090",
+    "appId": 1938090,
+    "title": "Call of Duty - 1938090",
+    "game": "Call of Duty",
+    "desc": "Default bypass guide for Call of Duty using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Call of Duty — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Call of Duty > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "clawed-3394840",
+    "appId": 3394840,
+    "title": "Clawed - 3394840",
+    "game": "Clawed",
+    "desc": "Default online co-op guide for Clawed using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Clawed — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Clawed > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "crimson-moon-4317690",
+    "appId": 4317690,
+    "title": "Crimson Moon - 4317690",
+    "game": "Crimson Moon",
+    "desc": "Default online co-op guide for Crimson Moon using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Crimson Moon — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Crimson Moon > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "deathloop-1252330",
+    "appId": 1252330,
+    "title": "DEATHLOOP - 1252330",
+    "game": "DEATHLOOP",
+    "desc": "Easy step-by-step Denuvo guide for DEATHLOOP (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play DEATHLOOP — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **DEATHLOOP**.\n\n**2. Download the game**\nOpen **Steam**, find **DEATHLOOP**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **DEATHLOOP** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "dirt-5-1038250",
+    "appId": 1038250,
+    "title": "DIRT 5 - 1038250",
+    "game": "DIRT 5",
+    "desc": "Easy step-by-step Denuvo guide for DIRT 5 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play DIRT 5 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **DIRT 5**.\n\n**2. Download the game**\nOpen **Steam**, find **DIRT 5**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **DIRT 5** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "dead-rising-4-543460",
+    "appId": 543460,
+    "title": "Dead Rising 4 - 543460",
+    "game": "Dead Rising 4",
+    "desc": "Easy step-by-step Denuvo guide for Dead Rising 4 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Dead Rising 4 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Dead Rising 4**.\n\n**2. Download the game**\nOpen **Steam**, find **Dead Rising 4**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Dead Rising 4** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "dead-rising-deluxe-remaster-2527390",
+    "appId": 2527390,
+    "title": "Dead Rising Deluxe Remaster - 2527390",
+    "game": "Dead Rising Deluxe Remaster",
+    "desc": "Easy step-by-step Denuvo guide for Dead Rising Deluxe Remaster (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Dead Rising Deluxe Remaster — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Dead Rising Deluxe Remaster**.\n\n**2. Download the game**\nOpen **Steam**, find **Dead Rising Deluxe Remaster**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Dead Rising Deluxe Remaster** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "dub-together-5020310",
+    "appId": 5020310,
+    "title": "Dub Together - 5020310",
+    "game": "Dub Together",
+    "desc": "Default online co-op guide for Dub Together using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Dub Together — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Dub Together > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "dune-awakening-1172710",
+    "appId": 1172710,
+    "title": "Dune: Awakening - 1172710",
+    "game": "Dune: Awakening",
+    "desc": "Default bypass guide for Dune: Awakening using SUO.",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Dune: Awakening — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Dune: Awakening > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   }
 ]

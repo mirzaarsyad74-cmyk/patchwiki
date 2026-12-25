@@ -1,284 +1,284 @@
 [
   {
-    "id": "1196590-resident-evil-village-fix",
-    "appId": 1196590,
-    "title": "1196590 RESIDENT EVIL VILLAGE FIX",
-    "game": "RESIDENT EVIL VILLAGE",
-    "desc": "Tutorial and guide for RESIDENT EVIL VILLAGE.",
+    "id": "granblue-fantasy-relink-881020",
+    "appId": 881020,
+    "title": "Granblue Fantasy: Relink Online Fix",
+    "game": "Granblue Fantasy: Relink",
+    "desc": "Granblue Fantasy: Relink Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Granblue Fantasy: Relink Online Fix\n\n# Granblue Fantasy: Relink Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "resident-evil-2-883710",
+    "appId": 883710,
+    "title": "Resident Evil 2 Bypass",
+    "game": "Resident Evil 2",
+    "desc": "Resident Evil 2 Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Resident Evil 2 Bypass\n\n# Resident Evil 2 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "valheim-892970",
+    "appId": 892970,
+    "title": "Valheim Online Fix",
+    "game": "Valheim",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Valheim Online Fix\n\n# Valheim Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "god-eater-3-899440",
+    "appId": 899440,
+    "title": "GOD EATER 3 Online Fix",
+    "game": "GOD EATER 3",
+    "desc": "GOD EATER 3 Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# GOD EATER 3 Online Fix\n\n# GOD EATER 3 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "assassin-s-creed-iii-remastered-911400",
+    "appId": 911400,
+    "title": "Assassin's Creed III Remastered Bypass",
+    "game": "Assassin's Creed III Remastered",
+    "desc": "Assassin's Creed III Remastered Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Assassin's Creed III Remastered Bypass\n\n# Assassin's Creed III Remastered Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "dead-island-2-934700",
+    "appId": 934700,
+    "title": "Dead Island 2 Online Fix",
+    "game": "Dead Island 2",
+    "desc": "Dead Island 2 Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Dead Island 2 Online Fix\n\n# Dead Island 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "the-dark-pictures-anthology-man-of-medan-939850",
+    "appId": 939850,
+    "title": "The Dark Pictures Anthology: Man of Medan Online Fix",
+    "game": "The Dark Pictures Anthology: Man of Medan",
+    "desc": "The Dark Pictures Anthology: Man of Medan Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# The Dark Pictures Anthology: Man of Medan Online Fix\n\n# The Dark Pictures Anthology: Man of Medan Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "resident-evil-3-952060",
+    "appId": 952060,
+    "title": "Resident Evil 3 Bypass",
+    "game": "Resident Evil 3",
+    "desc": "Resident Evil 3 Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Resident Evil 3 Bypass\n\n# Resident Evil 3 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "grounded-962130",
+    "appId": 962130,
+    "title": "Grounded Online Fix",
+    "game": "Grounded",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Grounded Online Fix\n\n# Grounded Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "pacify-967050",
+    "appId": 967050,
+    "title": "Pacify Online Fix",
+    "game": "Pacify",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Pacify Online Fix\n\n# Pacify Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "bloody-spell-992300",
+    "appId": 992300,
+    "title": "嗜血印 Bloody Spell Bypass",
+    "game": "嗜血印 Bloody Spell",
+    "desc": "嗜血印 Bloody Spell Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# 嗜血印 Bloody Spell Bypass\n\n# 嗜血印 Bloody Spell Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "moving-out-996770",
+    "appId": 996770,
+    "title": "Moving Out Online Fix",
+    "game": "Moving Out",
+    "desc": "Moving Out Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Moving Out Online Fix\n\n# Moving Out Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "police-simulator-patrol-officers-997010",
+    "appId": 997010,
+    "title": "Police Simulator: Patrol Officers Online Fix",
+    "game": "Police Simulator: Patrol Officers",
+    "desc": "Police Simulator: Patrol Officers Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Police Simulator: Patrol Officers Online Fix\n\n# Police Simulator: Patrol Officers Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "the-sims-3-47890",
+    "appId": 47890,
+    "title": "The Sims 3 (47890)",
+    "game": "The Sims 3",
+    "desc": "Tutorial and guide for The Sims 3.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-09",
+    "content": "\n# The Sims 3 (47890)\n\n1. Click bypass \n2. Run **Run_Sims.exe**\n3. Enjoy the game\n\n![Attached Image](assets/the-sims-3-47890_1536015405955555408.png)\n"
+  },
+  {
+    "id": "steep-460920",
+    "appId": 460920,
+    "title": "Steep - 460920",
+    "game": "Steep",
+    "desc": "Double click on ! FirstLaunch.bat",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-07",
+    "content": "\n# Steep - 460920\n\nAfter Downloading Game\nClick BYPASS GAME\n- Then open the game folder\n- Double click on ```! FirstLaunch.bat```\n- Then run the game from ```Steep.exe```\n\n![Attached Image](assets/steep-460920_1535148727931764736.png)\n"
+  },
+  {
+    "id": "crimson-desert-3321460-2419900",
+    "appId": 2419900,
+    "title": "Crimson Desert - 3321460",
+    "game": "Crimson Desert",
+    "desc": "Crimson Desert - 3321460",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Kaunter Pertanyaan",
+    "version": "1.0",
+    "date": "2026-08-05",
+    "content": "\n# Crimson Desert - 3321460\n\n# Crimson Desert - 3321460\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
+    "id": "assassin-s-creed-shadows-assassin-s-creed-shadows",
+    "appId": 3159330,
+    "title": "A guide to play Assassin's Creed Shadow",
+    "game": "Assassin's Creed Shadows",
+    "desc": "A guide to play Assassin's Creed Shadow",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "yuumi",
+    "version": "1.0",
+    "date": "2026-08-05",
+    "content": "\n# A guide to play Assassin's Creed Shadow\n\n# A guide to play Assassin's Creed Shadow\n> ⚠️ **Warning:** If you ever use Hypervisor version of the game, please go to Steam Unlock Onennabe -> Library -> REMOVE HYPERVISOR PATCH first\n\n## **PLEASE MAKE SURE TO TURN ON SMART APPLY BY HEADING TO TOOLS > GAME AUTO UPDATE + REAL TIME PROTECTION IS DISABLED**\n\n1. In Steam Unlock Onennabe click `Unlock Game`\n2. Install the game in Steam\n3. Then in Steam Unlock Onennabe -> Library -> click on `Bypass Game`\n4. Press the `Bypass Game` again after its added to exclusion\n5. Play the game from Steam Unlock > Choose .exe.\n"
+  },
+  {
+    "id": "monster-hunter-stories-2-wings-of-ruin-1277400",
+    "appId": 1277400,
+    "title": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "desc": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "tags": [
+      "online"
+    ],
+    "author": "Anonymous",
+    "version": "1.0",
+    "date": "2026-08-05",
+    "content": "\n# 1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN\n\n# 1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN\n\n- After patching, start game from Steam\nOnline mode only available after the mission A Stranger in Black.\n"
+  },
+  {
+    "id": "microsoft-flight-simulator-v1-39-12-0-1250410",
+    "appId": 1250410,
+    "title": "Microsoft Flight Simulator v1.39.12.0 - 1250410",
+    "game": "Microsoft Flight Simulator v1.39.12.0",
+    "desc": "After patch, open game folder",
     "tags": [
       "general"
     ],
-    "author": "MinamiRX20",
+    "author": "The Weekdys",
     "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1196590 RESIDENT EVIL VILLAGE FIX\n\nFix for failed save data\n\nStart game from Steam\n"
+    "date": "2026-08-05",
+    "content": "\n# Microsoft Flight Simulator v1.39.12.0 - 1250410\n\nAfter patch, open game folder\n1. Right Click on GDK_Helper.bat\n2. Choose 3\n3. Choose 1\n# Ignore the failed warning in the GDK_Helper.bat\n\nIn game, sign in your own xbox account, \nIn game download 170GB\n\nPlay the game from steam.\n"
   },
   {
-    "id": "1237320-sonic-frontiers-bypass",
-    "appId": 1237320,
-    "title": "1237320 SONIC FRONTIERS BYPASS",
-    "game": "SONIC FRONTIERS",
-    "desc": "After bypass, run game from Steam",
+    "id": "palworld-1623730",
+    "appId": 1623730,
+    "title": "Palworld  - 1623730",
+    "game": "Palworld",
+    "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
     "tags": [
-      "bypass"
+      "online"
     ],
-    "author": "MinamiRX20",
+    "author": "The Weekdys",
     "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1237320 SONIC FRONTIERS BYPASS\n\nAfter bypass, run game from Steam\n"
-  },
-  {
-    "id": "1238840-battlefield-1-bypass",
-    "appId": 1238840,
-    "title": "1238840 BATTLEFIELD 1 BYPASS",
-    "game": "BATTLEFIELD 1",
-    "desc": "Download is pretty large around 300mb",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1238840 BATTLEFIELD 1 BYPASS\n\n-Download is pretty large around 300mb\n\n-After download patch, run game from bf1.exe inside the game installation folder.\n"
-  },
-  {
-    "id": "1272080-pay-day-3",
-    "appId": 1272080,
-    "title": "1272080 PAY DAY 3",
-    "game": "PAY DAY 3",
-    "desc": "<:5726toothymaw:1239134161835655198",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1272080 PAY DAY 3\n\n<:5726toothymaw:1239134161835655198>\n"
-  },
-  {
-    "id": "1359090-zero-hour-bypass",
-    "appId": 1359090,
-    "title": "1359090 ZERO HOUR BYPASS",
-    "game": "ZERO HOUR",
-    "desc": "After bypass, run game from steam,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1359090 ZERO HOUR BYPASS\n\n-After bypass, run game from steam,\n-Play offline mode story only.\n"
-  },
-  {
-    "id": "1609370-caravanners-co-op-open-world-camping-online-patch",
-    "appId": 1609370,
-    "title": "1609370 CARAVANNERS: CO-OP OPEN WORLD CAMPING ONLINE PATCH",
-    "game": "CARAVANNERS: CO-OP OPEN WORLD CAMPING",
-    "desc": "Tutorial and guide for CARAVANNERS: CO-OP OPEN WORLD CAMPING.",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1609370 CARAVANNERS: CO-OP OPEN WORLD CAMPING ONLINE PATCH\n\nStart game from steam\n"
-  },
-  {
-    "id": "1953520-wrc-generations-bypass",
-    "appId": 1953520,
-    "title": "1953520 WRC GENERATIONS BYPASS",
-    "game": "WRC GENERATIONS",
-    "desc": "Skip the account registration in game and play.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1953520 WRC GENERATIONS BYPASS\n\nSkip the account registration in game and play.\n"
-  },
-  {
-    "id": "2058180-judgment-bypass",
-    "appId": 2058180,
-    "title": "2058180 JUDGMENT BYPASS",
-    "game": "JUDGMENT",
-    "desc": "After patching, open game folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 2058180 JUDGMENT BYPASS\n\n-After patching, open game folder,\n-open runtime/media,\n-Start the game from Judgment.exe,\n-Disable antivirus as it might delete EMP.dll,\n-Support only until WIN 24H2\n"
-  },
-  {
-    "id": "2077750-rennsport",
-    "appId": 2077750,
-    "title": "2077750 RENNSPORT",
-    "game": "RENNSPORT",
-    "desc": "no bypass needed but u need to register account and login using the account in the game",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 2077750 RENNSPORT\n\nno bypass needed but u need to register account and login using the account in the game\nyou will be able to play online with official server\n"
-  },
-  {
-    "id": "2191500-vampire-bloodlord-rising",
-    "appId": 2191500,
-    "title": "2191500 VAMPIRE: BLOODLORD RISING",
-    "game": "VAMPIRE: BLOODLORD RISING",
-    "desc": "Start game from Steam and then login to epic games",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 2191500 VAMPIRE: BLOODLORD RISING\n\n-After patch\n-Start game from Steam and then login to epic games\n"
-  },
-  {
-    "id": "287700-metal-gear-solid-v-the-phantom-pain",
-    "appId": 287700,
-    "title": "287700 METAL GEAR SOLID V: THE PHANTOM PAIN",
-    "game": "METAL GEAR SOLID V: THE PHANTOM PAIN",
-    "desc": "Patch and then play from steam",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 287700 METAL GEAR SOLID V: THE PHANTOM PAIN\n\nExclusive for Onennabe\n\nPatch and then play from steam\n\n![Attached Image](assets/287700-metal-gear-solid-v-the-phantom-pain_1500854126832255158.png)\n"
-  },
-  {
-    "id": "3501070-car-service-together",
-    "appId": 3501070,
-    "title": "3501070 CAR SERVICE TOGETHER",
-    "game": "CAR SERVICE TOGETHER",
-    "desc": "Tutorial and guide for CAR SERVICE TOGETHER.",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3501070 CAR SERVICE TOGETHER\n\n-run game from Steam\n"
-  },
-  {
-    "id": "3569500-card-shop-simulator-online",
-    "appId": 3569500,
-    "title": "3569500 CARD SHOP SIMULATOR ONLINE",
-    "game": "CARD SHOP SIMULATOR",
-    "desc": "Tutorial and guide for CARD SHOP SIMULATOR.",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3569500 CARD SHOP SIMULATOR ONLINE\n\n-run game from Steam\n"
-  },
-  {
-    "id": "3681010-nioh-3-online-patch",
-    "appId": 3681010,
-    "title": "3681010 NIOH 3 ONLINE PATCH",
-    "game": "NIOH 3",
-    "desc": "After patch, play game from Steam,",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3681010 NIOH 3 ONLINE PATCH\n\n-After patch, play game from Steam,\n-Make sure antivirus is disabled before starting game,\n-Progress through story first before unlocking story co-op mode.\n"
-  },
-  {
-    "id": "47790-medal-of-honor-ea-bypass",
-    "appId": 47790,
-    "title": "47790 MEDAL OF HONOR EA BYPASS",
-    "game": "MEDAL OF HONOR",
-    "desc": "Tutorial and guide for MEDAL OF HONOR.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 47790 MEDAL OF HONOR EA BYPASS\n\nPlay from Steam.\n"
-  },
-  {
-    "id": "49540-bypass-for-aliens-colonial-marines",
-    "appId": 49540,
-    "title": "49540 BYPASS FOR ALIENS: COLONIAL MARINES",
-    "game": "ALIENS: COLONIAL MARINES",
-    "desc": "After patch, open game folder and then open Binaries  Win32",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 49540 BYPASS FOR ALIENS: COLONIAL MARINES\n\n-After patch, open game folder and then open Binaries > Win32\n\" C:\\SteamLibrary\\steamapps\\common\\Aliens Colonial Marines\\Binaries\\Win32\"\n-Right click ACM.exe , run as administrator\n\n![Attached Image](assets/49540-bypass-for-aliens-colonial-marines_1500857490592633003.png)\n"
-  },
-  {
-    "id": "55150-bypass-for-warhammer-40k-space-marine-anniversary-edition",
-    "appId": 55150,
-    "title": "55150 bypass for Warhammer 40k Space Marine Anniversary Edition",
-    "game": "Warhammer 40k Space Marine Anniversary Edition",
-    "desc": "Make sure turn off antivirus, the crack is detected heavily by win defender",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 55150 bypass for Warhammer 40k Space Marine Anniversary Edition\n\n-Make sure turn off antivirus, the crack is detected heavily by win defender\n\n-After patch, run game from Steam\n"
-  },
-  {
-    "id": "55230-bypass-for-saints-row-the-third",
-    "appId": 55230,
-    "title": "55230 BYPASS FOR SAINTS ROW THE THIRD",
-    "game": "SAINTS ROW THE THIRD",
-    "desc": "After patch, run game from Steam or Launch from inside folder",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 55230 BYPASS FOR SAINTS ROW THE THIRD\n\nAfter patch, run game from Steam or Launch from inside folder\n"
-  },
-  {
-    "id": "633230-naruto-to-boruto-shinobi-striker",
-    "appId": 633230,
-    "title": "633230 NARUTO TO BORUTO: SHINOBI STRIKER",
-    "game": "NARUTO TO BORUTO: SHINOBI STRIKER",
-    "desc": "After bypass, open game folder and run game from SmartSteamLoaderx64.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 633230 NARUTO TO BORUTO: SHINOBI STRIKER\n\nAfter bypass, open game folder and run game from SmartSteamLoader_x64.exe\nPlay offline\n"
-  },
-  {
-    "id": "916440-anno-1800-bypass",
-    "appId": 916440,
-    "title": "916440 ANNO 1800 BYPASS",
-    "game": "ANNO 1800",
-    "desc": "After patching, run the game from inside folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 916440 ANNO 1800 BYPASS\n\n-After patching, run the game from inside folder,\nBin/Win64/Anno1800.exe\n\nor try run from Steam\n"
+    "date": "2026-08-05",
+    "content": "\n# Palworld  - 1623730\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted.\n\n# IN STEAM UNLOCK ONENNABE\n1. Upon Unlocking game, it is advisable to go to Tools > Game Auto \n2. Update and click Smart Apply\nRefer here: \nhttps://steamunlockonennabe.click/docs/updating-games/\n\nOnce Done, Install the game.\n\n# First time & REPEAT THIS STEP\n1. Open the game folder via Steam Unlock Onennabe https://steamunlockonennabe.click/docs/library-tab/#browse-local-files, go to \n```Pal\\Binaries\\Win64\\FreeTP```\n2. Delete **token.dat**\n3. Start the game from Steam.\n4. Web browser will automatically open and it will request to login to EPIC and allow Pocket Pairs to connect.\n4. Ignore the Error: EOS Login Timeout, as it is waiting for the web browser to complete login.\n\n# YOU HAVE TO DO THIS EVERYTIME STARTING THE GAME.\n\n![Attached Image](assets/palworld-1623730_1534488033729056918.png)\n\n\n![Attached Image](assets/palworld-1623730_1534488034173522101.png)\n\n---\n\n# Updated to version 5 online patch, no longer need to delete token.dat\n"
   }
 ]

@@ -1,290 +1,282 @@
 [
   {
-    "id": "monster-hunter-stories-2-wings-of-ruin-1277400",
-    "appId": 1277400,
-    "title": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "desc": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "id": "mage-arena-3716600",
+    "appId": 3716600,
+    "title": "Mage Arena Online Fix",
+    "game": "Mage Arena",
+    "desc": "Mage Arena Online Fix",
     "tags": [
       "online"
     ],
-    "author": "Anonymous",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-08-05",
-    "content": "\n# 1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN\n\n# 1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN\n\n- After patching, start game from Steam\nOnline mode only available after the mission A Stranger in Black.\n"
+    "date": "2026-08-11",
+    "content": "\n# Mage Arena Online Fix\n\n# Mage Arena Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "microsoft-flight-simulator-v1-39-12-0-1250410",
-    "appId": 1250410,
-    "title": "Microsoft Flight Simulator v1.39.12.0 - 1250410",
-    "game": "Microsoft Flight Simulator v1.39.12.0",
-    "desc": "After patch, open game folder",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-05",
-    "content": "\n# Microsoft Flight Simulator v1.39.12.0 - 1250410\n\nAfter patch, open game folder\n1. Right Click on GDK_Helper.bat\n2. Choose 3\n3. Choose 1\n# Ignore the failed warning in the GDK_Helper.bat\n\nIn game, sign in your own xbox account, \nIn game download 170GB\n\nPlay the game from steam.\n"
-  },
-  {
-    "id": "palworld-1623730",
-    "appId": 1623730,
-    "title": "Palworld  - 1623730",
-    "game": "Palworld",
-    "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
+    "id": "shift-at-midnight-3722330",
+    "appId": 3722330,
+    "title": "Shift At Midnight Online Fix",
+    "game": "Shift At Midnight",
+    "desc": "Shift At Midnight Online Fix",
     "tags": [
       "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-08-05",
-    "content": "\n# Palworld  - 1623730\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted.\n\n# IN STEAM UNLOCK ONENNABE\n1. Upon Unlocking game, it is advisable to go to Tools > Game Auto \n2. Update and click Smart Apply\nRefer here: \nhttps://steamunlockonennabe.click/docs/updating-games/\n\nOnce Done, Install the game.\n\n# First time & REPEAT THIS STEP\n1. Open the game folder via Steam Unlock Onennabe https://steamunlockonennabe.click/docs/library-tab/#browse-local-files, go to \n```Pal\\Binaries\\Win64\\FreeTP```\n2. Delete **token.dat**\n3. Start the game from Steam.\n4. Web browser will automatically open and it will request to login to EPIC and allow Pocket Pairs to connect.\n4. Ignore the Error: EOS Login Timeout, as it is waiting for the web browser to complete login.\n\n# YOU HAVE TO DO THIS EVERYTIME STARTING THE GAME.\n\n![Attached Image](assets/palworld-1623730_1534488033729056918.png)\n\n\n![Attached Image](assets/palworld-1623730_1534488034173522101.png)\n\n---\n\n# Updated to version 5 online patch, no longer need to delete token.dat\n"
+    "date": "2026-08-11",
+    "content": "\n# Shift At Midnight Online Fix\n\n# Shift At Midnight Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "suicide-squad-kill-the-justice-league-315210",
-    "appId": 315210,
-    "title": "Suicide Squad Kill the Justice League - 315210",
-    "game": "Suicide Squad Kill the Justice League",
-    "desc": "After downloading game and BYPASS GAME, run the game from SUO and choose newSuicideSquadKTJL.exe.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-05",
-    "content": "\n# Suicide Squad Kill the Justice League - 315210\n\nAfter downloading game and BYPASS GAME, run the game from SUO and choose new-SuicideSquad_KTJL.exe.\n\n![Attached Image](assets/suicide-squad-kill-the-justice-league-315210_1534621979926331442.png)\n"
-  },
-  {
-    "id": "vbs",
-    "appId": 512,
-    "title": "#VBS",
-    "game": "VBS",
-    "desc": "Guide Disable Windows Hello",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# #VBS\n\n## Guide Disable Windows Hello\n\nhttps://www.youtube.com/watch?v=Vzm2YQDcsfw\n\n![Attached Image](assets/vbs_1534219090212688134.jpg)\n\n---\n\n#VBS\n\n---\n\nv2.0\n\nTemporary removes AVX-512 support for the session to make HV work with newer Denuvo versions\n\n[Download VBS_2.0.cmd (0.1 MB)](assets/vbs_1570052296174346381.cmd)\n"
-  },
-  {
-    "id": "jurassic-world-evolution-3-2958130",
-    "appId": 2958130,
-    "title": "Jurassic world Evolution 3 - 2958130",
-    "game": "Jurassic world Evolution 3",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# Jurassic world Evolution 3 - 2958130\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n# game updated to latest 1.4.2 version, \n1. redownload from server\n2. redo another hypervisor bypass \nto get latest update\n"
-  },
-  {
-    "id": "metaphor-refantazio-2679460",
-    "appId": 2679460,
-    "title": "Metaphor: ReFantazio - 2679460",
-    "game": "Metaphor: ReFantazio",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-08-04",
-    "content": "\n# Metaphor: ReFantazio - 2679460\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
-  },
-  {
-    "id": "far-cry-5-552520",
-    "appId": 552520,
-    "title": "Far Cry 5 - 552520",
-    "game": "Far Cry 5",
-    "desc": "After Bypass, run game from SUO, choose exe FarCry5.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# Far Cry 5 - 552520\n\nAfter Bypass, run game from SUO, choose exe FarCry5.exe\n\n![Attached Image](assets/far-cry-5-552520_1533373335499440239.png)\n"
-  },
-  {
-    "id": "no-man-s-sky-275850",
-    "appId": 275850,
-    "title": "No Man's Sky - 275850",
-    "game": "No Man's Sky",
-    "desc": "To be able to play this game, since there are no online patch or bypass.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# No Man's Sky - 275850\n\nTo be able to play this game, since there are no online patch or bypass.\n\nGo to SUO > Library > No Man Sky > Enable Online Function.\n\nFully unlock but single player only.\n"
-  },
-  {
-    "id": "red-dead-redemption-2668510",
-    "appId": 2668510,
-    "title": "Red Dead Redemption - 2668510",
-    "game": "Red Dead Redemption",
-    "desc": "After Bypass, run game from SUO, choose .exe, choose PlayRDR.exe, or open folder and run game from the folder.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# Red Dead Redemption - 2668510\n\nAfter Bypass, run game from SUO, choose .exe, choose PlayRDR.exe, or open folder and run game from the folder.\n\n![Attached Image](assets/red-dead-redemption-2668510_1533374516762382407.png)\n"
-  },
-  {
-    "id": "responding-2658040",
-    "appId": 2658040,
-    "title": "Responding - 2658040",
-    "game": "Responding",
-    "desc": "To be able to play this game, go to the SUO  Library  find the game Responding  Enable Online Function",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# Responding - 2658040\n\nTo be able to play this game, go to the SUO > Library > find the game Responding > Enable Online Function\n\n-# but this game is shit\n"
-  },
-  {
-    "id": "the-dark-pictures-anthology-house-of-ashes-1281590",
-    "appId": 1281590,
-    "title": "The Dark Pictures Anthology: House of Ashes - 1281590",
-    "game": "The Dark Pictures Anthology: House of Ashes",
-    "desc": "After bypass, Run game from SUO, choose HouseOfAshes.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# The Dark Pictures Anthology: House of Ashes - 1281590\n\nAfter bypass, Run game from SUO, choose HouseOfAshes.exe\n\n![Attached Image](assets/the-dark-pictures-anthology-house-of-ashes-1281590_1533374127728234616.png)\n\n---\n\nThe Dark Pictures Anthology: House of Ashes - 1281590\n"
-  },
-  {
-    "id": "1501310-the-ranchers-new-beginning",
-    "appId": 1501310,
-    "title": "1501310 - The Ranchers New Beginning",
-    "game": "The Ranchers New Beginning",
-    "desc": "After finish downloading the game, click Patch Standalone in Library  The Ranchers  Patch Standalone",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-01",
-    "content": "\n# 1501310 - The Ranchers New Beginning\n\nAfter finish downloading the game, click Patch Standalone in Library > The Ranchers > Patch Standalone\n\nHow to Play?\n- While still in the same Library > The Ranchers. Click Play > Choose .exe or bat\n- Choose \"onennabe_launcher.exe\"\n\n![Attached Image](assets/1501310-the-ranchers-new-beginning_1533022209855983656.png)\n"
-  },
-  {
-    "id": "928960-godfall-ultimate-edition",
-    "appId": 928960,
-    "title": "928960 - Godfall Ultimate Edition",
-    "game": "Godfall Ultimate Edition",
-    "desc": "Then Click Play  Choose .exe or bat  Choose EOSAuthLauncher.exe",
+    "id": "dark-souls-iii-374320",
+    "appId": 374320,
+    "title": "DARK SOULS™ III Online Fix",
+    "game": "DARK SOULS™ III",
+    "desc": "DARK SOULS™ III Online Fix",
     "tags": [
       "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-08-01",
-    "content": "\n# 928960 - Godfall Ultimate Edition\n\nAfter Downloading Game\n- Run Online Patch\n- Then Click Play > Choose .exe or bat > Choose EOSAuthLauncher.exe\n- Login to your EPIC Account once the browser opened.\n- Proceed with game, enjoy.\n\n![Attached Image](assets/928960-godfall-ultimate-edition_1533036736945586307.png)\n\n\n![Attached Image](assets/928960-godfall-ultimate-edition_1533036737448644688.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# DARK SOULS™ III Online Fix\n\n# DARK SOULS™ III Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "how-to-fix-cloud-sync-error",
-    "appId": null,
-    "title": "How To fix Cloud sync Error",
-    "game": "How To fix Cloud sync Error",
-    "desc": "Steam  setting  Cloud  Enable Steam Cloud  off/disable",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-07-28",
-    "content": "\n# How To fix Cloud sync Error\n\n## Disable Cloud save\n```Steam > setting > Cloud > Enable Steam Cloud > off/disable```\n\n# How to save game progress to Cloud\n\nMethod 1\nUse cloudredirect <#1495014736515829760>  https://steamunlockonennabe.click/docs/cloudredirect/\n\nMethod 2\nUse Suo Cloud save\nhttps://steamunlockonennabe.click/docs/cloud-save-settings\n"
-  },
-  {
-    "id": "assassin-s-creed-shadows-3159330",
-    "appId": 3159330,
-    "title": "Assassin's Creed Shadows - 3159330",
-    "game": "Assassin's Creed Shadows",
-    "desc": "If you ever use Hypervisor version of the game, please go to Steam Unlock Onennabe  Library  REMOVE HYPERVISOR PATCH first",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-18",
-    "content": "\n# Assassin's Creed Shadows - 3159330\n\nIf you ever use Hypervisor version of the game, please go to **Steam Unlock Onennabe -> Library -> REMOVE HYPERVISOR PATCH** first\n\n1. Click Update Game or Unlock Game\n2. Install game in steam\n3. Then **Steam Unlock Onennabe -> Library -> Bypass Game\n4. Press 2nd time Bypass Game after it add to exclusion\n5. Play the game from Steam Unlock > Choose .exe.\n\n![Attached Image](assets/assassin-s-creed-shadows-3159330_1527925551627767898.png)\n"
-  },
-  {
-    "id": "ea-sports-college-football-27-4032350",
-    "appId": 4032350,
-    "title": "EA SPORTS™ College Football 27 - 4032350",
-    "game": "EA SPORTS™ College Football 27",
-    "desc": "\"Tools Game Auto Update  Smart Apply\" is completed",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-16",
-    "content": "\n# EA SPORTS™ College Football 27 - 4032350\n\nInstall Game, Make sure \n\"**Tools> Game Auto Update > Smart Apply**\" is completed\nApply Bypass Game from Library in SUO.\nPlay from SUO, choose exe and select CollegeFB27.exe\n\n![Attached Image](assets/ea-sports-college-football-27-4032350_1527179897452368004.png)\n"
-  },
-  {
-    "id": "unravel-two-1225570",
-    "appId": 1225570,
-    "title": "Unravel Two - 1225570",
-    "game": "Unravel Two",
-    "desc": "After installation complete.",
+    "id": "together-moon-escape-3744430",
+    "appId": 3744430,
+    "title": "Together: Moon Escape Online Fix",
+    "game": "Together: Moon Escape",
+    "desc": "Together: Moon Escape Online Fix",
     "tags": [
       "online"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-15",
-    "content": "\n# Unravel Two - 1225570\n\nAfter installation complete.\nClick Online Patch, then do below steps, make sure steam is running.\n\n**Activating Steam Remote Play**\n1. Press Windows + R ; \n2. Copy ```steam://install/349620```\nand then paste the text field and click OK ; \n3. Start installing BlastZone 2 Demo for a couple of seconds, stop and delete; \n4. Open Folder and then Launch the game from UnravelTwo.exe\n"
+    "date": "2026-08-11",
+    "content": "\n# Together: Moon Escape Online Fix\n\n# Together: Moon Escape Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   },
   {
-    "id": "wild-hearts-1938010",
-    "appId": 1938010,
-    "title": "WILD HEARTS - 1938010",
-    "game": "WILD HEARTS",
-    "desc": "1. Unlock game as usual from Steam Unlock",
+    "id": "anno-2205-375910",
+    "appId": 375910,
+    "title": "Anno 2205 Bypass",
+    "game": "Anno 2205",
+    "desc": "1. Download the game from Steam.",
     "tags": [
-      "bypass",
-      "drm"
+      "bypass"
     ],
-    "author": "The Weekdys",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-13",
-    "content": "\n# WILD HEARTS - 1938010\n\n1. Unlock game as usual from Steam Unlock\n2. From Steam Unlock > Tools > Game Auto Update > Open > Smart Apply\n3. Download game from Steam\n4. Bypass Game\n**\nHow to play**\n1. **MAKE SURE EA APP IS CLOSE OR SHUT IT DOWN**\n2. From Steam Unlock > Library > Play > Choose .exe > choose **WILD HEARTS.exe**\n\n![Attached Image](assets/wild-hearts-1938010_1526166791343313028.png)\n\n---\n\n**Karakuri Edition + preorder unlock**\n1. Download the save game attached\n2. Open WIN + R, copy below\n```shell:personal\\KoeiTecmo```\n3. Paste into the text field, press Enter\n4. Open the KoeiTecmo.rar, drag and drop **KoeiTecmo** inside the .rar into the opened Documents folder from step 3.\n5. Replaced if prompted.\n6. Start Game.\n\n[Download KoeiTecmo.rar (0.0 MB)](assets/wild-hearts-1938010_1526169537496748152.rar)\n\n\n![Attached Image](assets/wild-hearts-1938010_1526169537798475786.png)\n"
+    "date": "2026-08-11",
+    "content": "\n# Anno 2205 Bypass\n\n# Anno 2205 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   },
   {
-    "id": "echoes-of-aincrad-2244210",
-    "appId": 2244210,
-    "title": "Echoes of Aincrad - 2244210",
-    "game": "Echoes of Aincrad",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "id": "side-effects-3799100",
+    "appId": 3799100,
+    "title": "Side Effects Online Fix",
+    "game": "Side Effects",
+    "desc": "Side Effects Online Fix",
     "tags": [
-      "bypass",
-      "crack",
-      "drm"
+      "online"
     ],
-    "author": "Ryunosuke",
+    "author": "ProSub",
     "version": "1.0",
-    "date": "2026-07-11",
-    "content": "\n# Echoes of Aincrad - 2244210\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/echoes-of-aincrad-2244210_1525388083485212772.webp)\n"
+    "date": "2026-08-11",
+    "content": "\n# Side Effects Online Fix\n\n# Side Effects Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "3831120",
+    "appId": 3831120,
+    "title": "江山北望 Bypass",
+    "game": "江山北望",
+    "desc": "1. Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# 江山北望 Bypass\n\n# 江山北望 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "nascar-25-3873970",
+    "appId": 3873970,
+    "title": "NASCAR 25 Online Fix",
+    "game": "NASCAR 25",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# NASCAR 25 Online Fix\n\n# NASCAR 25 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "tekken-7-389730",
+    "appId": 389730,
+    "title": "TEKKEN 7 Online Fix",
+    "game": "TEKKEN 7",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# TEKKEN 7 Online Fix\n\n# TEKKEN 7 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "tom-clancy-s-splinter-cell-pandora-tomorrow-3929740",
+    "appId": 3929740,
+    "title": "Tom Clancy's Splinter Cell: Pandora Tomorrow Bypass",
+    "game": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+    "desc": "Tom Clancy's Splinter Cell: Pandora Tomorrow Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Tom Clancy's Splinter Cell: Pandora Tomorrow Bypass\n\n# Tom Clancy's Splinter Cell: Pandora Tomorrow Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "squad-393380",
+    "appId": 393380,
+    "title": "Squad Online Fix",
+    "game": "Squad",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Squad Online Fix\n\n# Squad Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "rv-there-yet-3949040",
+    "appId": 3949040,
+    "title": "RV There Yet? Online Fix",
+    "game": "RV There Yet?",
+    "desc": "RV There Yet? Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# RV There Yet? Online Fix\n\n# RV There Yet? Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "frog-sqwad-3989960",
+    "appId": 3989960,
+    "title": "Frog Sqwad 🐸 Online Fix",
+    "game": "Frog Sqwad 🐸",
+    "desc": "Frog Sqwad 🐸 Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Frog Sqwad 🐸 Online Fix\n\n# Frog Sqwad 🐸 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "3998800",
+    "appId": 3998800,
+    "title": "恋爱吗？我家猫会后空翻 Bypass",
+    "game": "恋爱吗？我家猫会后空翻",
+    "desc": "1. Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# 恋爱吗？我家猫会后空翻 Bypass\n\n# 恋爱吗？我家猫会后空翻 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "osiris-new-dawn-402710",
+    "appId": 402710,
+    "title": "Osiris_ New Dawn Online Fix",
+    "game": "Osiris_ New Dawn",
+    "desc": "Osiris_ New Dawn Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Osiris_ New Dawn Online Fix\n\n# Osiris_ New Dawn Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "rituals-of-lust-and-sin-4039410",
+    "appId": 4039410,
+    "title": "Rituals of Lust and Sin Bypass",
+    "game": "Rituals of Lust and Sin",
+    "desc": "Rituals of Lust and Sin Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Rituals of Lust and Sin Bypass\n\n# Rituals of Lust and Sin Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "rayman-30th-anniversary-edition-4094670",
+    "appId": 4094670,
+    "title": "Rayman: 30th Anniversary Edition Bypass",
+    "game": "Rayman: 30th Anniversary Edition",
+    "desc": "Rayman: 30th Anniversary Edition Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Rayman: 30th Anniversary Edition Bypass\n\n# Rayman: 30th Anniversary Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "ore-factory-squad-4210580",
+    "appId": 4210580,
+    "title": "Ore Factory Squad ⛏️ Online Fix",
+    "game": "Ore Factory Squad ⛏️",
+    "desc": "Ore Factory Squad ⛏️ Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Ore Factory Squad ⛏️ Online Fix\n\n# Ore Factory Squad ⛏️ Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "one-piece-burning-blood-425220",
+    "appId": 425220,
+    "title": "ONE PIECE BURNING BLOOD Online Fix",
+    "game": "ONE PIECE BURNING BLOOD",
+    "desc": "ONE PIECE BURNING BLOOD Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# ONE PIECE BURNING BLOOD Online Fix\n\n# ONE PIECE BURNING BLOOD Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-3-2011-42680",
+    "appId": 42680,
+    "title": "Call of Duty®: Modern Warfare® 3 (2011) Bypass",
+    "game": "Call of Duty®: Modern Warfare® 3",
+    "desc": "Call of Duty®: Modern Warfare® 3 (2011) Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Call of Duty®: Modern Warfare® 3 (2011) Bypass\n\n# Call of Duty®: Modern Warfare® 3 (2011) Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   }
 ]

@@ -1,300 +1,316 @@
 [
   {
-    "id": "football-manager-27-4530370",
-    "appId": 4530370,
-    "title": "Football Manager 27 - 4530370",
-    "game": "Football Manager 27",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "id": "ea-sports-college-football-27-4032350",
+    "appId": 4032350,
+    "title": "EA SPORTS College Football 27 - 4032350",
+    "game": "EA SPORTS College Football 27",
+    "desc": "Default bypass guide for EA SPORTS College Football 27 using SUO.",
     "tags": [
       "bypass",
-      "crack",
       "drm"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-11-05",
-    "content": "\n# Football Manager 27 - 4530370\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+    "date": "2026-12-25",
+    "content": "\n# EA SPORTS College Football 27 — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > EA SPORTS College Football 27 > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "forever-winter-2828860",
-    "appId": 2828860,
-    "title": "FOREVER WINTER -  2828860",
-    "game": "FOREVER WINTER",
-    "desc": "Before proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.",
-    "tags": [
-      "online"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-30",
-    "content": "\n# FOREVER WINTER -  2828860\n\nBefore proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.\n\nGame version downgraded to 0.158528\ndate 3 August 2026 – 18:36:38 UTC    \n\n1. Redownload from server\n2. let the game update\n3. click Online Patch\n4. run the game, it will open freetp.org, close it\n5. it will then open epic games store login\n6. login, then back to your game, wait for it connect. have fun.\n\nTBH. this is not yet tested online with friends. This fix i combine for steam + epic.\n"
-  },
-  {
-    "id": "phantom-blade-zero-4115450",
-    "appId": 4115450,
-    "title": "Phantom Blade Zero - 4115450",
-    "game": "Phantom Blade Zero",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "id": "f1-2011-44360",
+    "appId": 44360,
+    "title": "F1 2011 - 44360",
+    "game": "F1 2011",
+    "desc": "Default bypass guide for F1 2011 using SUO.",
     "tags": [
       "bypass",
-      "crack",
       "drm"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Phantom Blade Zero - 4115450\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n## If got same problems\n\n1. Open **Steam** and go to **Library**.\n2. Right-click from game , and choose **Properties**.\n3. From tab **General**, find **Launch Options** and enter cmd ``-dx11``\n\nTutorial: <https://vt.tiktok.com/ZSgcb8h28>\n\n*If still happen, **restart pc**\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360000811028.png)\n\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360487485582.webp)\n\n---\n\n### ⚠️ Still Getting Errors After Adding & Restarting?\n\nFollow these troubleshooting steps in order:\n\n> **1️⃣ Verify Game File Integrity**\n> * Open **Steam** > Right-click the game > **Properties** > **Installed Files** > **Verify integrity of game files**\n>\n> **2️⃣ Re-apply the Hypervisor Bypass**\n> * Run the bypass tool again to re-patch\n>\n> **3️⃣ Launch Directly from the Game Directory**\n> * Navigate to your game installation folder\n> * Right-click `hvpnp.bat` > **Run as administrator** 🛡️\n\n---\n\n# Save Game issue?\n\nWhat did work was the method mentioned by @gokugog, but it needs a bit more clarification on the directory structure. Here is the exact step-by-step that restored my progress:\n\n# 1️⃣ . Navigate to the root save folder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\nBack up and remove the root save: Find PBZSaveGame.sav in this folder, back it up to your desktop (or another safe folder), and delete it from the original location.\n\n# 2️⃣ . Locate your actual game progress:\nGo inside the Steam ID subfolder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\[YourSteamID]\\\n\n# 3️⃣ . Copy your active save:\nInside this folder is your regularly updated PBZSaveGame.sav. Copy it.\n\n# 4️⃣ . Paste it into the main save folder:\nDrop that copy back into C:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames (the parent directory from Step 1).\n\nOnce I launched the game after doing this, my regular save loaded up immediately.\nNote: Not entirely sure yet whether the game will automatically update this file or if we have to repeat the copy/paste process after every session.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n## Launch Option:\n1) Play from steam (Win11)\n2) Play from **Game folder** ```\\SteamLibrary\\steamapps\\common\\PBZ\\platform\\steam\\PBZ.exe```\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
+    "date": "2026-12-25",
+    "content": "\n# F1 2011 — Bypass Guide\n\n> **Before you start:** Make sure the game has **auto update disabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Disable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > F1 2011 > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "planet-zoo-2-3219030",
-    "appId": 3219030,
-    "title": "Planet Zoo 2 - 3219030",
-    "game": "Planet Zoo 2",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "id": "f1-23-2108330",
+    "appId": 2108330,
+    "title": "F1 23 - 2108330",
+    "game": "F1 23",
+    "desc": "Easy step-by-step Denuvo guide for F1 23 (borrow account from admin Shopee / TikTok).",
     "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Planet Zoo 2 - 3219030\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "star-wars-galactic-racer-4078430",
-    "appId": 4078430,
-    "title": "STAR WARS: Galactic Racer - 4078430",
-    "game": "STAR WARS: Galactic Racer",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# STAR WARS: Galactic Racer - 4078430\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
-  },
-  {
-    "id": "planet-coaster-2-2688950",
-    "appId": 2688950,
-    "title": "Planet Coaster 2 - 2688950",
-    "game": "Planet Coaster 2",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-27",
-    "content": "\n# Planet Coaster 2 - 2688950\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "raidou-remastered-the-mystery-of-the-soulless-army-2288350",
-    "appId": 2288350,
-    "title": "RAIDOU Remastered: The Mystery of the Soulless Army - 2288350",
-    "game": "RAIDOU Remastered: The Mystery of the Soulless Army",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-27",
-    "content": "\n# RAIDOU Remastered: The Mystery of the Soulless Army - 2288350\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "final-fantasy-resonance-3259780",
-    "appId": 3259780,
-    "title": "FINAL FANTASY RESONANCE - 3259780",
-    "game": "FINAL FANTASY RESONANCE",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-25",
-    "content": "\n# FINAL FANTASY RESONANCE - 3259780\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
-  },
-  {
-    "id": "need-for-speed-payback-1262580",
-    "appId": 1262580,
-    "title": "Need for Speed Payback - 1262580",
-    "game": "Need for Speed Payback",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-25",
-    "content": "\n# Need for Speed Payback - 1262580\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "nexus-mod-downloader",
-    "appId": null,
-    "title": "Nexus Mod Downloader",
-    "game": "Nexus Mod Downloader",
-    "desc": "Tutorial and guide for Nexus Mod Downloader.",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-23",
-    "content": "\n# Nexus Mod Downloader\n\nIn progress...\n\n![Attached Image](assets/nexus-mod-downloader_1563067138044854372.png)\n\n---\n\nNexus Mod Downloader\n"
-  },
-  {
-    "id": "flingtrainer-downloader",
-    "appId": null,
-    "title": "FlingTrainer Downloader",
-    "game": "FlingTrainer Downloader",
-    "desc": "🎮 FLiNG Trainer Hub & Downloader v1.0",
-    "tags": [
+      "drm",
       "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-22",
-    "content": "\n# FlingTrainer Downloader\n\n# 🎮 FLiNG Trainer Hub & Downloader v1.0\n\nA lightweight, standalone desktop catalog & 1-click downloader for all **FLiNG Trainers** — fast, clean, and zero bloat.\n\n### 🌟 What Can It Do?\n\n> ⚡ **1-Click Direct Downloads**\n> Instant high-speed downloads bypassing browser popups, ads, and 403 referrer blocks.\n\n> 📦 **Smart Auto-Extraction**\n> Auto-inspects files (`.exe` vs `.zip`). Zip archives are automatically extracted into clean subfolders so trainers are ready to run instantly!\n\n> 🔍 **760+ Game Trainer Library**\n> Instant offline/cached search across the entire FLiNG catalog with cover art, version tags, and full release notes.\n\n> 📋 **Built-in Hotkey Cheatsheet**\n> View all cheat hotkeys (`Numpad 1`, `Ctrl+F1`, etc.) directly inside the app with 1-click copy. (Acts purely as a safe downloader & reference — no risky memory injection).\n\n> 📁 **Dedicated Downloads Vault**\n> Keeps your PC organized: all downloads are saved exclusively to the `Downloads\\` folder with quick \"Open File\" and \"Open Folder\" buttons.\n\n> 🖥️ **Sleek Dark Mode & Auto-Fit UI**\n> Native Windows dark title bar with responsive auto-zoom that adapts to any window or display size without black bars.\n\n> 🔄 **Live Sync**\n> Checks and pulls newly released trainers directly from FLiNG on startup.\n\n---\n### 🚀 How to Use\n1. Run `FlingTrainer.exe`\n2. Search for your game & click **Download Trainer**\n3. Launch your trainer right from the app or find it ready-to-use in `Downloads\\`!\n\n![Attached Image](assets/flingtrainer-downloader_1563043079710183434.png)\n\n---\n\nFlingTrainer Downloader\n\n---\n\n[Download FlingTrainer.exe (12.4 MB)](assets/flingtrainer-downloader_1566810562413727945.exe)\n\n---\n\n📢 **MAINTENANCE NOTICE**\n\n> **Type:** One-Time Maintenance ⚠️ \n\n**Note:** This was a one-time maintenance update. If it stops working in the future, it means it is no longer working and **will not** receive further updates or patches\n\nThank you for your understanding!\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play F1 23 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **F1 23**.\n\n**2. Download the game**\nOpen **Steam**, find **F1 23**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **F1 23** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   },
   {
-    "id": "flingtrainer",
-    "appId": null,
-    "title": "FlingTrainer",
-    "game": "FlingTrainer",
-    "desc": "Tutorial and guide for FlingTrainer.",
+    "id": "f1-24-2488620",
+    "appId": 2488620,
+    "title": "F1 24 - 2488620",
+    "game": "F1 24",
+    "desc": "Easy step-by-step Denuvo guide for F1 24 (borrow account from admin Shopee / TikTok).",
     "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-22",
-    "content": "\n# FlingTrainer\n\ninprogress\n\n![Attached Image](assets/flingtrainer_1562890798280876052.png)\n"
-  },
-  {
-    "id": "hv-tools-legacy",
-    "appId": null,
-    "title": "HV tools - Legacy",
-    "game": "HV tools - Legacy",
-    "desc": "Lightweight, portable Windows utility for Hypervisor, VBS & HVCI management.",
-    "tags": [
+      "drm",
       "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-20",
-    "content": "\n# HV tools - Legacy\n\n# ⚡ HV Bypass Tool `v1.7.5`\n\n> **Lightweight, portable Windows utility for Hypervisor, VBS & HVCI management.**\n*Single-file native `.exe` (`2.2 MB`) • Zero installation • Modern Dark UI*\n\n---\n\n### 🛡️ What is HV Bypass Tool?\nA specialized system utility designed to safely inspect, toggle, and configure Windows Virtualization-Based Security (**VBS**), Hypervisor-Protected Code Integrity (**HVCI**), and Test Signing modes—featuring automated bootloader sanitation to prevent boot recovery loops.\n\n---\n\n### ⚙️ Core Functions & Features\n\n- **⚡ 1-Click Auto Setup (`Enter`)**\n  Automated setup pipeline: automatically generates a restore snapshot, tunes kernel isolation parameters, and safely disengages VBS/HVCI without causing Windows Hello PIN lockouts.\n\n- **🔄 Safe Revert to Defaults (`R`)**\n  Instantly restores stock Windows security parameters for **Valorant / Vanguard / FACEIT**. Purges stale BCD redirects so your PC never gets trapped in recovery loops (`0xc0000189`).\n\n- **💻 Interactive Console (`V`)**\n  Launch the low-level `VBS.cmd` maintenance console directly from within the app.\n\n- **📊 Live Ring-0 & Hardware Telemetry**\n  Real-time audit of your CPU virtualization (`VT-x / AMD-V`), Secure Boot state, DSE bypass, Test Signing, and HVCI memory isolation.\n\n- **🚀 Direct BIOS / UEFI Reboot**\n  1-click restart directly into motherboard UEFI/BIOS firmware without spamming keyboard keys.\n\n- **💾 System Restore Point Guard**\n  Create immediate native Windows System Restore snapshots before applying modifications.\n\n- **🔄 Built-In Hot-Swap Auto-Updater**\n  Verifies releases against the repository and self-updates in seconds with zero manual downloads.\n\n---\n\n### ⌨️ Quick Hotkeys\n- `Enter` ➔ Run 1-Click Auto Setup\n- `R` ➔ Safe Revert to Stock Settings\n- `V` ➔ Open Interactive VBS Script\n\n---\n*Portable standalone executable • Run as Administrator • Windows 10/11 x64*\n\n---\n\n``bcdedit /import C:\\HV_BCD_Backup.bcd /clean`` Just in case need restore boot at Troubleshoot ➔ Advanced options ➔ Command Prompt\n\n---\n\n![Attached Image](assets/hv-tools-legacy_1563510338190573578.gif)\n\n---\n\nNEW Interface,How to use it\n\n![Attached Image](assets/hv-tools-legacy_1578462308986916944.gif)\n\n---\n\n[Download HVBypassTool.exe (2.5 MB)](assets/hv-tools-legacy_1578694909265969162.exe)\n\n---\n\n**📢 Future Update Notice**\n\nStarting from this version, updating is fully automatic:\n\n1. Click **`Check Update`** inside the app.\n2. The app will automatically download the new build.\n3. Old files will be replaced automatically.\n\nNo need to re-download manually or replace folders yourself! 🚀\n\n---\n\nHow To Find One Click Setup\n\n![Attached Image](assets/hv-tools-legacy_1580140618775134281.gif)\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play F1 24 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **F1 24**.\n\n**2. Download the game**\nOpen **Steam**, find **F1 24**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **F1 24** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   },
   {
-    "id": "anydesk-toolkit",
-    "appId": null,
-    "title": "Anydesk Toolkit",
-    "game": "Anydesk Toolkit",
-    "desc": "🛠️ AnyDesk Reset & Toolkit",
+    "id": "f1-manager-2022-1708520",
+    "appId": 1708520,
+    "title": "F1 Manager 2022 - 1708520",
+    "game": "F1 Manager 2022",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2022 (borrow account from admin Shopee / TikTok).",
     "tags": [
-      "general"
+      "drm",
+      "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-19",
-    "content": "\n# Anydesk Toolkit\n\n# 🛠️ AnyDesk Reset & Toolkit\n\nA simple, lightweight utility to reset your AnyDesk ID, clean configuration caches, or download the latest official release.\n\n### 📌 What It Does\n- ⚡ **Reset AnyDesk ID**: Stops background processes/services and purges old cache files so AnyDesk generates a brand-new ID.\n- ⬇️ **Download Latest**: Automatically pulls the newest official `AnyDesk.exe` from anydesk.com with live progress.\n- 🚀 **Full Reset & Update**: One-click wipe + auto-download + instant launch with a fresh ID.\n\n---\n\n### 🚀 How to Use\n1. Run **`AnyDeskTool.exe`** (or `anydesk reset.bat`).\n2. Accept the **Run as Administrator** prompt when asked.\n3. Pick your option:\n   - Click **`Reset ID`** if you just need a new ID.\n   - Click **`Download`** if you need the latest AnyDesk executable.\n   - Click **`Reset & Update`** to wipe old data and launch the newest version.\n\n---\n\n### ⚙️ How It Works (Behind the Scenes)\n1. Safely shuts down running AnyDesk instances and the Windows background service.\n2. Deletes old identity tokens from:\n   - `C:\\ProgramData\\AnyDesk`\n   - `%APPDATA%\\AnyDesk`\n3. Restarts the service and launches AnyDesk, which registers as a brand new client.\n\n> ⚠️ **Note:** Resetting will clear your recent session history and saved favorites.\n\n![Attached Image](assets/anydesk-toolkit_1561718913350238270.webp)\n\n---\n\n[Download AnyDeskTool.exe (0.0 MB)](assets/anydesk-toolkit_1561718980207452271.exe)\n\n---\n\nAnydesk Toolkit\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play F1 Manager 2022 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **F1 Manager 2022**.\n\n**2. Download the game**\nOpen **Steam**, find **F1 Manager 2022**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **F1 Manager 2022** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   },
   {
-    "id": "anydesk",
-    "appId": null,
-    "title": "Anydesk",
-    "game": "Anydesk",
-    "desc": "🛠️ AnyDesk Reset & Toolkit",
+    "id": "f1-manager-2023-2287220",
+    "appId": 2287220,
+    "title": "F1 Manager 2023 - 2287220",
+    "game": "F1 Manager 2023",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2023 (borrow account from admin Shopee / TikTok).",
     "tags": [
-      "general"
+      "drm",
+      "bypass"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-19",
-    "content": "\n# Anydesk\n\n# 🛠️ AnyDesk Reset & Toolkit\n\nA simple, lightweight utility to reset your AnyDesk ID, clean configuration caches, or download the latest official release.\n\n### 📌 What It Does\n- ⚡ **Reset AnyDesk ID**: Stops background processes/services and purges old cache files so AnyDesk generates a brand-new ID.\n- ⬇️ **Download Latest**: Automatically pulls the newest official `AnyDesk.exe` from anydesk.com with live progress.\n- 🚀 **Full Reset & Update**: One-click wipe + auto-download + instant launch with a fresh ID.\n\n---\n\n### 🚀 How to Use\n1. Run **`AnyDeskTool.exe`** (or `anydesk reset.bat`).\n2. Accept the **Run as Administrator** prompt when asked.\n3. Pick your option:\n   - Click **`Reset ID`** if you just need a new ID.\n   - Click **`Download`** if you need the latest AnyDesk executable.\n   - Click **`Reset & Update`** to wipe old data and launch the newest version.\n\n---\n\n### ⚙️ How It Works (Behind the Scenes)\n1. Safely shuts down running AnyDesk instances and the Windows background service.\n2. Deletes old identity tokens from:\n   - `C:\\ProgramData\\AnyDesk`\n   - `%APPDATA%\\AnyDesk`\n3. Restarts the service and launches AnyDesk, which registers as a brand new client.\n\n> ⚠️ **Note:** Resetting will clear your recent session history and saved favorites.\n\n![Attached Image](assets/anydesk_1561718913350238270.webp)\n\n---\n\n[Download AnyDeskTool.exe (0.0 MB)](assets/anydesk_1561718980207452271.exe)\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play F1 Manager 2023 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **F1 Manager 2023**.\n\n**2. Download the game**\nOpen **Steam**, find **F1 Manager 2023**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **F1 Manager 2023** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   },
   {
-    "id": "call-of-duty-modern-warfare-4-4435490",
-    "appId": 4435490,
-    "title": "#Call of Duty: Modern Warfare 4 - 4435490",
-    "game": "Call of Duty: Modern Warfare 4",
-    "desc": "This game is single player campaign only, so don't request for multiplayer",
+    "id": "f1-manager-2024-2591280",
+    "appId": 2591280,
+    "title": "F1 Manager 2024 - 2591280",
+    "game": "F1 Manager 2024",
+    "desc": "Easy step-by-step Denuvo guide for F1 Manager 2024 (borrow account from admin Shopee / TikTok).",
     "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play F1 Manager 2024 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **F1 Manager 2024**.\n\n**2. Download the game**\nOpen **Steam**, find **F1 Manager 2024**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **F1 Manager 2024** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "final-fantasy-xv-windows-edition-637650",
+    "appId": 637650,
+    "title": "FINAL FANTASY XV WINDOWS EDITION - 637650",
+    "game": "FINAL FANTASY XV WINDOWS EDITION",
+    "desc": "Easy step-by-step Denuvo guide for FINAL FANTASY XV WINDOWS EDITION (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play FINAL FANTASY XV WINDOWS EDITION — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **FINAL FANTASY XV WINDOWS EDITION**.\n\n**2. Download the game**\nOpen **Steam**, find **FINAL FANTASY XV WINDOWS EDITION**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **FINAL FANTASY XV WINDOWS EDITION** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "finals-week-4715160",
+    "appId": 4715160,
+    "title": "Finals Week - 4715160",
+    "game": "Finals Week",
+    "desc": "Default online co-op guide for Finals Week using SUO.",
+    "tags": [
+      "online",
+      "coop",
       "bypass",
-      "coop"
+      "drm"
     ],
-    "author": "The Weekdys",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-18",
-    "content": "\n# #Call of Duty: Modern Warfare 4 - 4435490\n\nThis game is single player campaign only, so don't request for multiplayer\n1. Add game from **1938090, CALL OF DUTY**.  https://cdn.discordapp.com/attachments/1561255960285155379/1561255961643982898/image.png?ex=6ad5b06b&is=6ad45eeb&hm=f806708332f83de5beb908f085cf95a5c4ec69ccd664bcae81d2cb7ee15fb547&\n2. In Steam, you have to manually select only Call of Duty: Modern Warfare 4 only, others no need. Unless you want to play Black OPS 6 campaign too. https://cdn.discordapp.com/attachments/1561255960285155379/1561255961191121026/image.png?ex=6ad5b06b&is=6ad45eeb&hm=1a754ef75c071bdafc3b3f0b703a48158a880917c609789023b0b8a72a20a234&\n3. Download the game\n4. Click Bypass Game\n5. Once completed, run the game from !start_sp26.bat https://cdn.discordapp.com/attachments/1561255960285155379/1561255962109542430/image.png?ex=6ad5b06c&is=6ad45eec&hm=831c56cccf329f5865c9c170d9a0a4df065708a671d96b69afa6cb79d1618756&\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255960704589975.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961191121026.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961643982898.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255962109542430.png)\n\n---\n\nCall of Duty: Modern Warfare 4 - 4435490\n\n---\n\nGot these problems???\n\n### 🛠️ Steam Download & Game Fix Guide\n\nHey everyone! If you're running into issues, follow these steps carefully to get it sorted:\n\n**Step 1️⃣: Redownload from Server**\n> Open Steam Unlock > library > **1938090, CALL OF DUTY** and click **Redownload from server**.\n\n**Step 2️⃣: Clear Download Cache**\n> Open **Steam Unlock**, go to **Tools**, and select **Clear Steam download cache**\n> Wait a moment for it to finish updating.\n\n**Step 3️⃣: Bypass Again**\n> Perform the **bypass** step once more.\n\n**Step 4️⃣: Launch from Folder**\n> Finally, navigate directly to the game's folder and try launching the game from there (`!start_sp26.bat`)\n\n> ⚠️ **If clicking the `.bat` file does nothing or doesn't popup:**\n> Please run **`!start_sp26.bat`** as administrator!\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561422734716571738.webp)\n\n---\n\n#Call of Duty: Modern Warfare 4 - 4435490\n\n---\n\nnote from dev\n\n> On v1 release, i forgot to re-add a static SteamID into configs.user.ini which causes the emu (or the game) to regenerate random SteamID upon game exit that causes the existing save files to not get loaded on the next game boot. Re-adding it back in v2 fixes it.\n> \n> But if you've already progressed enough in the campaign and want to restore your old progress without starting over, then follow this steps:\n> \n> - Navigate to \"C:\\Users\\<username>\\AppData\\Local\\Activision\\Call of Duty\\players\"\n> - Take a note of the SteamID of the numbered folder (the oldest created) that contains your already existing save files\n> - Open configs.user.ini in both \"sp26\\steam_settings\\\" and \"sp26\\steam_settings\\local_saves\\settings\\\" and put the SteamID that you've noted earlier on \"account_steamid\"\n> - Done\n\n---\n\n### 📥 How to Restore Your Old Save Files\n\n**Step 1: Locate your save folder**\nHead over to this directory on your PC:\n`C:\\Users\\<username>\\AppData\\Local\\Activision\\Call of Duty\\players`\n\n**Step 2: Find your original SteamID**\nLook through the numbered folders inside and find the **oldest created folder**. The folder name is your original **SteamID**—make a note of it!\n\n**Step 3: Update your config files**\nOpen `configs.user.ini` in **both** of these locations using any text editor (like Notepad):\n1. `sp26\\steam_settings\\`\n2. `sp26\\steam_settings\\local_saves\\settings\\`\n\nFind the line reading `account_steamid` and replace it with the **SteamID** you noted down in Step 2. Save the files.\n\n**Step 4: You're all set!**\nBoot up the game, and your campaign progress should load right back up. Let us know if you run into any issues! 🎮✨\n\n---\n\nTutorial Install\n\nhttps://vt.tiktok.com/ZSgkjb1Vr\n\nCredit to: <@596720616195883010>\n"
+    "date": "2026-12-25",
+    "content": "\n# Finals Week — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Finals Week > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "call-of-duty-modern-warfare-4-4435490",
-    "appId": 4435490,
-    "title": "Call of Duty: Modern Warfare 4 - 4435490",
-    "game": "Call of Duty: Modern Warfare 4",
-    "desc": "This game is single player campaign only, so don't request for multiplayer",
+    "id": "football-manager-2024-2252570",
+    "appId": 2252570,
+    "title": "Football Manager 2024 - 2252570",
+    "game": "Football Manager 2024",
+    "desc": "Easy step-by-step Denuvo guide for Football Manager 2024 (borrow account from admin Shopee / TikTok).",
     "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Football Manager 2024 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Football Manager 2024**.\n\n**2. Download the game**\nOpen **Steam**, find **Football Manager 2024**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Football Manager 2024** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "football-manager-26-3551340",
+    "appId": 3551340,
+    "title": "Football Manager 26 - 3551340",
+    "game": "Football Manager 26",
+    "desc": "Easy step-by-step Denuvo guide for Football Manager 26 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Football Manager 26 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Football Manager 26**.\n\n**2. Download the game**\nOpen **Steam**, find **Football Manager 26**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Football Manager 26** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "friendly-steps-4279630",
+    "appId": 4279630,
+    "title": "Friendly Steps - 4279630",
+    "game": "Friendly Steps",
+    "desc": "Default online co-op guide for Friendly Steps using SUO.",
+    "tags": [
+      "online",
+      "coop",
       "bypass",
-      "coop"
+      "drm"
     ],
-    "author": "The Weekdys",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-18",
-    "content": "\n# Call of Duty: Modern Warfare 4 - 4435490\n\nThis game is single player campaign only, so don't request for multiplayer\n1. Add game from **1938090, CALL OF DUTY**.  https://cdn.discordapp.com/attachments/1561255960285155379/1561255961643982898/image.png?ex=6ad5b06b&is=6ad45eeb&hm=f806708332f83de5beb908f085cf95a5c4ec69ccd664bcae81d2cb7ee15fb547&\n2. In Steam, you have to manually select only Call of Duty: Modern Warfare 4 only, others no need. Unless you want to play Black OPS 6 campaign too. https://cdn.discordapp.com/attachments/1561255960285155379/1561255961191121026/image.png?ex=6ad5b06b&is=6ad45eeb&hm=1a754ef75c071bdafc3b3f0b703a48158a880917c609789023b0b8a72a20a234&\n3. Download the game\n4. Click Bypass Game\n5. Once completed, run the game from !start_sp26.bat https://cdn.discordapp.com/attachments/1561255960285155379/1561255962109542430/image.png?ex=6ad5b06c&is=6ad45eec&hm=831c56cccf329f5865c9c170d9a0a4df065708a671d96b69afa6cb79d1618756&\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255960704589975.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961191121026.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961643982898.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255962109542430.png)\n\n---\n\nCall of Duty: Modern Warfare 4 - 4435490\n\n---\n\nGot these problems???\n\n### 🛠️ Steam Download & Game Fix Guide\n\nHey everyone! If you're running into issues, follow these steps carefully to get it sorted:\n\n**Step 1️⃣: Redownload from Server**\n* Open Steam Unlock > library > **1938090, CALL OF DUTY**  and click **Redownload from server**.\n\n**Step 2️⃣: Clear Download Cache**\n* Open **Steam Unlock**, go to **Tools**, and select **Clear Steam download cache**\n* Wait a moment for it to finish updating.\n\n**Step 3️⃣: Bypass Again**\n* Perform the **bypass** step once more.\n\n**Step 4️⃣: Launch from Folder**\n* Finally, navigate directly to the game's folder and try launching the game from there (!start_sp26.bat)\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561422734716571738.webp)\n"
+    "date": "2026-12-25",
+    "content": "\n# Friendly Steps — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Friendly Steps > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "ds4-auto-setup",
-    "appId": null,
-    "title": "DS4 auto setup",
-    "game": "DS4 auto setup",
-    "desc": "Tutorial and guide for DS4 auto setup.",
+    "id": "hatsune-miku-project-diva-mega-mix-1761390",
+    "appId": 1761390,
+    "title": "Hatsune Miku: Project DIVA Mega Mix+ - 1761390",
+    "game": "Hatsune Miku: Project DIVA Mega Mix+",
+    "desc": "Easy step-by-step Denuvo guide for Hatsune Miku: Project DIVA Mega Mix+ (borrow account from admin Shopee / TikTok).",
     "tags": [
-      "general"
+      "drm",
+      "bypass"
     ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-14",
-    "content": "\n# DS4 auto setup\n\n....\n\n![Attached Image](assets/ds4-auto-setup_1560003476426072134.png)\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Play Hatsune Miku: Project DIVA Mega Mix+ — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Hatsune Miku: Project DIVA Mega Mix+**.\n\n**2. Download the game**\nOpen **Steam**, find **Hatsune Miku: Project DIVA Mega Mix+**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Hatsune Miku: Project DIVA Mega Mix+** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   },
   {
-    "id": "wand-pro-impulse-flingtrainer-nexus-downloader",
-    "appId": null,
-    "title": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
-    "game": "Wand Pro / Impulse / FlingTrainer / Nexus Downloader",
-    "desc": "📢 Wand / WeMod Patcher — Repository & Update Notice",
+    "id": "how-they-built-the-pyramids-5458210",
+    "appId": 5458210,
+    "title": "How They Built the Pyramids - 5458210",
+    "game": "How They Built the Pyramids",
+    "desc": "Default online co-op guide for How They Built the Pyramids using SUO.",
     "tags": [
-      "general"
+      "online",
+      "coop",
+      "bypass",
+      "drm"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-14",
-    "content": "\n# Wand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n## 📢 Wand / WeMod Patcher — Repository & Update Notice\n\nDue to a **DMCA notice**, I have decided to set the repository to **private** for the time being. \n\nThank you for your patience and continued support! Stay tuned for further updates\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\nWand Pro\n\n---\n\nWand Pro / Impulse\n\n---\n\n# How To Install Wand\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Click** ```1-click Auto patch```\n\n> ℹ️ *The system will automatically decide whether it needs to download the latest files or apply a patch.*\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581982323941965968.gif)\n\n---\n\n# How To Install Impulse\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Impulse```\n**5️⃣ Click** ```1-click Auto patch```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581984253410025502.gif)\n\n---\n\n# How To Install FlingTrainer\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Fling```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582006571368583208.gif)\n\n---\n\nWand Pro / Impulse / FlingTrainer\n\n---\n\n# How To Update Patches In Wand\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582008545056915509.gif)\n\n---\n\nGot this error? Make sure you install SUO before using it.\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582017495965900820.png)\n\n---\n\n## ⚔️ Wand / WeMod vs. Impulse — What's the Difference?\n\n### ⚡ Wand / WeMod (Patched)\n- Official Wand/WeMod desktop UI with **Pro unlocked**\n- Full **Interactive Maps** & **Highlights**\n- **Phone Remote Control** + **Live Session Timer** + **Ambient Poster Theme**\n- **In-App Gear Icon (`⚙`)** for update checks & 1-click re-patch\n- Native **`Alt+W`** overlay & hotkeys\n\n### 🚀 Impulse\n- **Ultra-lightweight** alternative Windows client for Wand/WeMod trainers\n- Uses your Wand/WeMod account/trainer service (no separate trainer database)\n- **Fast `Launch + Attach`** to any `.exe` or running game\n- Built-in **`Ctrl+Shift+O`** in-game overlay & **QR Phone Remote Control**\n- Best if you want low RAM/CPU usage without the heavy Electron UI\n\n---\n\nWand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n---\n\n# How To Install Nexus Downloader\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Nexus```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585190757021523968.gif)\n\n---\n\n# 🔑 How to Get Your Nexus Session\n\nFollow the steps below to grab your Nexus session cookie using the Cookie-Editor extension.\n\n### 📥 Step 1: Install the Extension\nInstall **Cookie-Editor** from the Chrome Web Store:\n<https://chromewebstore.google.com/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm>\n\n### 🌐 Step 2: Log In to Nexus\n1. Open Nexus in your browser and make sure you are **fully logged in**.\n2. Keep the Nexus tab open and active.\n\n### 🍪 Step 3: Copy the Session Cookie\n1. Click the **Cookie-Editor** icon in your browser toolbar *(you may need to click the puzzle piece icon 🧩 to find it)*.\n2. Use the search bar inside the extension or scroll to find your **session** cookie.\n3. Click on it to expand its details.\n4. Copy the text inside the **`Value`** box.\n\n---\n\n> ⚠️ **Important Security Reminder:**\n> Never share your session cookie publicly or paste it in public Discord channels. Anyone with this value can access your account\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585192544411586651.gif)\n\n---\n\nHow To download Using Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205171485548695.gif)\n\n---\n\nHow To Download Nexus Collection in Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205968424276029.gif)\n\n---\n\nV2.4.7\n\n[Download WandPro.exe (4.2 MB)](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585206902315556944.exe)\n"
+    "date": "2026-12-25",
+    "content": "\n# How They Built the Pyramids — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > How They Built the Pyramids > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   },
   {
-    "id": "wand-pro",
-    "appId": null,
-    "title": "Wand Pro",
-    "game": "Wand Pro",
-    "desc": "🪄 Wand / WeMod AutoUpdater & Tools",
+    "id": "how-to-fish-4001890",
+    "appId": 4001890,
+    "title": "How to Fish - 4001890",
+    "game": "How to Fish",
+    "desc": "Default online co-op guide for How to Fish using SUO.",
     "tags": [
-      "general"
+      "online",
+      "coop",
+      "bypass",
+      "drm"
     ],
-    "author": "Ryunosuke",
+    "author": "Community",
     "version": "1.0",
-    "date": "2026-10-14",
-    "content": "\n# Wand Pro\n\n# 🪄 Wand / WeMod Auto-Updater & Tools\n\n• **Auto-Update:** Automatically downloads and updates Wand/WeMod to the latest version.\n• **Self-Healing:** Built-in auto-patch, reinstall, and repair capabilities.\n• **Custom UI:** Clean **Steam Theme** integration.\n• **Remote Ready:** Full support for **Wand Remote**.\n\n---\n\n> 💡 **Notice:** The Wand/WeMod patch is **100% free and open-source**. If you paid for this tool, you have been scammed!\n\n![Attached Image](assets/wand-pro_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\n🚀 **Check out WandEnhancer — Open Source Wand / WeMod Companion Tool!**\n\nLooking to get more out of Wand? **WandEnhancer** is an open-source tool that adds remote mobile controls, unlocks pro features, and automates patching:\n\n👉 **GitHub:** <https://github.com/k1tbyte/Wand-Enhancer>\n\n**Key Features:**\n🔹 **Mobile / Web Remote Control:** Control cheats from your phone via local Wi-Fi & QR code\n🔹 **Pro Unlocked:** Full interactive controls and sliders unlocked client-side\n🔹 **1-Click Auto Patch:** Fast, reliable patching with backup and auto-repair\n🔹 **Update-Proof:** Auto-reapplies when the app updates\n🔹 **DevTools Enabled:** Press `F12` to inspect the UI\n🔹 **100% Free & Open-Source:** No shady installers, no paid keys, clean code\n\nDownload the latest release here:\n\n---\n\nWand Pro\n\n---\n\nMobile Interface\n\n![Attached Image](assets/wand-pro_1566775961431580854.jpg)\n\n---\n\ndesktop interface\n\n![Attached Image](assets/wand-pro_1566776231192559756.png)\n\n---\n\n![Attached Image](assets/wand-pro_1566776993897381998.jpg)\n\n---\n\nsettings > choose which server\n\n![Attached Image](assets/wand-pro_1566777088248381560.webp)\n\n---\n\n![Attached Image](assets/wand-pro_1567208886640058378.png)\n\n---\n\n## 📢 Wand / WeMod Patcher — Repository & Update Notice\n\nDue to a **DMCA notice**, I have decided to set the repository to **private** for the time being. \n\nIn the meantime, I am working on a **new major update** that will bring several improvements, including:\n* ✨ Quality of Life (QoL) enhancements\n* 🌐 Improved remote connectivity\n* 🎮 Better Steam connection stability\n\nThank you for your patience and continued support! Stay tuned for further updates\n\n---\n\n# 🪄 Wand Enhancer v2.4.0.0\n\n> **Major Update:** Remote Game Termination, Live Session Timer, Ambient Poster Glow & Haptics!\n\n### ✨ What's New\n* 🛑 **Remote \"Stop Game\" & Force Kill**\n  * Dedicated Stop Game button with confirmation modal to prevent accidental closes.\n  * Terminates the game process and child helpers via `taskkill /F /T /PID` + `SIGKILL` with name fallback.\n* ⏱️ **Impulse Live Session Timer**\n  * Real-time timer in the header with a pulsing status dot while playing.\n  * Retains and displays your last session playtime when idle.\n* 🎨 **Ambient Poster Lighting**\n  * Dynamically extracts colors from the active game poster to cast a soft ambient glow over the panel backdrop.\n* 📳 **Haptic Vibration Feedback**\n  * Micro-vibrations on toggles and buttons for mobile browsers.\n  * Double-pulse warning vibration on destructive actions. Toggle in **Settings**.\n* 🔍 **Multi-Platform Library Scanner**\n  * Detect installed games across Steam, Epic Games, GOG, and Xbox / Microsoft Store.\n\n### 🐛 Bug Fixes\n* **Fixed Mobile Dock Overlap**: Centered confirmation dialog and auto-hid the floating dock while open.\n* **Fixed Process ID Tracking**: Resolved live PID tracking across bridge runtime and renderer scripts.\n* **Fixed Translation Hashes**: Fixed missing locale strings rendering as raw hash IDs\n\n---\n\n[Download WandEnhancer-AutoUpdate.exe (4.2 MB)](assets/wand-pro_1574762262386843750.exe)\n"
+    "date": "2026-12-25",
+    "content": "\n# How to Fish — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > How to Fish > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "how-to-train-your-cock-3673060",
+    "appId": 3673060,
+    "title": "How to Train Your Cock - 3673060",
+    "game": "How to Train Your Cock",
+    "desc": "Default online co-op guide for How to Train Your Cock using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Train Your Cock — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > How to Train Your Cock > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "injustice-2-627270",
+    "appId": 627270,
+    "title": "Injustice 2 - 627270",
+    "game": "Injustice 2",
+    "desc": "Easy step-by-step Denuvo guide for Injustice 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Injustice 2 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Injustice 2**.\n\n**2. Download the game**\nOpen **Steam**, find **Injustice 2**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Injustice 2** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "japanese-ramen-simulator-4968640",
+    "appId": 4968640,
+    "title": "Japanese Ramen Simulator - 4968640",
+    "game": "Japanese Ramen Simulator",
+    "desc": "Default online co-op guide for Japanese Ramen Simulator using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Japanese Ramen Simulator — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Japanese Ramen Simulator > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "jurassic-world-evolution-2-1244460",
+    "appId": 1244460,
+    "title": "Jurassic World Evolution 2 - 1244460",
+    "game": "Jurassic World Evolution 2",
+    "desc": "Easy step-by-step Denuvo guide for Jurassic World Evolution 2 (borrow account from admin Shopee / TikTok).",
+    "tags": [
+      "drm",
+      "bypass"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# How to Play Jurassic World Evolution 2 — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Jurassic World Evolution 2**.\n\n**2. Download the game**\nOpen **Steam**, find **Jurassic World Evolution 2**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Jurassic World Evolution 2** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "kitchen-wars-2955840",
+    "appId": 2955840,
+    "title": "Kitchen Wars - 2955840",
+    "game": "Kitchen Wars",
+    "desc": "Default online co-op guide for Kitchen Wars using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Kitchen Wars — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Kitchen Wars > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   }
 ]
