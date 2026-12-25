@@ -8,15 +8,15 @@ Compared against `index.json` (732 tutorials / 691 unique Steam AppIDs) and the 
 
 | Category | Total | Missing |
 |---|---:|---:|
-| Hypervisor | 24 | 1 |
+| Hypervisor | 24 | **0** |
 | Denuvo | 50 | 49 |
 | Bypass | 214 | *(see full checklist below)* |
 | Online Co-op | 416 | *(see full checklist below)* |
 
 ---
 
-## Hypervisor (1 missing / 24)
-- [ ] `1846380` — Need for Speed™ Unbound
+## Hypervisor (0 missing / 24)
+_All covered!_
 
 ---
 

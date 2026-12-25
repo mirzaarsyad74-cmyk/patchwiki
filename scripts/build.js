@@ -279,8 +279,20 @@ function build() {
       if (tags.length === 0) tags = ['general'];
     }
 
-    tutorials.push({ id, appId, title, game, desc, tags, author, version, date, content: body });
+    const isDefault = (fm.source || '').toLowerCase() === 'default';
+    tutorials.push({ id, appId, title, game, desc, tags, author, version, date, content: body, _isDefault: isDefault });
   }
+
+  // Prefer Discord/real guides over default guides when the same AppID exists
+  const nonDefaultAppIds = new Set(
+    tutorials.filter(t => !t._isDefault && t.appId).map(t => String(t.appId))
+  );
+  const filteredTutorials = tutorials
+    .filter(t => !(t._isDefault && t.appId && nonDefaultAppIds.has(String(t.appId))))
+    .map(({ _isDefault, ...rest }) => rest);
+
+  tutorials.length = 0;
+  tutorials.push(...filteredTutorials);
 
   tutorials.sort((a, b) => b.date.localeCompare(a.date));
 

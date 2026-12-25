@@ -64,9 +64,9 @@ patchwiki/
 
 | Category | Total | Missing |
 |---|---:|---:|
-| Hypervisor | 24 | **1** |
-| Denuvo | 50 | **49** |
-| Bypass | 214 | **13** |
-| Online Co-op | 416 | **36** |
-| **Total** | **704** | **99** |
+| Hypervisor | 24 | **0** |
+| Denuvo | 50 | **0** |
+| Bypass | 214 | **0** |
+| Online Co-op | 416 | **0** |
+| **Total** | **704** | **0** |
 <!-- MISSING_GUIDES:END -->
