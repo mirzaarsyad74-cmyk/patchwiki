@@ -1,5 +1,47 @@
 [
   {
+    "id": "1250410-microsoft-flight-simulator-2020",
+    "appId": 2020,
+    "title": "1250410 Microsoft Flight Simulator (2020)",
+    "game": "Microsoft Flight Simulator",
+    "desc": "After patch, open game folder",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 1250410 Microsoft Flight Simulator (2020)\n\nAdded online supported\n\n\nAfter patch, open game folder\nRight Click on GDK_Helper.bat\nChoose 3\nChoose 1\n\nIn game, sign in your own xbox account, \nIn game download 170GB\n"
+  },
+  {
+    "id": "1277400-monster-hunter-stories-2-wings-of-ruin-online",
+    "appId": 1277400,
+    "title": "1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE",
+    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "desc": "After patching, start game from Steam",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE\n\n-After patching, start game from Steam\nOnline mode only available after the mission A Stranger in Black.\n"
+  },
+  {
+    "id": "1313860-ea-sports-fifa-21-bypass",
+    "appId": 1313860,
+    "title": "1313860 EA SPORTS FIFA 21 BYPASS",
+    "game": "EA SPORTS FIFA 21",
+    "desc": "Open game folder after patching",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 1313860 EA SPORTS FIFA 21 BYPASS\n\n-Open game folder after patching\n\n-Run game using FIFA21.exe\n"
+  },
+  {
     "id": "1328660-nsf-hot-pursuit-remastered-denuv-ea-bypass",
     "appId": 1328660,
     "title": "1328660 NSF HOT PURSUIT REMASTERED DENUV & EA BYPASS",
@@ -183,6 +225,22 @@
     "content": "\n# Black Myth: Wukong - 2358720\n\n# Updated crack using voices38 crack\n- Download game, no need manifest pinning\n*- if you ever tried bypassing using hypervisor, delete game folder and uninstall from steam\n- reinstall game*- Bypass game and play from Steam.\n"
   },
   {
+    "id": "borderlands-4-1285190",
+    "appId": 1285190,
+    "title": "Borderlands® 4 - 1285190",
+    "game": "Borderlands® 4",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# Borderlands® 4 - 1285190\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
     "id": "1020790-naruto-x-boruto-ultimate-ninja-storm-connections-online-patch",
     "appId": 1020790,
     "title": "1020790 NARUTO X BORUTO ULTIMATE NINJA STORM CONNECTIONS ONLINE PATCH",
@@ -223,62 +281,5 @@
     "version": "1.0",
     "date": "2026-05-04",
     "content": "\n# 1237320 SONIC FRONTIERS BYPASS\n\nAfter bypass, run game from Steam\n"
-  },
-  {
-    "id": "1238840-battlefield-1-bypass",
-    "appId": 1238840,
-    "title": "1238840 BATTLEFIELD 1 BYPASS",
-    "game": "BATTLEFIELD 1",
-    "desc": "Download is pretty large around 300mb",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1238840 BATTLEFIELD 1 BYPASS\n\n-Download is pretty large around 300mb\n\n-After download patch, run game from bf1.exe inside the game installation folder.\n"
-  },
-  {
-    "id": "1272080-pay-day-3",
-    "appId": 1272080,
-    "title": "1272080 PAY DAY 3",
-    "game": "PAY DAY 3",
-    "desc": "<:5726toothymaw:1239134161835655198",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1272080 PAY DAY 3\n\n<:5726toothymaw:1239134161835655198>\n"
-  },
-  {
-    "id": "1359090-zero-hour-bypass",
-    "appId": 1359090,
-    "title": "1359090 ZERO HOUR BYPASS",
-    "game": "ZERO HOUR",
-    "desc": "After bypass, run game from steam,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1359090 ZERO HOUR BYPASS\n\n-After bypass, run game from steam,\n-Play offline mode story only.\n"
-  },
-  {
-    "id": "1609370-caravanners-co-op-open-world-camping-online-patch",
-    "appId": 1609370,
-    "title": "1609370 CARAVANNERS: CO-OP OPEN WORLD CAMPING ONLINE PATCH",
-    "game": "CARAVANNERS: CO-OP OPEN WORLD CAMPING",
-    "desc": "Tutorial and guide for CARAVANNERS: CO-OP OPEN WORLD CAMPING.",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 1609370 CARAVANNERS: CO-OP OPEN WORLD CAMPING ONLINE PATCH\n\nStart game from steam\n"
   }
 ]
