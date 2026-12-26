@@ -1,6 +1,6 @@
 # Missing Guides Report
 
-Auto-compared on **2026-12-26** against `index.json` (830 tutorials / 789 unique Steam AppIDs).
+Auto-compared on **2026-12-26** against `index.json` (832 tutorials / 789 unique Steam AppIDs).
 
 ## Summary
 
