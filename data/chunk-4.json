@@ -1,5 +1,22 @@
 [
   {
+    "id": "supermarket-chaos-4800590",
+    "appId": 4800590,
+    "title": "Supermarket Chaos - 4800590",
+    "game": "Supermarket Chaos",
+    "desc": "Default online co-op guide for Supermarket Chaos using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Supermarket Chaos — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Supermarket Chaos > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
     "id": "the-crew-motorfest-2698940",
     "appId": 2698940,
     "title": "The Crew Motorfest - 2698940",
@@ -296,19 +313,5 @@
     "version": "1.0",
     "date": "2026-12-24",
     "content": "\n# TikTok Live Voice\n\n# 🎙️ TikTok Live Voice — Android APK (v1.6.7)\nHands-free voice assistant that reads your **TikTok LIVE** comments aloud in real time!\n\n### ✨ What It Can Do\n• **Live Comment Reader** — Paste `@username`, Live link, or share straight from TikTok\n• **Smart Fast Queue** — Automatically speeds up (`1.12x`–`1.42x`) when chat gets busy, drops stale comments & spam, keeps pitch natural\n• **Online & Offline Neural Voices** — Natural **Malay & English** (Male/Female) + 24+ downloadable offline Sherpa-ONNX packs\n• **Bluetooth Speaker Routing** — Auto-switches to BT speaker, volume slider & separate Alarm channel (mute TikTok, keep voice loud)\n• **Bad-Word Filter + Real 1000 Hz Beep** — Skip bad comments or censor with a beep + link/emoji/cooldown filter\n• **Shortform Auto-Sync** — Expands Malay/EN chat shortforms (`abg` → `abang`, `brp` → `berapa`)\n• **2 Live Modes:**\n  - **Live Product** — Buyer thank-yous, chime, order popups & quick manual shoutout\n  - **Live Streaming** — Hides all purchase UI, keeps comments, follows, shares & gifts\n\n### 📱 Quick Setup\n1. Download & install **TikTokVoice.apk** (Android 8.0+, ~45 MB)\n2. Pick **Live Product** or **Live Streaming**, paste your Live link / `@username`\n3. In **Settings**, choose speaker, language & voice, tap **Test Voice**\n4. Tap **Start Assistant** and go LIVE!\n\n### ⬇️ Download\n**Website:** https://tiktok-live-voice.pages.dev\n**Direct APK:** https://tiktok-live-voice.pages.dev/TikTokVoice.apk\n\n*(Play Protect friendly — no Notification Access required)*\n"
-  },
-  {
-    "id": "suo-plugin",
-    "appId": null,
-    "title": "SUO PLUGIN",
-    "game": "SUO PLUGIN",
-    "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-21",
-    "content": "\n# SUO PLUGIN\n\n# 🎮 SUO Quick Button + Millennium Setup (Standalone)\n\nOne-click installer for **non-SCM users** — no extra folders or setup needed, just **one `.bat` file** with a clean Steam Dark GUI.\n\n### ✨ Features\n- 🖥️ ** ⚡ **One-click Install**: downloads & installs latest Steam Millennium + auto-enables **SUO Quick Button**\n- 🔎 **Direct CyberSteam Vault lookup**: shows SUO button on Steam Store game pages, search dropdown, and category/featured cards (snapped next to the price box)\n- 🔄 **Smart detection**: auto-detects Steam path, existing `SUO` / `SUO.star`, and SCM users (with safety warnings)\n- 📊 **Live progress bar** for download, install, and uninstall\n- 🧹 **Clean uninstall**: remove SUO only or both Millennium + SUO cleanly\n\n### 📥 How to Use\n1. Download `SUO-Millennium-Setup.bat`\n2. Double-click it (click **Yes** on the Admin prompt)\n3. Click **Install Millennium + SUO Plugin (Recommended)**\n4. Done — Steam restarts automatically!\n\n> ℹ️ **Already using SteamCloudManager (SCM)?** You don't need this tool — SCM already installs and manages the SUO plugin automatically.\n\n![Attached Image](assets/suo-plugin_1584506913339736064.png)\n\n---\n\nWhat This Tools Do?\n\n![Attached Image](assets/suo-plugin_1584510412106371175.gif)\n\n---\n\nHow To Install SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584513525278052454.gif)\n\n---\n\nHow To Uninstall SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584514997214515262.gif)\n\n---\n\n[Download SUO-Millennium-Setup.bat (0.0 MB)](assets/suo-plugin_1584515942451257374.bat)\n"
   }
 ]

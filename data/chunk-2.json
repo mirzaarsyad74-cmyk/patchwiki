@@ -1,5 +1,22 @@
 [
   {
+    "id": "kitchen-wars-2955840",
+    "appId": 2955840,
+    "title": "Kitchen Wars - 2955840",
+    "game": "Kitchen Wars",
+    "desc": "Default online co-op guide for Kitchen Wars using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Kitchen Wars — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Kitchen Wars > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
     "id": "last-pirates-die-together-4317790",
     "appId": 4317790,
     "title": "Last Pirates: Die Together - 4317790",
@@ -295,20 +312,5 @@
     "version": "1.0",
     "date": "2026-12-25",
     "content": "\n# One More Lawn — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > One More Lawn > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
-  },
-  {
-    "id": "onimusha-2-samurai-s-destiny-3046600",
-    "appId": 3046600,
-    "title": "Onimusha 2: Samurai's Destiny - 3046600",
-    "game": "Onimusha 2: Samurai's Destiny",
-    "desc": "Easy step-by-step Denuvo guide for Onimusha 2: Samurai's Destiny (borrow account from admin Shopee / TikTok).",
-    "tags": [
-      "drm",
-      "bypass"
-    ],
-    "author": "Community",
-    "version": "1.0",
-    "date": "2026-12-25",
-    "content": "\n# How to Play Onimusha 2: Samurai's Destiny — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Onimusha 2: Samurai's Destiny**.\n\n**2. Download the game**\nOpen **Steam**, find **Onimusha 2: Samurai's Destiny**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Onimusha 2: Samurai's Destiny** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
   }
 ]

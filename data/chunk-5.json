@@ -1,5 +1,19 @@
 [
   {
+    "id": "suo-plugin",
+    "appId": null,
+    "title": "SUO PLUGIN",
+    "game": "SUO PLUGIN",
+    "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
+    "tags": [
+      "general"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-21",
+    "content": "\n# SUO PLUGIN\n\n# 🎮 SUO Quick Button + Millennium Setup (Standalone)\n\nOne-click installer for **non-SCM users** — no extra folders or setup needed, just **one `.bat` file** with a clean Steam Dark GUI.\n\n### ✨ Features\n- 🖥️ ** ⚡ **One-click Install**: downloads & installs latest Steam Millennium + auto-enables **SUO Quick Button**\n- 🔎 **Direct CyberSteam Vault lookup**: shows SUO button on Steam Store game pages, search dropdown, and category/featured cards (snapped next to the price box)\n- 🔄 **Smart detection**: auto-detects Steam path, existing `SUO` / `SUO.star`, and SCM users (with safety warnings)\n- 📊 **Live progress bar** for download, install, and uninstall\n- 🧹 **Clean uninstall**: remove SUO only or both Millennium + SUO cleanly\n\n### 📥 How to Use\n1. Download `SUO-Millennium-Setup.bat`\n2. Double-click it (click **Yes** on the Admin prompt)\n3. Click **Install Millennium + SUO Plugin (Recommended)**\n4. Done — Steam restarts automatically!\n\n> ℹ️ **Already using SteamCloudManager (SCM)?** You don't need this tool — SCM already installs and manages the SUO plugin automatically.\n\n![Attached Image](assets/suo-plugin_1584506913339736064.png)\n\n---\n\nWhat This Tools Do?\n\n![Attached Image](assets/suo-plugin_1584510412106371175.gif)\n\n---\n\nHow To Install SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584513525278052454.gif)\n\n---\n\nHow To Uninstall SUO Plugin\n\n![Attached Image](assets/suo-plugin_1584514997214515262.gif)\n\n---\n\n[Download SUO-Millennium-Setup.bat (0.0 MB)](assets/suo-plugin_1584515942451257374.bat)\n"
+  },
+  {
     "id": "god-eater-2-rage-burst-438490",
     "appId": 438490,
     "title": "GOD EATER 2 Rage Burst - 438490",
@@ -277,19 +291,5 @@
     "version": "1.0",
     "date": "2026-11-05",
     "content": "\n# Football Manager 27 - 4530370\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "forever-winter-2828860",
-    "appId": 2828860,
-    "title": "FOREVER WINTER -  2828860",
-    "game": "FOREVER WINTER",
-    "desc": "Before proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.",
-    "tags": [
-      "online"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-30",
-    "content": "\n# FOREVER WINTER -  2828860\n\nBefore proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.\n\nGame version downgraded to 0.158528\ndate 3 August 2026 – 18:36:38 UTC    \n\n1. Redownload from server\n2. let the game update\n3. click Online Patch\n4. run the game, it will open freetp.org, close it\n5. it will then open epic games store login\n6. login, then back to your game, wait for it connect. have fun.\n\nTBH. this is not yet tested online with friends. This fix i combine for steam + epic.\n"
   }
 ]
