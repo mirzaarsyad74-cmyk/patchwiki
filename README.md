@@ -60,13 +60,13 @@ patchwiki/
 ## Missing Guides Status
 
 <!-- MISSING_GUIDES:START -->
-> **Auto-updated:** 2026-12-24 — see full checklist in [MISSING_GUIDES.md](./MISSING_GUIDES.md)
+> **Auto-updated:** 2026-12-26 — see full checklist in [MISSING_GUIDES.md](./MISSING_GUIDES.md)
 
 | Category | Total | Missing |
 |---|---:|---:|
-| Hypervisor | 24 | **0** |
+| Hypervisor | 24 | **1** |
 | Denuvo | 50 | **0** |
 | Bypass | 214 | **0** |
 | Online Co-op | 416 | **0** |
-| **Total** | **704** | **0** |
+| **Total** | **704** | **1** |
 <!-- MISSING_GUIDES:END -->

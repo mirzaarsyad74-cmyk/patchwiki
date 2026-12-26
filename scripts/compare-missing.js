@@ -14,25 +14,25 @@ const README_FILE = path.join(ROOT_DIR, 'README.md');
 
 const API_BASE = 'https://cybersteam-vault-haruo75-380b9ee3.apps.mistral.run/api/games';
 const CATEGORIES = [
-  { key: 'hypervisor', label: 'Hypervisor', param: 'filter=hypervisor' },
-  { key: 'denuvo',     label: 'Denuvo',     param: 'filter=denuvo' },
-  { key: 'bypass',     label: 'Bypass',     param: 'filter=bypass' },
-  { key: 'online',     label: 'Online Co-op', param: 'filter=online' },
+  { key: 'hypervisor', label: 'Hypervisor', param: 'badges=hypervisor' },
+  { key: 'denuvo',     label: 'Denuvo',     param: 'badges=denuvo' },
+  { key: 'bypass',     label: 'Bypass',     param: 'badges=bypass' },
+  { key: 'online',     label: 'Online Co-op', param: 'badges=online' },
 ];
 
 async function fetchCategory(param) {
   const results = [];
   let page = 1;
   while (page <= 50) {
-    const url = `${API_BASE}?${param}&page=${page}&limit=100`;
+    const url = `${API_BASE}?${param}&page=${page}&limit=60`;
     const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
     if (!res.ok) throw new Error(`HTTP ${res.status} on ${url}`);
     const data = await res.json();
     const items = Array.isArray(data) ? data : (data.games || data.items || data.results || []);
     if (items.length === 0) break;
     results.push(...items);
-    const totalPages = data.totalPages || data.pages || 1;
-    if (page >= totalPages || items.length < 100) break;
+    const totalPages = data.total_pages || data.totalPages || data.pages || 1;
+    if (page >= totalPages || items.length < 60) break;
     page++;
   }
   return results;
