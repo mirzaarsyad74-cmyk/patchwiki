@@ -1,19 +1,5 @@
 [
   {
-    "id": "added-bypass-for-lego-horizon-adventures-2428810",
-    "appId": 2428810,
-    "title": "Added bypass for LEGO Horizon Adventures- (2428810)",
-    "game": "LEGO Horizon Adventures",
-    "desc": "After patch, run from steam",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added bypass for LEGO Horizon Adventures- (2428810)\n\nAfter patch, run from steam\n"
-  },
-  {
     "id": "assassin-creed-mirage-3035570",
     "appId": 3035570,
     "title": "Assassin Creed Mirage (3035570)",
@@ -290,5 +276,19 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# RDR2 bypass guide- 1174180 RED DEAD REDEMPTION 2\n\n- open game folder\n- run game using Launcher.exe\n\n---\n\nRed Dead Redemption 2\n\n---\n\nRDR2 bypass guide- 1174180 RED DEAD REDEMPTION 2\n"
+  },
+  {
+    "id": "riders-republic-2290180",
+    "appId": 2290180,
+    "title": "RIDERS REPUBLIC - 2290180",
+    "game": "RIDERS REPUBLIC",
+    "desc": "Run the game by double click on Start.exe in the installation folder.",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# RIDERS REPUBLIC - 2290180\n\n- Patch it\n- Run the game by double click on `Start.exe` in the installation folder.\n- Game is offline only and playable in ZEN mode. Basically like creative mode alone..sadge\n"
   }
 ]
