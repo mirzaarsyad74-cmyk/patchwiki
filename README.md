@@ -60,7 +60,7 @@ patchwiki/
 ## Missing Guides Status
 
 <!-- MISSING_GUIDES:START -->
-> **Auto-updated:** 2026-12-26 — see full checklist in [MISSING_GUIDES.md](./MISSING_GUIDES.md)
+> **Auto-updated:** 2026-12-27 — see full checklist in [MISSING_GUIDES.md](./MISSING_GUIDES.md)
 
 | Category | Total | Missing |
 |---|---:|---:|
