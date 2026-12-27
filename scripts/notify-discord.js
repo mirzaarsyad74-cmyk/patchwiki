@@ -1,0 +1,99 @@
+#!/usr/bin/env node
+/**
+ * Posts a concise non-Nitro changelog to a Discord thread via webhook
+ * ONLY when new or updated tutorial .md files are detected.
+ */
+
+const { execSync } = require('child_process');
+const path = require('path');
+
+const WEBHOOK_URL = (process.env.DISCORD_WEBHOOK_URL || '').trim();
+const THREAD_ID = (process.env.DISCORD_ANNOUNCE_THREAD_ID || '1586415320317427945').trim();
+const MAX_LEN = 1900;
+
+function getChangedTutorials() {
+  const out = execSync('git status --porcelain tutorials/', { encoding: 'utf8' });
+  const added = [];
+  const updated = [];
+
+  for (const rawLine of out.split(/\r?\n/)) {
+    if (rawLine.length < 4) continue;
+    const status = rawLine.slice(0, 2);
+    let fpath = rawLine.slice(3).trim();
+    if (fpath.startsWith('"') && fpath.endsWith('"')) fpath = fpath.slice(1, -1);
+    if (!fpath.endsWith('.md')) continue;
+
+    const name = path.basename(fpath, '.md');
+    if (status.includes('?') || status.includes('A')) {
+      added.push(name);
+    } else if (status.includes('M')) {
+      updated.push(name);
+    }
+  }
+
+  return { added, updated };
+}
+
+function buildMessage(added, updated) {
+  const lines = ['**PatchWiki Changelog**'];
+
+  if (added.length > 0) {
+    lines.push('', '**Added:**');
+    for (const item of added) {
+      const next = `- ${item}`;
+      if (lines.join('\n').length + next.length + 1 > MAX_LEN - 40) {
+        lines.push(`- ... and ${added.length - lines.filter(l => l.startsWith('- ')).length} more`);
+        break;
+      }
+      lines.push(next);
+    }
+  }
+
+  if (updated.length > 0) {
+    lines.push('', '**Updated:**');
+    for (const item of updated) {
+      const next = `- ${item}`;
+      if (lines.join('\n').length + next.length + 1 > MAX_LEN) {
+        lines.push('- ... and more');
+        break;
+      }
+      lines.push(next);
+    }
+  }
+
+  return lines.join('\n');
+}
+
+async function main() {
+  if (!WEBHOOK_URL) {
+    console.log('DISCORD_WEBHOOK_URL not set; skipping Discord announcement.');
+    return;
+  }
+
+  const { added, updated } = getChangedTutorials();
+  if (added.length === 0 && updated.length === 0) {
+    console.log('No new or updated tutorials detected; skipping Discord announcement.');
+    return;
+  }
+
+  const content = buildMessage(added, updated);
+  const url = `${WEBHOOK_URL}${WEBHOOK_URL.includes('?') ? '&' : '?'}thread_id=${encodeURIComponent(THREAD_ID)}`;
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ content }),
+  });
+
+  if (!res.ok) {
+    const text = await res.text().catch(() => '');
+    throw new Error(`Discord webhook failed (${res.status}): ${text}`);
+  }
+
+  console.log(`Posted changelog to Discord thread ${THREAD_ID} (${added.length} added, ${updated.length} updated).`);
+}
+
+main().catch(err => {
+  console.error(err.message || err);
+  process.exit(1);
+});
