@@ -2240,19 +2240,6 @@
     "date": "2026-08-14"
   },
   {
-    "id": "call-of-duty-modern-warfare-2-2009-10180",
-    "appId": 10180,
-    "title": "Call of Duty: Modern Warfare 2 (2009) Bypass",
-    "game": "Call of Duty: Modern Warfare 2",
-    "desc": "Call of Duty: Modern Warfare 2 (2009) Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "hollow-knight-silksong-1030300",
     "appId": 1030300,
     "title": "Hollow Knight: Silksong Online Fix",
@@ -6148,19 +6135,6 @@
     "title": "MIMESIS Online Fix",
     "game": "MIMESIS",
     "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "the-forever-winter-2828860",
-    "appId": 2828860,
-    "title": "The Forever Winter Online Fix",
-    "game": "The Forever Winter",
-    "desc": "The Forever Winter Online Fix",
     "tags": [
       "online"
     ],
