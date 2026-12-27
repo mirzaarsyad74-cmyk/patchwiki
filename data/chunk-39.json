@@ -1,33 +1,5 @@
 [
   {
-    "id": "1413480-shin-megami-tensei-iii-nocturne-hd-remaster-denu-bypass",
-    "appId": 1413480,
-    "title": "(1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS",
-    "game": "SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER",
-    "desc": "Tutorial and guide for SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS\n\n-run game from steam\n"
-  },
-  {
-    "id": "1430190-killing-floor-3",
-    "appId": 1430190,
-    "title": "(1430190) KILLING FLOOR 3",
-    "game": "KILLING FLOOR 3",
-    "desc": "Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (1430190) KILLING FLOOR 3\n\n-Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder, \n\n-run Nightfallclient_win64_shipping.exe\n\n![Attached Image](assets/1430190-killing-floor-3_1499095294632263750.png)\n\n---\n\n- Use Manifest Pinning from CloudRedirect in order to use bypass the online requirements\n\n---\n\n- or use entirely standalone\n"
-  },
-  {
     "id": "228200-company-of-heroes-bypass",
     "appId": 228200,
     "title": "(228200) COMPANY OF HEROES BYPASS",
@@ -99,6 +71,20 @@
     "content": "\n# Added CURE - A Hospital Simulator online patch (2786550)\n\n- try run from steam once patch or\n- open game folder and run from **Cure.exe**\n"
   },
   {
+    "id": "added-call-of-duty-black-ops-6-campaign-1938090",
+    "appId": 1962663,
+    "title": "Added Call of Duty®: Black Ops 6 - Campaign - 1938090",
+    "game": "Call of Duty®: Black Ops 6 - Campaign",
+    "desc": "Game should be in Call of Duty (1938090), download the whole thing, make sure this 3 DLC is ticked",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Added Call of Duty®: Black Ops 6 - Campaign - 1938090\n\n- Game should be in Call of Duty (1938090), download the whole thing, make sure this 3 DLC is ticked\n- If the game is not showing, you need to add Call of Duty Warzone  https://store.steampowered.com/app/1962663/Call_of_Duty_Warzone/ first\nHow to use\n- After patching, open game folder\n- Run game using **start_sp24.bat**\n- Do not close the CMD Window\n- All mission is unlocked by default.\n\n![Attached Image](assets/added-call-of-duty-black-ops-6-campaign-1938090_1499014000405512303.png)\n\n---\n\nhttps://youtu.be/9hZq0x0NNxQ\n"
+  },
+  {
     "id": "added-denu-bypass-for-doom-the-dark-ages-3017860",
     "appId": 3017860,
     "title": "Added DENU bypass for Doom: The Dark Ages - 3017860",
@@ -125,6 +111,20 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Added Earth Defense Force 6- 2291060\n\n- After online patch\n- play game from steam\n- login epic games pop up in browser, then go back to game after login.\n"
+  },
+  {
+    "id": "added-my-hero-academia-all-s-justice-online-patch-2362050",
+    "appId": 2362050,
+    "title": "Added  MY HERO ACADEMIA: All’s Justice online patch - 2362050",
+    "game": "MY HERO ACADEMIA: All’s Justice",
+    "desc": "open game folder and Launch the game via HeroGame\\Binaries\\Win64\\AJGAME.exe",
+    "tags": [
+      "online"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Added  MY HERO ACADEMIA: All’s Justice online patch - 2362050\n\nopen game folder and Launch the game via HeroGame\\Binaries\\Win64\\AJGAME.exe\n\n---\n\nAdded  MY HERO ACADEMIA: All’s Justice online patch - 2362050\n"
   },
   {
     "id": "added-occupy-mars-the-game-758690",
