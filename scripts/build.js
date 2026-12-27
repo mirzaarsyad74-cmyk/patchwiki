@@ -279,7 +279,7 @@ function build() {
       if (tags.length === 0) tags = ['general'];
     }
 
-    const isDefault = (fm.source || '').toLowerCase() === 'default';
+    const isDefault = (fm.source || '').toLowerCase() === 'default' || (author || '').toLowerCase() === 'prosub';
     tutorials.push({ id, appId, title, game, desc, tags, author, version, date, content: body, _isDefault: isDefault });
   }
 
