@@ -294,35 +294,39 @@ function build() {
     tutorials.push({ id, appId, poster, title, game, desc, tags, author, version, date, content: body, _isDefault: isDefault });
   }
 
-  // Prefer Discord/real guides over default guides when the same AppID exists
-  const nonDefaultAppIds = new Set(
-    tutorials.filter(t => !t._isDefault && t.appId).map(t => String(t.appId))
-  );
-  const filteredTutorials = tutorials
-    .filter(t => !(t._isDefault && t.appId && nonDefaultAppIds.has(String(t.appId))))
-    .map(({ _isDefault, ...rest }) => rest);
+  // Enforce strictly 1 best guide per AppID and per id
+  // Priority: 1) non-default/non-ProSub, 2) newest date, 3) longest content, 4) no leading '#'
+  function pickBetter(a, b) {
+    if (a._isDefault !== b._isDefault) return a._isDefault ? b : a;
+    const dateCmp = (a.date || '').localeCompare(b.date || '');
+    if (dateCmp !== 0) return dateCmp > 0 ? a : b;
+    const aLen = (a.content || '').length;
+    const bLen = (b.content || '').length;
+    if (aLen !== bLen) return aLen > bLen ? a : b;
+    const aClean = !a.title.startsWith('#');
+    const bClean = !b.title.startsWith('#');
+    if (aClean !== bClean) return aClean ? a : b;
+    return a;
+  }
 
-  // Deduplicate by id (e.g. when a Discord thread is renamed to add/remove '#')
-  // Keep newest date, then longest content, then title without leading '#'
-  const byId = new Map();
-  for (const t of filteredTutorials) {
-    const existing = byId.get(t.id);
-    if (!existing) {
-      byId.set(t.id, t);
+  const byAppId = new Map();
+  const noAppId = [];
+  for (const t of tutorials) {
+    if (!t.appId) {
+      noAppId.push(t);
       continue;
     }
-    const dateCmp = (t.date || '').localeCompare(existing.date || '');
-    const tLen = (t.content || '').length;
-    const eLen = (existing.content || '').length;
-    const tClean = !t.title.startsWith('#');
-    const eClean = !existing.title.startsWith('#');
-    if (dateCmp > 0 || (dateCmp === 0 && (tLen > eLen || (tLen === eLen && tClean && !eClean)))) {
-      byId.set(t.id, t);
-    }
+    const key = String(t.appId);
+    byAppId.set(key, byAppId.has(key) ? pickBetter(byAppId.get(key), t) : t);
+  }
+
+  const byId = new Map();
+  for (const t of [...byAppId.values(), ...noAppId]) {
+    byId.set(t.id, byId.has(t.id) ? pickBetter(byId.get(t.id), t) : t);
   }
 
   tutorials.length = 0;
-  tutorials.push(...byId.values());
+  tutorials.push(...[...byId.values()].map(({ _isDefault, ...rest }) => rest));
 
   tutorials.sort((a, b) => b.date.localeCompare(a.date));
 
