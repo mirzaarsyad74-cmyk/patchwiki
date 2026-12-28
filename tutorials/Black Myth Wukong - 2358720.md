@@ -16,3 +16,7 @@ date: 2026-05-05
 - Download game, no need manifest pinning
 *- if you ever tried bypassing using hypervisor, delete game folder and uninstall from steam
 - reinstall game*- Bypass game and play from Steam.
+
+---
+
+For changing language:- play first, up to first fight, quit, play again, go to settings, use google lens on your phone, change to english
