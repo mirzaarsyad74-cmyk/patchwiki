@@ -1,163 +1,5 @@
 [
   {
-    "id": "916440-anno-1800-bypass",
-    "appId": 916440,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/916440/5700506bb522c60ca89754d3d887833d52debd65/header_2x.jpg?t=1791465786",
-    "title": "916440 ANNO 1800 BYPASS",
-    "game": "ANNO 1800",
-    "desc": "After patching, run the game from inside folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 916440 ANNO 1800 BYPASS\n\n-After patching, run the game from inside folder,\nBin/Win64/Anno1800.exe\n\nor try run from Steam\n"
-  },
-  {
-    "id": "diablo-ii-2536520-updated-instruction",
-    "appId": 2536520,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2536520/8cfd8f0d73075b10b3b58d9eccfee799baffab79/header_2x.jpg?t=1774399170",
-    "title": "Diablo II (2536520) Updated Instruction",
-    "game": "Diablo II",
-    "desc": "updated diablo bypass patch",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# Diablo II (2536520) Updated Instruction\n\nupdated diablo bypass patch\n\n-Run the game ONETIME from WannabeLauncher.exe in game directory.\n-Next time can play the game directly from the Steam.\n-If the game stuck on \"Playing\" on steam;\n-Run  WannabeLauncher.exe or just delete steam_api64.dll from the Diablo II directories.\n"
-  },
-  {
-    "id": "mafia-the-old-country-1941540",
-    "appId": 1941540,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header_2x.jpg?t=1788898865",
-    "title": "Mafia : The Old Country - 1941540",
-    "game": "Mafia : The Old Country",
-    "desc": "2. Go to \"Game Auto Update\" in SUO inside Tools",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# Mafia : The Old Country - 1941540\n\n1. Unlock Game from SUO\n2. Go to \"Game Auto Update\" in SUO inside Tools\n3. Click Smart Apply\n4. Download Game in Steam\n5. Apply Bypass Game\n6. Play from Steam\n\n---\n\n<:5726toothymaw:1239134161835655198>\n"
-  },
-  {
-    "id": "resident-evil-requiem-3764200",
-    "appId": 3764200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header_2x.jpg?t=1798076642",
-    "title": "Resident Evil Requiem - 3764200",
-    "game": "Resident Evil Requiem",
-    "desc": "Download Game, make sure game auto update is lock.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# Resident Evil Requiem - 3764200\n\nDownload Game, make sure game auto update is lock. \nthen bypass game, play from steam\n\n---\n\n<:5726toothymaw:1239134161835655198>\n\n---\n\nGot same issues?\n\nDownload [REFramework](https://github.com/praydog/REFramework-nightly/releases/download/nightly-01424-d1461375aee4ec3f313170f8eaad12064eb542d9/REFramework.zip)\n\n• Extract folder and copy/move **dinput8.dll** to game installation Folder and try run game again\n\n![Attached Image](assets/resident-evil-requiem-3764200_1554156829628698684.jpg)\n"
-  },
-  {
-    "id": "anno-117-pax-romana-3274580",
-    "appId": 3274580,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3274580/88dbcce1c7630e2d4334fa25e835968e57e0ebfe/header_2x.jpg?t=1793873126",
-    "title": "Anno 117 : Pax Romana - 3274580",
-    "game": "Anno 117 : Pax Romana",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# Anno 117 : Pax Romana - 3274580\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "avatar-frontiers-of-pandora-2840770",
-    "appId": 2840770,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/27aa6d8f9c3f11dc93a557164d30a9ba08a7c46a/header_2x.jpg?t=1778598692",
-    "title": "Avatar: Frontiers of Pandora - 2840770",
-    "game": "Avatar: Frontiers of Pandora",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# Avatar: Frontiers of Pandora - 2840770\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\n<:5726toothymaw:1239134161835655198>\n\n---\n\nAvatar: Frontiers of Pandora - 2840770\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
-  },
-  {
-    "id": "dragon-quest-vii-reimagined-2499860",
-    "appId": 2499860,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2499860/ea0c655407c078a8994b7e91256c79d90169133a/header_2x.jpg?t=1796383556",
-    "title": "DRAGON QUEST VII Reimagined - 2499860",
-    "game": "DRAGON QUEST VII Reimagined",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# DRAGON QUEST VII Reimagined - 2499860\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n"
-  },
-  {
-    "id": "life-is-strange-reunion-2624870",
-    "appId": 2624870,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2624870/09c486f1ebf7c30ebf3abf5df054833b03c3367d/header_2x.jpg?t=1796388068",
-    "title": "Life is Strange : Reunion - 2624870",
-    "game": "Life is Strange : Reunion",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# Life is Strange : Reunion - 2624870\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\nLife is Strange : Reunion - 2624870\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "prince-of-persia-the-lost-crown-2751000",
-    "appId": 2751000,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
-    "title": "Prince of Persia The Lost Crown - 2751000",
-    "game": "Prince of Persia The Lost Crown",
-    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02",
-    "content": "\n# Prince of Persia The Lost Crown - 2751000\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\nPrince of Persia The Lost Crown - 2751000\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "1088850-marvel-s-guardians-of-the-galaxy-denuv-bypass",
-    "appId": 1088850,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header_2x.jpg?t=1780588517",
-    "title": "(1088850) MARVEL'S GUARDIANS OF THE GALAXY DENUV BYPASS",
-    "game": "MARVEL'S GUARDIANS OF THE GALAXY",
-    "desc": "tested on win11 build 26100.6725",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30",
-    "content": "\n# (1088850) MARVEL'S GUARDIANS OF THE GALAXY DENUV BYPASS\n\n-run game from steam,\n-tested on win11 build 26100.6725\n"
-  },
-  {
     "id": "1262560-need-for-speed-most-wanted-ea-bypass",
     "appId": 1262560,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262560/header.jpg?t=1777484382",
@@ -312,5 +154,166 @@
     "version": "1.0",
     "date": "2026-04-30",
     "content": "\n# Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 - 2928600\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "elden-ring-1245620",
+    "appId": 1245620,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "title": "ELDEN Ring - 1245620",
+    "game": "ELDEN Ring",
+    "desc": "Go to game installation folder",
+    "tags": [
+      "online",
+      "coop",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# ELDEN Ring - 1245620\n\n- Go to game installation folder\n- Run as administrator `ersc_launcher.exe` inside the folder `ELDEN RING/Game`\n**How to play with friends**\n- Go through the prologue. (you need to get to the first place of grace and activate it) \n***Connection: Go to the inventory***\n- Use the item Effigy of Malenia. You will be automatically connected to the host.\n***Server creation:***\n- Go to inventory. Use the Tiny Great Pot item. Waiting for friends to connect\n\n# NOTES: \nDEFAULT CO-OP PASSWORD IS **suo_elden**\n\n---\n\nUpdate Seamless co-op to 1.9.9\n\n---\n\nStep by step on how to play Seamless Coop with Mods using mod engine 2\n(DO NOT LAUNCH USING ERSC IF YOU WANT MOD, USE launchmod_eldenring.bat inside mod engine 2 folder):\n\n1. Download mod engine 2: https://github.com/soulsmods/ModEngine2/releases/tag/release-2.1.0\n\n2. Extract to any location,preferably, inside Elden Ring for Easier searching\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526087303339049000.png)\n\n---\n\n3. Inside mods engine folder, create a folder called dlls\n\n---\n\nthis will be the place we put any mods with dll extension\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526087776867717201.png)\n\n---\n\nexample of QOL mods:\n\n---\n\nTransmogrify Armor, Glorious merchant, Quest Log\n\n---\n\n4. Open the file called config_eldenring.toml\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526088288744636516.png)\n\n---\n\n5. Edit the line external dlls line\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526089029022519407.png)\n\n---\n\nthe line depends on your location and mods installed,example:\n\nexternal_dlls = [\n    \"dlls/ermerchant.dll\",\n    \"dlls/ertransmogrify.dll\",\n    \"dlls/erquestlog.dll\",\n    \"F:\\\\SteamLibrary\\\\steamapps\\\\common\\\\ELDEN RING\\\\Game\\\\SeamlessCoop\\\\ersc.dll\",\n]\n\none line always stay for seamless coop which is\nD:\\\\SteamLibrary\\\\steamapps\\\\common\\\\ELDEN RING\\\\Game\\\\SeamlessCoop\\\\ersc.dll\",\n\nif you install Elden Ring at C, it will be C,if D if will be D, and vice versa\n\n---\n\nmost mods will also tell you how to install them\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526089317964054609.png)\n\n---\n\nLast, run the bat file to launch the games with mods\n\n---\n\n![Attached Image](assets/elden-ring-1245620_1526089484720930916.png)\n\n---\n\n​Having this issue? Follow the guide below:\n\n![Attached Image](assets/elden-ring-1245620_1574470355282559167.jpg)\n\n---\n\n⚠️ Unlock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online Patch```\n5) Open Game folder after patching\n6) Download and Extract File below([Latest File Patch here](<https://www.nexusmods.com/eldenring/mods/510?tab=files&file_id=53417>)) and copypaste to that game folder \n7) Run game from **nrsc_launcher.exe**\n\n---\n\nThis file need always keep update #pain\n\n[Download Seamless_Co-op_v2.0.3_510_2.0.3_2026-11-11T19-00Z_AHk37cz4l.zip (7.8 MB)](assets/elden-ring-1245620_1574470538620051578.zip)\n\n---\n\nELDEN Ring - 1245620\n"
+  },
+  {
+    "id": "it-takes-two-1426210",
+    "appId": 1426210,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
+    "title": "It Takes Two - 1426210",
+    "game": "It Takes Two",
+    "desc": "Special instructions for It Takes Two",
+    "tags": [
+      "coop"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# It Takes Two - 1426210\n\nSpecial instructions for It Takes Two\n- After installing the game in steam\n- Go to Store Page for the game\n- Add the friend pass, it will show error , ignore it\n- Patch the game\n- Run from Steam\n- Click play online\n- Host through Steam\n- Invite friends\n\n![Attached Image](assets/it-takes-two-1426210_1499254643614679192.png)\n\n\n![Attached Image](assets/it-takes-two-1426210_1499254644042629151.png)\n\n\n![Attached Image](assets/it-takes-two-1426210_1499254644504006847.png)\n\n\n![Attached Image](assets/it-takes-two-1426210_1499254644860256347.png)\n"
+  },
+  {
+    "id": "monster-hunter-stories-3-twisted-reflection-2852190",
+    "appId": 2852190,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2852190/de3717096a093d7bf9ab504563621bc17e37ccf4/header_2x.jpg?t=1796191106",
+    "title": "Monster Hunter Stories 3: Twisted Reflection - 2852190",
+    "game": "Monster Hunter Stories 3: Twisted Reflection",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# Monster Hunter Stories 3: Twisted Reflection - 2852190\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\nSOME INTEL USER WONT BE ABLE TO LAUNCH THE GAME\n\n---\n\n![Attached Image](assets/monster-hunter-stories-3-twisted-reflection-2852190_1499782726578864248.png)\n\n---\n\nMonster Hunter Stories 3: Twisted Reflection - 2852190\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "monster-hunter-wilds-2246340",
+    "appId": 2246340,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header_2x.jpg?t=1797310963",
+    "title": "Monster Hunter Wilds - 2246340",
+    "game": "Monster Hunter Wilds",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# Monster Hunter Wilds - 2246340\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n![Attached Image](assets/monster-hunter-wilds-2246340_1499415376595783751.png)\n\n\n[Download VBS.cmd (0.1 MB)](assets/monster-hunter-wilds-2246340_1499415376893837332.cmd)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "nba-2k26-3472040",
+    "appId": 3472040,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3472040/f7e126add75c3b09779b44cd349be93d31b0a80b/header_2x.jpg?t=1797464813",
+    "title": "NBA 2K26 - 3472040",
+    "game": "NBA 2K26",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# NBA 2K26 - 3472040\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n![Attached Image](assets/nba-2k26-3472040_1499311266622345267.png)\n\n\n![Attached Image](assets/nba-2k26-3472040_1499311266945175574.png)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "planet-zoo-703080",
+    "appId": 703080,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg?t=1765896213",
+    "title": "Planet Zoo - 703080",
+    "game": "Planet Zoo",
+    "desc": "Run game from Steam, if cannot, open folder and run PlanetZoo.exe as administrator,",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# Planet Zoo - 703080\n\n-Run game from Steam, if cannot, open folder and run PlanetZoo.exe as administrator,\n\n-keep in mind, this game is from year 2020 version.\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nPlanet Zoo - 703080\n"
+  },
+  {
+    "id": "the-first-berserker-khazan-2680010",
+    "appId": 2680010,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg?t=1776936760",
+    "title": "The First Berserker: Khazan - 2680010",
+    "game": "The First Berserker: Khazan",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# The First Berserker: Khazan - 2680010\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\n# <a:5567alertblue:1400478576351907871> The First Berserker Khazan (2680010) denuv0 bypass added.. <a:5567alertblue:1400478576351907871>\n\nThose who use hypervisor previously, click remove hypervisor patch first, then Click Bypass Game.\n"
+  },
+  {
+    "id": "1413480-shin-megami-tensei-iii-nocturne-hd-remaster-denu-bypass",
+    "appId": 1413480,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413480/header.jpg?t=1798073197",
+    "title": "(1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS",
+    "game": "SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER",
+    "desc": "Tutorial and guide for SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS\n\n-run game from steam\n"
+  },
+  {
+    "id": "1430190-killing-floor-3",
+    "appId": 1430190,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1430190/a3d5b0b99c0b8d9de05981eae96e16acf8a8cd48/header_alt_assets_4_2x.jpg?t=1797884903",
+    "title": "(1430190) KILLING FLOOR 3",
+    "game": "KILLING FLOOR 3",
+    "desc": "Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder,",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (1430190) KILLING FLOOR 3\n\n-Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder, \n\n-run Nightfallclient_win64_shipping.exe\n\n![Attached Image](assets/1430190-killing-floor-3_1499095294632263750.png)\n\n---\n\n- Use Manifest Pinning from CloudRedirect in order to use bypass the online requirements\n\n---\n\n- or use entirely standalone\n"
+  },
+  {
+    "id": "228200-company-of-heroes-bypass",
+    "appId": 228200,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228200/header.jpg?t=1777996337",
+    "title": "(228200) COMPANY OF HEROES BYPASS",
+    "game": "COMPANY OF HEROES",
+    "desc": "Open folder after patch and run from RelicCOH.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (228200) COMPANY OF HEROES BYPASS\n\n-Open folder after patch and run from RelicCOH.exe\n"
   }
 ]

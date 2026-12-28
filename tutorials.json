@@ -318,21 +318,6 @@
     "date": "2026-12-25"
   },
   {
-    "id": "ea-sports-college-football-27-4032350",
-    "appId": 4032350,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4032350/8a63bf94dbd8c96025732cf438c064ac431404fe/header_2x.jpg?t=1796815444",
-    "title": "EA SPORTS College Football 27 - 4032350",
-    "game": "EA SPORTS College Football 27",
-    "desc": "Default bypass guide for EA SPORTS College Football 27 using SUO.",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "Community",
-    "version": "1.0",
-    "date": "2026-12-25"
-  },
-  {
     "id": "f1-2011-44360",
     "appId": 44360,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/44360/header.jpg?t=1620244285",
@@ -1599,7 +1584,7 @@
   },
   {
     "id": "steamcloudmanager",
-    "appId": 760,
+    "appId": null,
     "poster": null,
     "title": "SteamCloudManager",
     "game": "SteamCloudManager",
@@ -1747,20 +1732,6 @@
     "date": "2026-11-24"
   },
   {
-    "id": "impulse-trainer",
-    "appId": null,
-    "poster": null,
-    "title": "Impulse Trainer",
-    "game": "Impulse Trainer",
-    "desc": "⚡ Impulse Setup & Usage Guide",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-24"
-  },
-  {
     "id": "ludusavi-cloud-saves",
     "appId": null,
     "poster": null,
@@ -1801,20 +1772,6 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-11-23"
-  },
-  {
-    "id": "watermarkhide",
-    "appId": null,
-    "poster": null,
-    "title": "WaterMarkHide",
-    "game": "WaterMarkHide",
-    "desc": "🛠️ Hide \"Test Mode\" & \"Windows Insider\" Watermark (While Keeping Test Mode ON)",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-11-18"
   },
   {
     "id": "suo-installer",
@@ -1989,34 +1946,6 @@
     "date": "2026-10-25"
   },
   {
-    "id": "nexus-mod-downloader",
-    "appId": null,
-    "poster": null,
-    "title": "Nexus Mod Downloader",
-    "game": "Nexus Mod Downloader",
-    "desc": "Tutorial and guide for Nexus Mod Downloader.",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "flingtrainer-downloader",
-    "appId": null,
-    "poster": null,
-    "title": "FlingTrainer Downloader",
-    "game": "FlingTrainer Downloader",
-    "desc": "🎮 FLiNG Trainer Hub & Downloader v1.0",
-    "tags": [
-      "bypass"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-22"
-  },
-  {
     "id": "flingtrainer",
     "appId": null,
     "poster": null,
@@ -2086,20 +2015,6 @@
     "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-10-18"
-  },
-  {
-    "id": "ds4-auto-setup",
-    "appId": null,
-    "poster": null,
-    "title": "DS4 auto setup",
-    "game": "DS4 auto setup",
-    "desc": "Tutorial and guide for DS4 auto setup.",
-    "tags": [
-      "general"
-    ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
-    "version": "1.0",
-    "date": "2026-10-14"
   },
   {
     "id": "wand-pro-impulse-flingtrainer-nexus-downloader",
@@ -2218,20 +2133,6 @@
     "date": "2026-10-04"
   },
   {
-    "id": "test-480",
-    "appId": 480,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480/header.jpg",
-    "title": "test - 480",
-    "game": "test",
-    "desc": "Tutorial and guide for test.",
-    "tags": [
-      "general"
-    ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
-    "version": "1.0",
-    "date": "2026-10-04"
-  },
-  {
     "id": "dying-light-the-beast-3008130",
     "appId": 3008130,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header_2x.jpg?t=1797517442",
@@ -2262,18 +2163,18 @@
     "date": "2026-10-01"
   },
   {
-    "id": "fc-27-4080220",
+    "id": "ea-sports-fc-27-4080220",
     "appId": 4080220,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header_2x.jpg?t=1797596813",
-    "title": "FC 27 - 4080220",
-    "game": "FC 27",
-    "desc": "⚠️ Before Downloading game at steam make sure game already lock version at SUO",
+    "title": "EA SPORTS FC™ 27 - 4080220",
+    "game": "EA SPORTS FC™ 27",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
     "tags": [
       "bypass",
       "crack",
       "drm"
     ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
+    "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-09-28"
   },
@@ -2828,20 +2729,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "dragon-age-inquisition-1222690",
-    "appId": 1222690,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg?t=1779987585",
-    "title": "Dragon Age™ Inquisition Bypass",
-    "game": "Dragon Age™ Inquisition",
-    "desc": "Dragon Age™ Inquisition Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "yakuza-like-a-dragon-1235140",
     "appId": 1235140,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg?t=1797348774",
@@ -2890,20 +2777,6 @@
     "title": "STAR WARS™ Battlefront™ Bypass",
     "game": "STAR WARS™ Battlefront™",
     "desc": "STAR WARS™ Battlefront™ Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "mass-effect-andromeda-1238000",
-    "appId": 1238000,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238000/8c7ff2de01854469c5202e522d8f8c00ab6ad052/header_2x.jpg?t=1779987589",
-    "title": "Mass Effect™: Andromeda Bypass",
-    "game": "Mass Effect™: Andromeda",
-    "desc": "Mass Effect™: Andromeda Bypass",
     "tags": [
       "bypass"
     ],
@@ -4020,6 +3893,20 @@
     "date": "2026-08-11"
   },
   {
+    "id": "1735950",
+    "appId": 1735950,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
+    "title": "纸嫁衣 Bypass",
+    "game": "纸嫁衣",
+    "desc": "1. Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11"
+  },
+  {
     "id": "jump-space-1757300",
     "appId": 1757300,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1757300/72b6537cd246f5ca8e4d75143ec74a18d634766f/header_alt_assets_5_2x.jpg?t=1797545482",
@@ -4056,20 +3943,6 @@
     "desc": "2. Click \"ONLINE PATCH\"",
     "tags": [
       "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "star-wars-jedi-survivor-1774580",
-    "appId": 1774580,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg?t=1788257050",
-    "title": "STAR WARS Jedi: Survivor™ Bypass",
-    "game": "STAR WARS Jedi: Survivor™",
-    "desc": "STAR WARS Jedi: Survivor™ Bypass",
-    "tags": [
-      "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
@@ -4426,28 +4299,14 @@
     "date": "2026-08-11"
   },
   {
-    "id": "call-of-duty-black-ops-6-campaign-1938090-1962663",
-    "appId": 1962663,
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1797361118",
-    "title": "Added Call of Duty®: Black Ops 6 - Campaign - 1938090",
-    "game": "Call of Duty®: Black Ops 6 - Campaign",
-    "desc": "Added Call of Duty®: Black Ops 6 - Campaign - 1938090",
+    "id": "split-fiction-2001120",
+    "appId": 2001120,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header_2x.jpg?t=1763484567",
+    "title": "Split Fiction Online Fix",
+    "game": "Split Fiction",
+    "desc": "Split Fiction Online Fix",
     "tags": [
       "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "call-of-duty-modern-warfare-2000950",
-    "appId": 2000950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000950/header.jpg?t=1778886798",
-    "title": "Call of Duty®: Modern Warfare® Bypass",
-    "game": "Call of Duty®: Modern Warfare®",
-    "desc": "Call of Duty®: Modern Warfare® Bypass",
-    "tags": [
-      "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
@@ -4944,20 +4803,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "lego-batman-legacy-of-the-dark-knight-2215200",
-    "appId": 2215200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215200/a07a9a6c0c9c1225f5b260b4f29fe40e6f099f6b/header_2x.jpg?t=1789746326",
-    "title": "LEGO® Batman™: Legacy of the Dark Knight Bypass",
-    "game": "LEGO® Batman™: Legacy of the Dark Knight",
-    "desc": "LEGO® Batman™: Legacy of the Dark Knight Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "resident-evil-revelations-222480",
     "appId": 222480,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222480/header.jpg?t=1769125357",
@@ -5317,20 +5162,6 @@
     "desc": "Path of Kung Fu Bypass",
     "tags": [
       "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "my-hero-academia-all-s-justice-2362050",
-    "appId": 2362050,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2362050/e63898c933214573be0648eb652d327f893a0bdb/header_2x.jpg?t=1796252449",
-    "title": "MY HERO ACADEMIA: All’s Justice Online Fix",
-    "game": "MY HERO ACADEMIA: All’s Justice",
-    "desc": "MY HERO ACADEMIA: All’s Justice Online Fix",
-    "tags": [
-      "online"
     ],
     "author": "ProSub",
     "version": "1.0",
@@ -7704,20 +7535,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "stellar-blade-3489700",
-    "appId": 3489700,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3489700/header_2x.jpg?t=1776466244",
-    "title": "Stellar Blade™ Bypass",
-    "game": "Stellar Blade™",
-    "desc": "Stellar Blade™ Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "naruto-shippuden-ultimate-ninja-storm-4-349040",
     "appId": 349040,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/349040/header.jpg?t=1703080866",
@@ -7866,20 +7683,6 @@
     "desc": "Keep Digging Online Fix",
     "tags": [
       "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
-    "id": "call-of-duty-modern-warfare-ii-3595230",
-    "appId": 3595230,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595230/ce4d5e53b36cb9d3c4309d1df72bf8663bbbc7ef/header_2x.jpg?t=1778886532",
-    "title": "Call of Duty®: Modern Warfare® II Bypass",
-    "game": "Call of Duty®: Modern Warfare® II",
-    "desc": "Call of Duty®: Modern Warfare® II Bypass",
-    "tags": [
-      "bypass"
     ],
     "author": "ProSub",
     "version": "1.0",
@@ -9504,6 +9307,20 @@
     "date": "2026-07-28"
   },
   {
+    "id": "ea-sports-college-football-27-4032350",
+    "appId": 4032350,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4032350/8a63bf94dbd8c96025732cf438c064ac431404fe/header_2x.jpg?t=1796815444",
+    "title": "EA SPORTS™ College Football 27 - 4032350",
+    "game": "EA SPORTS™ College Football 27",
+    "desc": "\"Tools Game Auto Update  Smart Apply\" is completed",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-07-16"
+  },
+  {
     "id": "unravel-two-1225570",
     "appId": 1225570,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg?t=1777389655",
@@ -9888,6 +9705,21 @@
     "date": "2026-05-26"
   },
   {
+    "id": "2215200-lego-batman-legacy-of-the-dark-knight",
+    "appId": 2215200,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215200/a07a9a6c0c9c1225f5b260b4f29fe40e6f099f6b/header_2x.jpg?t=1789746326",
+    "title": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
+    "game": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
+    "desc": "1) Unlock game  install at right SSD /HDD depends on requirements",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-24"
+  },
+  {
     "id": "forza-horizon-6-2483190-release-date-19-05-2026",
     "appId": 2483190,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header_2x.jpg?t=1797379308",
@@ -9933,10 +9765,10 @@
   },
   {
     "id": "split-fiction-co-op",
-    "appId": 2001120,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header_2x.jpg?t=1763484567",
+    "appId": null,
+    "poster": null,
     "title": "SPLIT FICTION CO-OP",
-    "game": "Split Fiction",
+    "game": "SPLIT FICTION CO-OP",
     "desc": "Bypass Game after download",
     "tags": [
       "online",
@@ -10331,6 +10163,22 @@
     "date": "2026-05-05"
   },
   {
+    "id": "borderlands-4-1285190",
+    "appId": 1285190,
+    "poster": null,
+    "title": "Borderlands® 4 - 1285190",
+    "game": "Borderlands® 4",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-05"
+  },
+  {
     "id": "1020790-naruto-x-boruto-ultimate-ninja-storm-connections-online-patch",
     "appId": 1020790,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg?t=1798096183",
@@ -10653,6 +10501,22 @@
     "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-05-04"
+  },
+  {
+    "id": "need-for-speed-unbound-1846380",
+    "appId": 1846380,
+    "poster": null,
+    "title": "Need for Speed™ Unbound - 1846380",
+    "game": "Need for Speed™ Unbound",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-03"
   },
   {
     "id": "resident-evil-requiem-3764200",
@@ -11101,15 +10965,114 @@
     "date": "2026-04-29"
   },
   {
-    "id": "paper-bride-series-from-1-6-online-check-bypass",
-    "appId": 1735950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
-    "title": "Paper Bride Series from 1 - 6 online check bypass",
-    "game": "Paper Bride Series",
-    "desc": "Download the attached, extract and copy all the folders and paste into Appdata/Roaming",
+    "id": "dragon-age-inquisition-denuv0-and-ea-bypass-1222690",
+    "appId": 1222690,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg?t=1779987585",
+    "title": "Dragon Age™ Inquisition DENUV0 and EA bypass - 1222690",
+    "game": "Dragon Age™ Inquisition DENUV0 and",
+    "desc": "run game from inside folder DragonAgeInquisition.exe",
     "tags": [
-      "online",
       "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "added-mass-effect-andromeda-ea-bypass-1238000",
+    "appId": 1238000,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238000/8c7ff2de01854469c5202e522d8f8c00ab6ad052/header_2x.jpg?t=1779987589",
+    "title": "Added Mass Effect™: Andromeda EA Bypass - 1238000",
+    "game": "Mass Effect™: Andromeda",
+    "desc": "After patching, open game folder and run the game using MassEffectAndromeda.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "star-wars-jedi-survivor-1774580",
+    "appId": 1774580,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg?t=1788257050",
+    "title": "STAR WARS Jedi: Survivor™ - 1774580",
+    "game": "STAR WARS Jedi: Survivor™",
+    "desc": "open SwGame/Binaries/Win64",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "added-call-of-duty-black-ops-6-campaign-1938090",
+    "appId": 1962663,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1797361118",
+    "title": "Added Call of Duty®: Black Ops 6 - Campaign - 1938090",
+    "game": "Call of Duty®: Black Ops 6 - Campaign",
+    "desc": "Game should be in Call of Duty (1938090), download the whole thing, make sure this 3 DLC is ticked",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "2000950-call-of-duty-modern-warfare",
+    "appId": 2000950,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000950/header.jpg?t=1778886798",
+    "title": "2000950 - Call of Duty®: Modern Warfare®",
+    "game": "Call of Duty®: Modern Warfare®",
+    "desc": "Added campaign mode crack for CODMW",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "added-my-hero-academia-all-s-justice-online-patch-2362050",
+    "appId": 2362050,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2362050/e63898c933214573be0648eb652d327f893a0bdb/header_2x.jpg?t=1796252449",
+    "title": "Added  MY HERO ACADEMIA: All’s Justice online patch - 2362050",
+    "game": "MY HERO ACADEMIA: All’s Justice",
+    "desc": "open game folder and Launch the game via HeroGame\\Binaries\\Win64\\AJGAME.exe",
+    "tags": [
+      "online"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "stellar-blade-3489700",
+    "appId": 3489700,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3489700/header_2x.jpg?t=1776466244",
+    "title": "Stellar Blade™ - 3489700",
+    "game": "Stellar Blade™",
+    "desc": "1. Download game Stellar Blade from Steam",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-ii-3595230",
+    "appId": 3595230,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595230/ce4d5e53b36cb9d3c4309d1df72bf8663bbbc7ef/header_2x.jpg?t=1778886532",
+    "title": "Call of Duty®: Modern Warfare® II - 3595230",
+    "game": "Call of Duty®: Modern Warfare® II",
+    "desc": "Start the game ONLY FROM !startcod22.bat (for MP) or !startsp22.bat (for SP) and keep the console window open until it closes by itself when you close the game.",
+    "tags": [
+      "bypass",
+      "coop",
+      "drm"
     ],
     "author": "The Weekdys",
     "version": "1.0",
@@ -11692,6 +11655,21 @@
       "bypass",
       "crack",
       "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "paper-bride-series-from-1-6-online-check-bypass",
+    "appId": null,
+    "poster": null,
+    "title": "Paper Bride Series from 1 - 6 online check bypass",
+    "game": "Paper Bride Series from 1 - 6 check",
+    "desc": "Download the attached, extract and copy all the folders and paste into Appdata/Roaming",
+    "tags": [
+      "online",
+      "bypass"
     ],
     "author": "The Weekdys",
     "version": "1.0",

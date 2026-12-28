@@ -1,23 +1,5 @@
 [
   {
-    "id": "last-pirates-die-together-4317790",
-    "appId": 4317790,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4317790/2696bf7eb7fa4c0e5c1d107eacfecfbdac5d342f/header_alt_assets_6_2x.jpg?t=1796908841",
-    "title": "Last Pirates: Die Together - 4317790",
-    "game": "Last Pirates: Die Together",
-    "desc": "Default online co-op guide for Last Pirates: Die Together using SUO.",
-    "tags": [
-      "online",
-      "coop",
-      "bypass",
-      "drm"
-    ],
-    "author": "Community",
-    "version": "1.0",
-    "date": "2026-12-25",
-    "content": "\n# Last Pirates: Die Together — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Last Pirates: Die Together > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
-  },
-  {
     "id": "life-is-strange-2-532210",
     "appId": 532210,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg?t=1771868183",
@@ -330,5 +312,23 @@
     "version": "1.0",
     "date": "2026-12-25",
     "content": "\n# How to Play Onimusha 2: Samurai's Destiny — DENUVO Guide (Easy Step-by-Step)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add **Onimusha 2: Samurai's Destiny**.\n\n**2. Download the game**\nOpen **Steam**, find **Onimusha 2: Samurai's Destiny**, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play **Onimusha 2: Samurai's Destiny** normally from your own account.\n\n---\n-# Still stuck or getting an error? Reply in Discord with a screenshot and admin will help you!\n"
+  },
+  {
+    "id": "pc-store-together-4990940",
+    "appId": 4990940,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header_2x.jpg?t=1796861983",
+    "title": "PC Store Together - 4990940",
+    "game": "PC Store Together",
+    "desc": "Default online co-op guide for PC Store Together using SUO.",
+    "tags": [
+      "online",
+      "coop",
+      "bypass",
+      "drm"
+    ],
+    "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# PC Store Together — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > PC Store Together > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
   }
 ]

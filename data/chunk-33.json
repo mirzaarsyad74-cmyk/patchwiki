@@ -1,208 +1,5 @@
 [
   {
-    "id": "1501310-the-ranchers-new-beginning",
-    "appId": 1501310,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501310/b8258752d3b30de139ef8d46fab2ca8843cc996a/header_2x.jpg?t=1788946414",
-    "title": "1501310 - The Ranchers New Beginning",
-    "game": "The Ranchers New Beginning",
-    "desc": "After finish downloading the game, click Patch Standalone in Library  The Ranchers  Patch Standalone",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-01",
-    "content": "\n# 1501310 - The Ranchers New Beginning\n\nAfter finish downloading the game, click Patch Standalone in Library > The Ranchers > Patch Standalone\n\nHow to Play?\n- While still in the same Library > The Ranchers. Click Play > Choose .exe or bat\n- Choose \"onennabe_launcher.exe\"\n\n![Attached Image](assets/1501310-the-ranchers-new-beginning_1533022209855983656.png)\n"
-  },
-  {
-    "id": "928960-godfall-ultimate-edition",
-    "appId": 928960,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/928960/header.jpg?t=1781819000",
-    "title": "928960 - Godfall Ultimate Edition",
-    "game": "Godfall Ultimate Edition",
-    "desc": "Then Click Play  Choose .exe or bat  Choose EOSAuthLauncher.exe",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-01",
-    "content": "\n# 928960 - Godfall Ultimate Edition\n\nAfter Downloading Game\n- Run Online Patch\n- Then Click Play > Choose .exe or bat > Choose EOSAuthLauncher.exe\n- Login to your EPIC Account once the browser opened.\n- Proceed with game, enjoy.\n\n![Attached Image](assets/928960-godfall-ultimate-edition_1533036736945586307.png)\n\n\n![Attached Image](assets/928960-godfall-ultimate-edition_1533036737448644688.png)\n"
-  },
-  {
-    "id": "how-to-fix-cloud-sync-error",
-    "appId": null,
-    "poster": null,
-    "title": "How To fix Cloud sync Error",
-    "game": "How To fix Cloud sync Error",
-    "desc": "Steam  setting  Cloud  Enable Steam Cloud  off/disable",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-07-28",
-    "content": "\n# How To fix Cloud sync Error\n\n## Disable Cloud save\n```Steam > setting > Cloud > Enable Steam Cloud > off/disable```\n\n# How to save game progress to Cloud\n\nMethod 1\nUse cloudredirect <#1495014736515829760>  https://steamunlockonennabe.click/docs/cloudredirect/\n\nMethod 2\nUse Suo Cloud save\nhttps://steamunlockonennabe.click/docs/cloud-save-settings\n"
-  },
-  {
-    "id": "unravel-two-1225570",
-    "appId": 1225570,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg?t=1777389655",
-    "title": "Unravel Two - 1225570",
-    "game": "Unravel Two",
-    "desc": "After installation complete.",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-15",
-    "content": "\n# Unravel Two - 1225570\n\nAfter installation complete.\nClick Online Patch, then do below steps, make sure steam is running.\n\n**Activating Steam Remote Play**\n1. Press Windows + R ; \n2. Copy ```steam://install/349620```\nand then paste the text field and click OK ; \n3. Start installing BlastZone 2 Demo for a couple of seconds, stop and delete; \n4. Open Folder and then Launch the game from UnravelTwo.exe\n"
-  },
-  {
-    "id": "wild-hearts-1938010",
-    "appId": 1938010,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1938010/header.jpg?t=1779987655",
-    "title": "WILD HEARTS - 1938010",
-    "game": "WILD HEARTS",
-    "desc": "1. Unlock game as usual from Steam Unlock",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-13",
-    "content": "\n# WILD HEARTS - 1938010\n\n1. Unlock game as usual from Steam Unlock\n2. From Steam Unlock > Tools > Game Auto Update > Open > Smart Apply\n3. Download game from Steam\n4. Bypass Game\n**\nHow to play**\n1. **MAKE SURE EA APP IS CLOSE OR SHUT IT DOWN**\n2. From Steam Unlock > Library > Play > Choose .exe > choose **WILD HEARTS.exe**\n\n![Attached Image](assets/wild-hearts-1938010_1526166791343313028.png)\n\n---\n\n**Karakuri Edition + preorder unlock**\n1. Download the save game attached\n2. Open WIN + R, copy below\n```shell:personal\\KoeiTecmo```\n3. Paste into the text field, press Enter\n4. Open the KoeiTecmo.rar, drag and drop **KoeiTecmo** inside the .rar into the opened Documents folder from step 3.\n5. Replaced if prompted.\n6. Start Game.\n\n[Download KoeiTecmo.rar (0.0 MB)](assets/wild-hearts-1938010_1526169537496748152.rar)\n\n\n![Attached Image](assets/wild-hearts-1938010_1526169537798475786.png)\n"
-  },
-  {
-    "id": "echoes-of-aincrad-2244210",
-    "appId": 2244210,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/9044590ea8612ab76fe457e0ae417a6bfe12f476/header_alt_assets_0_2x.jpg?t=1797548749",
-    "title": "Echoes of Aincrad - 2244210",
-    "game": "Echoes of Aincrad",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-07-11",
-    "content": "\n# Echoes of Aincrad - 2244210\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/echoes-of-aincrad-2244210_1525388083485212772.webp)\n"
-  },
-  {
-    "id": "2239550-watch-dogs-legion",
-    "appId": 2239550,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2239550/header.jpg?t=1788548571",
-    "title": "2239550 WATCH DOGS LEGION",
-    "game": "WATCH DOGS LEGION",
-    "desc": "After Bypass Game. Start Game from Steam.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-09",
-    "content": "\n# 2239550 WATCH DOGS LEGION\n\nAfter Bypass Game. Start Game from Steam.\n\n![Attached Image](assets/2239550-watch-dogs-legion_1524640046198685706.png)\n"
-  },
-  {
-    "id": "assassin-s-creed-black-flag-resynced-3751950",
-    "appId": 3751950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751950/9b046115b1663a4be2b252712328e4f6c162da68/header_2x.jpg?t=1797858728",
-    "title": "Assassin's Creed Black Flag Resynced - 3751950",
-    "game": "Assassin's Creed Black Flag Resynced",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-07-09",
-    "content": "\n# Assassin's Creed Black Flag Resynced - 3751950\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n![Attached Image](assets/assassin-s-creed-black-flag-resynced-3751950_1524840572177617027.jpg)\n\n---\n\nGame Updated to use normal bypass, run game from steam or game .exe\n"
-  },
-  {
-    "id": "dead-or-alive-6-last-round-4144680",
-    "appId": 4144680,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4144680/e94fe79e24de4c1488f1967f13144c6df66b5b51/header_2x.jpg?t=1798074560",
-    "title": "Dead or Alive 6 Last Round- 4144680",
-    "game": "Dead or Alive 6 Last Round",
-    "desc": "Add this game version  into your library by using WIN + R and copy below and paste into it",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-08",
-    "content": "\n# Dead or Alive 6 Last Round- 4144680\n\nAdd this game version  into your library by using WIN + R and copy below and paste into it\n\n```steam://subscriptioninstall/1698936```\n\nor go to the game store page and click add to library\nhttps://store.steampowered.com/app/4144680/DEAD_OR_ALIVE_6_Last_Round/\n\nAfter online patch, play game from Steam and play online\n\n![Attached Image](assets/dead-or-alive-6-last-round-4144680_1524449320978481232.png)\n"
-  },
-  {
-    "id": "lies-of-p-1627720-seamless-co-op",
-    "appId": 1627720,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1794963244",
-    "title": "Lies of P - 1627720 Seamless CO-OP",
-    "game": "Lies of P",
-    "desc": "1. After Bypass Game, Open game Folder",
-    "tags": [
-      "bypass",
-      "coop"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-08",
-    "content": "\n# Lies of P - 1627720 Seamless CO-OP\n\n1. After Bypass Game, Open game Folder\n2. Go to this folder and run the game via  **LiesofP\\Binaries\\Win64\\LOP-Win64-Shipping.exe**\n3. Load to the main menu, and exit the game. This Step is only once.\n4. Launch the game via** LOP.exe**\n\n**Host a Game** --> Next --> Enter the Lobby Password --> Host --> Waiting for another player to connect.\n\n**Join a Game** --> Next --> Enter your friend's Lobby Password --> Join.\n\n![Attached Image](assets/lies-of-p-1627720-seamless-co-op_1524444544098238666.png)\n"
-  },
-  {
-    "id": "atomic-heart-668580",
-    "appId": 668580,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
-    "title": "ATOMIC HEART - 668580",
-    "game": "ATOMIC HEART",
-    "desc": "1. Unlock Game in Steam via Steam Unlock",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-05",
-    "content": "\n# ATOMIC HEART - 668580\n\n1. Unlock Game in Steam via Steam Unlock\n2. Use Bypass Game button in Library tab to apply patch\n3. Make sure to turn off antivirus or follow the step to automatically add the game folder to exclusion after installation.\n4. Run game from Steam.\n\n![Attached Image](assets/atomic-heart-668580_1523203290727190688.png)\n"
-  },
-  {
-    "id": "total-war-saga-troy-1099410",
-    "appId": 1099410,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1099410/header.jpg?t=1763642600",
-    "title": "TOTAL WAR SAGA : TROY - 1099410",
-    "game": "TOTAL WAR SAGA : TROY",
-    "desc": "Unlocking Game and Preparation",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-04",
-    "content": "\n# TOTAL WAR SAGA : TROY - 1099410\n\n**Unlocking Game and Preparation**\n1. Unlock Game in Steam Unlock\n2. Install Game \n3. Follow guide in  https://discord.com/channels/333191744873299978/1499122656686116944\na. Enable Virtualization\nb. Disable Memory Core integrity\nc. Disable Driver Signature Enforcement\n\n**For easier where and which step you havent do, download this tool.**\n1. Download #HV Tools https://discord.com/channels/333191744873299978/1512676091373031507\n2. Run HV Tools and then see which one is in red text, you know that you havent done the step.\n\nRun game from HV-PlugNPlay.bat after all the above step\n\n![Attached Image](assets/total-war-saga-troy-1099410_1522969637854248980.png)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
-    "id": "f1-22-1692250",
-    "appId": 1692250,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1692250/header.jpg?t=1709056193",
-    "title": "F1 22 - 1692250",
-    "game": "F1 22",
-    "desc": "Unlock the game via Steam Unlock",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-02",
-    "content": "\n# F1 22 - 1692250\n\nUnlock the game via Steam Unlock\n1. Click Update Game in Library if you previously downloaded it via other method\n2. Bypass the game\n3. Open the game Folder\n4. Delete 2 things\n- sl.dlss.dll\n- egodumper.exe\n5. Run game from Steam.\n\n![Attached Image](assets/f1-22-1692250_1522183738409353346.png)\n"
-  },
-  {
     "id": "assassin-s-creed-rogue-311560",
     "appId": 311560,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/header.jpg?t=1751968973",
@@ -312,5 +109,209 @@
     "version": "1.0",
     "date": "2026-06-12",
     "content": "\n# Company of Heroes 3 - 1677280\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
+    "id": "meccha-chameleon-4704690",
+    "appId": 4704690,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header_2x.jpg?t=1789464996",
+    "title": "Meccha Chameleon - 4704690",
+    "game": "Meccha Chameleon",
+    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
+    "tags": [
+      "online",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-12",
+    "content": "\n# Meccha Chameleon - 4704690\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online Patch```\n5) play from steam\n"
+  },
+  {
+    "id": "pes2013-221430",
+    "appId": 221430,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221430/header.jpg",
+    "title": "PES2013 - 221430",
+    "game": "PES2013",
+    "desc": "3. Click RunThisFirst, install it",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-06-07",
+    "content": "\n# PES2013 - 221430\n\n1. Bypass Game\n2. Open game folder\n3. Click RunThisFirst, install it\n4. Run game from inside folder via pes2013.exe\n"
+  },
+  {
+    "id": "nba-2k14-255480",
+    "appId": 255480,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255480/header.jpg",
+    "title": "NBA 2K14 - 255480",
+    "game": "NBA 2K14",
+    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-06",
+    "content": "\n# NBA 2K14 - 255480\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
+    "id": "hv-tools",
+    "appId": null,
+    "poster": null,
+    "title": "#HV Tools",
+    "game": "HV Tools",
+    "desc": "• Automatically Detects Motherboard Brand",
+    "tags": [
+      "bypass"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-06",
+    "content": "\n# #HV Tools\n\n• Automatically Detects Motherboard Brand\n• Auto-Detect BIOS Boot Types (UEFI/Legacy)\n• Auto-detect DSE/Virtualization\n• Automatically find a YouTube link to guide on enabling virtualization\n• Auto Refresh Panel\n• More Error Handler\n• Window Hello detection\n• Testing Mode ON/OFF\n• Add Win Hello Disable guide/bypass\n• Dynamic Run VBS button\n• Auto Detect Custom OS\n• CLI mode added\n• SUO setup\n• Latest VBS 1.9\n# **Please Off Antivirus before using it**\n\n---\n\n#HV Tools\n\n---\n\nlatest version. just need 1 click then restart. after that can play HV game via PlugNPlay.bat\n\n[Download Tools_V4.0.exe (0.1 MB)](assets/hv-tools_1545081721014456330.exe)\n\n---\n\n![Attached Image](assets/hv-tools_1545272878981849208.png)\n\n---\n\nV4.0.1 added automation on Windows Hello fix to un-gray remove button on the VBS step\n\n[Download Tools_V4.0.1.exe (0.1 MB)](assets/hv-tools_1545705780647301140.exe)\n\n\n![Attached Image](assets/hv-tools_1545705781062672434.png)\n\n---\n\nV4.0.2 update for MSI afterburner user conflict with HV, add BIG indicator PC can run HV game\n\n![Attached Image](assets/hv-tools_1546931346662760499.png)\n\n\n[Download Tools_V4.0.2.exe (0.1 MB)](assets/hv-tools_1546931347459805244.exe)\n\n---\n\n# **Changed in V4.0.3**\n* 1 Click button - add auto restart PC \n* Fix HV error `0xC035001E` \"*hypervisor feature is not available to the user*\" at launch crash.\n* Cleaned Up UI - less clutter.\n* New Status Badge: [Not Ready For Hypervisor]\n* Telemetry - Fix false-positive detection Windows Hyper-V\n\n![Attached Image](assets/hv-tools_1548014219545280633.png)\n\n\n[Download Tools_V4.0.3.exe (0.1 MB)](assets/hv-tools_1548014219851468870.exe)\n\n---\n\n[Download Tools_V4.0.4.exe (0.1 MB)](assets/hv-tools_1563939947889565796.exe)\n\n---\n\n[Download Tools_V4.0.5.exe (0.1 MB)](assets/hv-tools_1563955140879458356.exe)\n\n\n![Attached Image](assets/hv-tools_1563955150328955031.png)\n"
+  },
+  {
+    "id": "inazuma-eleven-victory-road-2799860",
+    "appId": 2799860,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799860/d7e5240b6182e4a085a365503b22aefd2e6ae6cf/header_2x.jpg?t=1764296831",
+    "title": "INAZUMA ELEVEN: Victory Road - 2799860",
+    "game": "INAZUMA ELEVEN: Victory Road",
+    "desc": "After online patch, open game folder, find game .exe via SUO, choose nie.exe",
+    "tags": [
+      "online",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-06-05",
+    "content": "\n# INAZUMA ELEVEN: Victory Road - 2799860\n\nAfter online patch, open game folder, find game .exe via SUO, choose nie.exe\n\nOnline Patch the game, after online patch, fix the controller doing the below method.\n\n\nFor those having controller issues, this video worked for me: https://youtu.be/RRcKSSXUdJQ\nThe key was copying steam_action_manifest.vdf instead of steam_input_manifast.vdf AND Mapping spacewar buttons with your controller.\n"
+  },
+  {
+    "id": "f1-25-3059520",
+    "appId": 3059520,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3059520/76dc8ac45f1bd6dec26e04434ca1c8814e7bb330/header_2x.jpg?t=1786646076",
+    "title": "F1 25 - 3059520",
+    "game": "F1 25",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-04",
+    "content": "\n# F1 25 - 3059520\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nF1 25 - 3059520\n"
+  },
+  {
+    "id": "grand-theft-auto-v-legacy-271590",
+    "appId": 271590,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+    "title": "Grand Theft Auto V Legacy - 271590",
+    "game": "Grand Theft Auto V Legacy",
+    "desc": "GTA V Online Private Server",
+    "tags": [
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-04",
+    "content": "\n# Grand Theft Auto V Legacy - 271590\n\n# **GTA V Online Private Server**\n\nChoose properties, then under General, and type `-nobattleye` in the launch options\n"
+  },
+  {
+    "id": "prison-architect-233450",
+    "appId": 233450,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg?t=1759221867",
+    "title": "Prison Architect - 233450",
+    "game": "Prison Architect",
+    "desc": "Bypass for Prison Architect (online not possible for latest version)",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-06-04",
+    "content": "\n# Prison Architect - 233450\n\nBypass for Prison Architect (online not possible for latest version)\n\n1. Apply Bypass\n2. Run game from folder\n3. Can use Onennabe Play button for .exe (as shown in picture)\n\n![Attached Image](assets/prison-architect-233450_1511931956953092248.png)\n\n---\n\n![Attached Image](assets/prison-architect-233450_1511932226990903306.png)\n"
+  },
+  {
+    "id": "007-first-light-lampu-pertama-3768760",
+    "appId": 3768760,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header_2x.jpg?t=1796919836",
+    "title": "007 First Light (Lampu Pertama) - 3768760",
+    "game": "007 First Light (Lampu Pertama)",
+    "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-26",
+    "content": "\n# 007 First Light (Lampu Pertama) - 3768760\n\ngoodluck Mat Bond\n\n![Attached Image](assets/007-first-light-lampu-pertama-3768760_1508860156451094649.png)\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n\n---\n\nMake sure game already enables auto update\n ```SUO > Tools > Game Auto Update > smart apply/Enable update```\nhttps://steamunlockonennabe.click/docs/bypass-and-online-patch/#step-1-smart-apply-tools\n\n1) Add game from SUO\n2) Download game from steam\n3) play from steam\n\n---\n\n# **If you still use HV/bypass version previously,Is better to make clean install (uninstall>delete game folder>install)**\n"
+  },
+  {
+    "id": "2215200-lego-batman-legacy-of-the-dark-knight",
+    "appId": 2215200,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215200/a07a9a6c0c9c1225f5b260b4f29fe40e6f099f6b/header_2x.jpg?t=1789746326",
+    "title": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
+    "game": "2215200- LEGO® Batman™: Legacy of the Dark Knight",
+    "desc": "1) Unlock game  install at right SSD /HDD depends on requirements",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-24",
+    "content": "\n# 2215200- LEGO® Batman™: Legacy of the Dark Knight\n\n1) Unlock game - install at right SSD /HDD depends on requirements\n\n2) off antivirus ( bypass game will actually prepared windows exclusion) \n\n3) play from steam\n\n---\n\n2215200- LEGO® Batman™: Legacy of the Dark Knight\n\n---\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
+    "id": "forza-horizon-6-2483190-release-date-19-05-2026",
+    "appId": 2483190,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header_2x.jpg?t=1797379308",
+    "title": "Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)",
+    "game": "Forza Horizon 6",
+    "desc": "Press Win + R  steam://install/480",
+    "tags": [
+      "online",
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-17",
+    "content": "\n# Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)\n\nPress Win + R -> steam://install/480\nBypass Game, open Game folder and then run **Enable_Invites_FH6.bat**\nPlay the game and sign in to your Microsoft account.\n\n![Attached Image](assets/forza-horizon-6-2483190-release-date-19-05-2026_1505408943189397624.png)\n\n---\n\nFix for Invalid Gaming Service Detected\nhttps://www.youtube.com/watch?v=2ZguhQxFNkE\n\n---\n\nRun the game from steam\n\n---\n\n## One-Time Guide,After that **play game from steam**\n\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Press Win + R and type `steam://install/480` hit enter\n4) Update Xbox app at Microsoft store\n5) Unlock game update ```SUO > Tools > Game Auto Update > Click Open > Click Smart Apply```\n6) Download game from steam\n7) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online Patch```\n8) Open Game folder and then run **Enable_Invites_FH6.bat** as admin\n9) Play from steam and sign-in using Microsoft account\n\n---\n\n<a:8010sussy:1239135973674323998>\n\n---\n\n# INSTALL DS4WINDOWS HERE\n\nhttps://ds4-windows.com\n\n---\n\n3rd June 2026, Updated online patch, redo online patch for latest game update\n"
+  },
+  {
+    "id": "blades-of-fire-2091020",
+    "appId": 2091020,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2091020/93a6cdd9e770fcfbc50272de78c1e48f0cfe47e3/header_2x.jpg?t=1794325044",
+    "title": "Blades Of Fire - 2091020",
+    "game": "Blades Of Fire",
+    "desc": "Added Bypass for latest game version. Play from Steam",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-16",
+    "content": "\n# Blades Of Fire - 2091020\n\nAdded Bypass for latest game version. Play from Steam\n"
+  },
+  {
+    "id": "appid-812140-assassins-creed-odyssey",
+    "appId": 812140,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
+    "title": "AppID : 812140 (Assassins Creed Odyssey)",
+    "game": "AppID (Assassins Creed Odyssey)",
+    "desc": "3. click !RUNTHIS from inside game folder",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-11",
+    "content": "\n# AppID : 812140 (Assassins Creed Odyssey)\n\nAssassin's Creed Odyssey\n\n1. Bypass Game\n2. Open game folder \n3. click !RUN_THIS from inside game folder\n4. wait for 2GB download, if download is slow, on WARP and try again.\n5. Total parts is 22 parts of .rar file.\n\nRUN GAME FROM STEAM after complete\n\n![Attached Image](assets/appid-812140-assassins-creed-odyssey_1503426079912886272.png)\n"
   }
 ]

@@ -1,50 +1,5 @@
 [
   {
-    "id": "added-scott-pilgrim-ex-online-patch-2640950",
-    "appId": 2640950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2640950/8c040ff56403fb179ef2d4310300d154aa443944/header_2x.jpg?t=1787843563",
-    "title": "Added Scott Pilgrim EX online patch- 2640950",
-    "game": "Scott Pilgrim EX",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Scott Pilgrim EX online patch- 2640950\n\n- try run from steam once patch or\n- open game folder and run from **Game.exe**\n"
-  },
-  {
-    "id": "added-slay-the-spire-2-online-patch-2868840",
-    "appId": 2868840,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header_2x.jpg?t=1797608977",
-    "title": "Added Slay the Spire 2 online patch - 2868840",
-    "game": "Slay the Spire 2",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Slay the Spire 2 online patch - 2868840\n\n- try run from steam once patch or\n- open game folder and run from **SlayTheSpire2.exe**\n"
-  },
-  {
-    "id": "added-sniper-elite-4-denuv0-bypass-312660",
-    "appId": 312660,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312660/header.jpg?t=1681207252",
-    "title": "Added Sniper Elite 4 Denuv0 bypass - 312660",
-    "game": "Sniper Elite 4",
-    "desc": "run game from stpse4dx11.exe or stpse4dx12.exe after patching/download,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Sniper Elite 4 Denuv0 bypass - 312660\n\n- run game from **stp-se4dx11.exe or stp-se4dx12.exe **after patching/download, \n- works with current steam version\n"
-  },
-  {
     "id": "added-starrupture-online-patch-1631270",
     "appId": 1631270,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1631270/header_2x.jpg?t=1797333972",
@@ -308,5 +263,50 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# PRAGMATA - 3357650\n\n1. Unlock Game from SUO\n2. Go to \"Game Auto Update\" in SUO inside Tools\n3. Click Smart Apply\n4. Download Game in Steam\n5. Apply Bypass Game\n6. Play from Steam\n\n---\n\n15/5 Updated to use voices38 crack\n"
+  },
+  {
+    "id": "persona-4-golden-denu-bypass-111300",
+    "appId": 111300,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/111300/header.jpg?t=1447354869",
+    "title": "Persona 4 Golden Denu Bypass - 111300",
+    "game": "Persona 4 Golden",
+    "desc": "after bypass game, go inside game folder",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Persona 4 Golden Denu Bypass - 111300\n\n- after bypass game, go inside game folder\n- run Persona4GoldenDownloader.bat\n- this will download additional bypass files, total of 58 parts\n- use WARP if download is too slow.\n- once done, play the game using P4G.exe\n"
+  },
+  {
+    "id": "rdr2-bypass-guide-1174180-red-dead-redemption-2",
+    "appId": 1174180,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "title": "RDR2 bypass guide- 1174180 RED DEAD REDEMPTION 2",
+    "game": "RDR2 RED DEAD REDEMPTION 2",
+    "desc": "run game using Launcher.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# RDR2 bypass guide- 1174180 RED DEAD REDEMPTION 2\n\n- open game folder\n- run game using Launcher.exe\n\n---\n\nRed Dead Redemption 2\n\n---\n\nRDR2 bypass guide- 1174180 RED DEAD REDEMPTION 2\n"
+  },
+  {
+    "id": "riders-republic-2290180",
+    "appId": 2290180,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_7_2x.jpg?t=1796892686",
+    "title": "RIDERS REPUBLIC - 2290180",
+    "game": "RIDERS REPUBLIC",
+    "desc": "Run the game by double click on Start.exe in the installation folder.",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# RIDERS REPUBLIC - 2290180\n\n- Patch it\n- Run the game by double click on `Start.exe` in the installation folder.\n- Game is offline only and playable in ZEN mode. Basically like creative mode alone..sadge\n"
   }
 ]

@@ -1,54 +1,5 @@
 [
   {
-    "id": "forever-winter-2828860",
-    "appId": 2828860,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828860/2aefa73a902e6273688efec4b399c9722a13cd23/header_2x.jpg?t=1785327281",
-    "title": "FOREVER WINTER -  2828860",
-    "game": "FOREVER WINTER",
-    "desc": "Before proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.",
-    "tags": [
-      "online"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-30",
-    "content": "\n# FOREVER WINTER -  2828860\n\nBefore proceeding, prepare EPIC GAMES STORE ACCOUNT, dont have one, make one.\n\nGame version downgraded to 0.158528\ndate 3 August 2026 – 18:36:38 UTC    \n\n1. Redownload from server\n2. let the game update\n3. click Online Patch\n4. run the game, it will open freetp.org, close it\n5. it will then open epic games store login\n6. login, then back to your game, wait for it connect. have fun.\n\nTBH. this is not yet tested online with friends. This fix i combine for steam + epic.\n"
-  },
-  {
-    "id": "phantom-blade-zero-4115450",
-    "appId": 4115450,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header_2x.jpg?t=1793261976",
-    "title": "Phantom Blade Zero - 4115450",
-    "game": "Phantom Blade Zero",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Phantom Blade Zero - 4115450\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\n## If got same problems\n\n1. Open **Steam** and go to **Library**.\n2. Right-click from game , and choose **Properties**.\n3. From tab **General**, find **Launch Options** and enter cmd ``-dx11``\n\nTutorial: <https://vt.tiktok.com/ZSgcb8h28>\n\n*If still happen, **restart pc**\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360000811028.png)\n\n\n![Attached Image](assets/phantom-blade-zero-4115450_1565306360487485582.webp)\n\n---\n\n### ⚠️ Still Getting Errors After Adding & Restarting?\n\nFollow these troubleshooting steps in order:\n\n> **1️⃣ Verify Game File Integrity**\n> * Open **Steam** > Right-click the game > **Properties** > **Installed Files** > **Verify integrity of game files**\n>\n> **2️⃣ Re-apply the Hypervisor Bypass**\n> * Run the bypass tool again to re-patch\n>\n> **3️⃣ Launch Directly from the Game Directory**\n> * Navigate to your game installation folder\n> * Right-click `hvpnp.bat` > **Run as administrator** 🛡️\n\n---\n\n# Save Game issue?\n\nWhat did work was the method mentioned by @gokugog, but it needs a bit more clarification on the directory structure. Here is the exact step-by-step that restored my progress:\n\n# 1️⃣ . Navigate to the root save folder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\nBack up and remove the root save: Find PBZSaveGame.sav in this folder, back it up to your desktop (or another safe folder), and delete it from the original location.\n\n# 2️⃣ . Locate your actual game progress:\nGo inside the Steam ID subfolder:\nC:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\[YourSteamID]\\\n\n# 3️⃣ . Copy your active save:\nInside this folder is your regularly updated PBZSaveGame.sav. Copy it.\n\n# 4️⃣ . Paste it into the main save folder:\nDrop that copy back into C:\\Games\\Phantom Blade Zero\\PBZ\\ProjectPBZ\\Saved\\SaveGames (the parent directory from Step 1).\n\nOnce I launched the game after doing this, my regular save loaded up immediately.\nNote: Not entirely sure yet whether the game will automatically update this file or if we have to repeat the copy/paste process after every session.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n## Launch Option:\n1) Play from steam (Win11)\n2) Play from **Game folder** ```\\SteamLibrary\\steamapps\\common\\PBZ\\platform\\steam\\PBZ.exe```\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
-  },
-  {
-    "id": "planet-zoo-2-3219030",
-    "appId": 3219030,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header_2x.jpg?t=1796056795",
-    "title": "Planet Zoo 2 - 3219030",
-    "game": "Planet Zoo 2",
-    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-29",
-    "content": "\n# Planet Zoo 2 - 3219030\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
-  },
-  {
     "id": "star-wars-galactic-racer-4078430",
     "appId": 4078430,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header_2x.jpg?t=1797866947",
@@ -134,36 +85,6 @@
     "content": "\n# Need for Speed Payback - 1262580\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
   },
   {
-    "id": "nexus-mod-downloader",
-    "appId": null,
-    "poster": null,
-    "title": "Nexus Mod Downloader",
-    "game": "Nexus Mod Downloader",
-    "desc": "Tutorial and guide for Nexus Mod Downloader.",
-    "tags": [
-      "general"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-23",
-    "content": "\n# Nexus Mod Downloader\n\nIn progress...\n\n![Attached Image](assets/nexus-mod-downloader_1563067138044854372.png)\n\n---\n\nNexus Mod Downloader\n"
-  },
-  {
-    "id": "flingtrainer-downloader",
-    "appId": null,
-    "poster": null,
-    "title": "FlingTrainer Downloader",
-    "game": "FlingTrainer Downloader",
-    "desc": "🎮 FLiNG Trainer Hub & Downloader v1.0",
-    "tags": [
-      "bypass"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-10-22",
-    "content": "\n# FlingTrainer Downloader\n\n# 🎮 FLiNG Trainer Hub & Downloader v1.0\n\nA lightweight, standalone desktop catalog & 1-click downloader for all **FLiNG Trainers** — fast, clean, and zero bloat.\n\n### 🌟 What Can It Do?\n\n> ⚡ **1-Click Direct Downloads**\n> Instant high-speed downloads bypassing browser popups, ads, and 403 referrer blocks.\n\n> 📦 **Smart Auto-Extraction**\n> Auto-inspects files (`.exe` vs `.zip`). Zip archives are automatically extracted into clean subfolders so trainers are ready to run instantly!\n\n> 🔍 **760+ Game Trainer Library**\n> Instant offline/cached search across the entire FLiNG catalog with cover art, version tags, and full release notes.\n\n> 📋 **Built-in Hotkey Cheatsheet**\n> View all cheat hotkeys (`Numpad 1`, `Ctrl+F1`, etc.) directly inside the app with 1-click copy. (Acts purely as a safe downloader & reference — no risky memory injection).\n\n> 📁 **Dedicated Downloads Vault**\n> Keeps your PC organized: all downloads are saved exclusively to the `Downloads\\` folder with quick \"Open File\" and \"Open Folder\" buttons.\n\n> 🖥️ **Sleek Dark Mode & Auto-Fit UI**\n> Native Windows dark title bar with responsive auto-zoom that adapts to any window or display size without black bars.\n\n> 🔄 **Live Sync**\n> Checks and pulls newly released trainers directly from FLiNG on startup.\n\n---\n### 🚀 How to Use\n1. Run `FlingTrainer.exe`\n2. Search for your game & click **Download Trainer**\n3. Launch your trainer right from the app or find it ready-to-use in `Downloads\\`!\n\n![Attached Image](assets/flingtrainer-downloader_1563043079710183434.png)\n\n---\n\nFlingTrainer Downloader\n\n---\n\n[Download FlingTrainer.exe (12.4 MB)](assets/flingtrainer-downloader_1566810562413727945.exe)\n\n---\n\n📢 **MAINTENANCE NOTICE**\n\n> **Type:** One-Time Maintenance ⚠️ \n\n**Note:** This was a one-time maintenance update. If it stops working in the future, it means it is no longer working and **will not** receive further updates or patches\n\nThank you for your understanding!\n"
-  },
-  {
     "id": "flingtrainer",
     "appId": null,
     "poster": null,
@@ -240,21 +161,6 @@
     "content": "\n# #Call of Duty: Modern Warfare 4 - 4435490\n\nThis game is single player campaign only, so don't request for multiplayer\n1. Add game from **1938090, CALL OF DUTY**.  https://cdn.discordapp.com/attachments/1561255960285155379/1561255961643982898/image.png?ex=6ad5b06b&is=6ad45eeb&hm=f806708332f83de5beb908f085cf95a5c4ec69ccd664bcae81d2cb7ee15fb547&\n2. In Steam, you have to manually select only Call of Duty: Modern Warfare 4 only, others no need. Unless you want to play Black OPS 6 campaign too. https://cdn.discordapp.com/attachments/1561255960285155379/1561255961191121026/image.png?ex=6ad5b06b&is=6ad45eeb&hm=1a754ef75c071bdafc3b3f0b703a48158a880917c609789023b0b8a72a20a234&\n3. Download the game\n4. Click Bypass Game\n5. Once completed, run the game from !start_sp26.bat https://cdn.discordapp.com/attachments/1561255960285155379/1561255962109542430/image.png?ex=6ad5b06c&is=6ad45eec&hm=831c56cccf329f5865c9c170d9a0a4df065708a671d96b69afa6cb79d1618756&\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255960704589975.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961191121026.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255961643982898.png)\n\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561255962109542430.png)\n\n---\n\nCall of Duty: Modern Warfare 4 - 4435490\n\n---\n\nGot these problems???\n\n### 🛠️ Steam Download & Game Fix Guide\n\nHey everyone! If you're running into issues, follow these steps carefully to get it sorted:\n\n**Step 1️⃣: Redownload from Server**\n> Open Steam Unlock > library > **1938090, CALL OF DUTY** and click **Redownload from server**.\n\n**Step 2️⃣: Clear Download Cache**\n> Open **Steam Unlock**, go to **Tools**, and select **Clear Steam download cache**\n> Wait a moment for it to finish updating.\n\n**Step 3️⃣: Bypass Again**\n> Perform the **bypass** step once more.\n\n**Step 4️⃣: Launch from Folder**\n> Finally, navigate directly to the game's folder and try launching the game from there (`!start_sp26.bat`)\n\n> ⚠️ **If clicking the `.bat` file does nothing or doesn't popup:**\n> Please run **`!start_sp26.bat`** as administrator!\n\n![Attached Image](assets/call-of-duty-modern-warfare-4-4435490_1561422734716571738.webp)\n\n---\n\n#Call of Duty: Modern Warfare 4 - 4435490\n\n---\n\nnote from dev\n\n> On v1 release, i forgot to re-add a static SteamID into configs.user.ini which causes the emu (or the game) to regenerate random SteamID upon game exit that causes the existing save files to not get loaded on the next game boot. Re-adding it back in v2 fixes it.\n> \n> But if you've already progressed enough in the campaign and want to restore your old progress without starting over, then follow this steps:\n> \n> - Navigate to \"C:\\Users\\<username>\\AppData\\Local\\Activision\\Call of Duty\\players\"\n> - Take a note of the SteamID of the numbered folder (the oldest created) that contains your already existing save files\n> - Open configs.user.ini in both \"sp26\\steam_settings\\\" and \"sp26\\steam_settings\\local_saves\\settings\\\" and put the SteamID that you've noted earlier on \"account_steamid\"\n> - Done\n\n---\n\n### 📥 How to Restore Your Old Save Files\n\n**Step 1: Locate your save folder**\nHead over to this directory on your PC:\n`C:\\Users\\<username>\\AppData\\Local\\Activision\\Call of Duty\\players`\n\n**Step 2: Find your original SteamID**\nLook through the numbered folders inside and find the **oldest created folder**. The folder name is your original **SteamID**—make a note of it!\n\n**Step 3: Update your config files**\nOpen `configs.user.ini` in **both** of these locations using any text editor (like Notepad):\n1. `sp26\\steam_settings\\`\n2. `sp26\\steam_settings\\local_saves\\settings\\`\n\nFind the line reading `account_steamid` and replace it with the **SteamID** you noted down in Step 2. Save the files.\n\n**Step 4: You're all set!**\nBoot up the game, and your campaign progress should load right back up. Let us know if you run into any issues! 🎮✨\n\n---\n\nTutorial Install\n\nhttps://vt.tiktok.com/ZSgkjb1Vr\n\nCredit to: <@596720616195883010>\n"
   },
   {
-    "id": "ds4-auto-setup",
-    "appId": null,
-    "poster": null,
-    "title": "DS4 auto setup",
-    "game": "DS4 auto setup",
-    "desc": "Tutorial and guide for DS4 auto setup.",
-    "tags": [
-      "general"
-    ],
-    "author": "♕ 𝑯𝒂𝒓𝒖𝒐𝑺𝒆𝒏𝒑𝒂𝒊 ♕",
-    "version": "1.0",
-    "date": "2026-10-14",
-    "content": "\n# DS4 auto setup\n\n....\n\n![Attached Image](assets/ds4-auto-setup_1560003476426072134.png)\n"
-  },
-  {
     "id": "wand-pro-impulse-flingtrainer-nexus-downloader",
     "appId": null,
     "poster": null,
@@ -267,7 +173,7 @@
     "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-10-14",
-    "content": "\n# Wand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n## 📢 Wand / WeMod Patcher — Repository & Update Notice\n\nDue to a **DMCA notice**, I have decided to set the repository to **private** for the time being. \n\nThank you for your patience and continued support! Stay tuned for further updates\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\nWand Pro\n\n---\n\nWand Pro / Impulse\n\n---\n\n# How To Install Wand\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Click** ```1-click Auto patch```\n\n> ℹ️ *The system will automatically decide whether it needs to download the latest files or apply a patch.*\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581982323941965968.gif)\n\n---\n\n# How To Install Impulse\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Impulse```\n**5️⃣ Click** ```1-click Auto patch```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581984253410025502.gif)\n\n---\n\n# How To Install FlingTrainer\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Fling```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582006571368583208.gif)\n\n---\n\nWand Pro / Impulse / FlingTrainer\n\n---\n\n# How To Update Patches In Wand\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582008545056915509.gif)\n\n---\n\nGot this error? Make sure you install SUO before using it.\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582017495965900820.png)\n\n---\n\n## ⚔️ Wand / WeMod vs. Impulse — What's the Difference?\n\n### ⚡ Wand / WeMod (Patched)\n- Official Wand/WeMod desktop UI with **Pro unlocked**\n- Full **Interactive Maps** & **Highlights**\n- **Phone Remote Control** + **Live Session Timer** + **Ambient Poster Theme**\n- **In-App Gear Icon (`⚙`)** for update checks & 1-click re-patch\n- Native **`Alt+W`** overlay & hotkeys\n\n### 🚀 Impulse\n- **Ultra-lightweight** alternative Windows client for Wand/WeMod trainers\n- Uses your Wand/WeMod account/trainer service (no separate trainer database)\n- **Fast `Launch + Attach`** to any `.exe` or running game\n- Built-in **`Ctrl+Shift+O`** in-game overlay & **QR Phone Remote Control**\n- Best if you want low RAM/CPU usage without the heavy Electron UI\n\n---\n\nWand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n---\n\n# How To Install Nexus Downloader\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Nexus```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585190757021523968.gif)\n\n---\n\n# 🔑 How to Get Your Nexus Session\n\nFollow the steps below to grab your Nexus session cookie using the Cookie-Editor extension.\n\n### 📥 Step 1: Install the Extension\nInstall **Cookie-Editor** from the Chrome Web Store:\n<https://chromewebstore.google.com/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm>\n\n### 🌐 Step 2: Log In to Nexus\n1. Open Nexus in your browser and make sure you are **fully logged in**.\n2. Keep the Nexus tab open and active.\n\n### 🍪 Step 3: Copy the Session Cookie\n1. Click the **Cookie-Editor** icon in your browser toolbar *(you may need to click the puzzle piece icon 🧩 to find it)*.\n2. Use the search bar inside the extension or scroll to find your **session** cookie.\n3. Click on it to expand its details.\n4. Copy the text inside the **`Value`** box.\n\n---\n\n> ⚠️ **Important Security Reminder:**\n> Never share your session cookie publicly or paste it in public Discord channels. Anyone with this value can access your account\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585192544411586651.gif)\n\n---\n\nHow To download Using Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205171485548695.gif)\n\n---\n\nHow To Download Nexus Collection in Nexus Downloader\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205968424276029.gif)\n\n---\n\nV2.4.7\n\n[Download WandPro.exe (4.2 MB)](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585206902315556944.exe)\n"
+    "content": "\n# Wand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n## 📢 Wand / WeMod Patcher — Repository & Update Notice\n\nDue to a **DMCA notice**, I have decided to set the repository to **private** for the time being. \n\nThank you for your patience and continued support! Stay tuned for further updates\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1559979080823214220.png)\n\n---\n\nWand\n\n---\n\nWand Pro\n\n---\n\nWand Pro / Impulse\n\n---\n\n# How To Install Wand\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Click** ```1-click Auto patch```\n\n> ℹ️ *The system will automatically decide whether it needs to download the latest files or apply a patch.*\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581982323941965968.gif)\n\n---\n\n# How To Install Impulse\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Impulse```\n**5️⃣ Click** ```1-click Auto patch```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1581984253410025502.gif)\n\n---\n\n# How To Install FlingTrainer\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Fling```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582006571368583208.gif)\n\n---\n\nWand Pro / Impulse / FlingTrainer\n\n---\n\nGot this error? Make sure you install SUO before using it.\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582017495965900820.png)\n\n---\n\n## ⚔️ Wand / WeMod vs. Impulse — What's the Difference?\n\n### ⚡ Wand / WeMod (Patched)\n- Official Wand/WeMod desktop UI with **Pro unlocked**\n- Full **Interactive Maps** & **Highlights**\n- **Phone Remote Control** + **Live Session Timer** + **Ambient Poster Theme**\n- **In-App Gear Icon (`⚙`)** for update checks & 1-click re-patch\n- Native **`Alt+W`** overlay & hotkeys\n\n### 🚀 Impulse\n- **Ultra-lightweight** alternative Windows client for Wand/WeMod trainers\n- Uses your Wand/WeMod account/trainer service (no separate trainer database)\n- **Fast `Launch + Attach`** to any `.exe` or running game\n- Built-in **`Ctrl+Shift+O`** in-game overlay & **QR Phone Remote Control**\n- Best if you want low RAM/CPU usage without the heavy Electron UI\n\n---\n\nWand Pro / Impulse / FlingTrainer / Nexus Downloader\n\n---\n\n# How To Install Nexus Downloader\n\n**1️⃣ Download** the latest version from here\n**2️⃣ Turn off** your antivirus / Smart App Control temporarily (if flagged as a false positive)\n**3️⃣ Double-click** ```WandPro.exe```\n**4️⃣ Select** ```Nexus```\n**5️⃣ Click** ```1-click Download```\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585190757021523968.gif)\n\n---\n\n# 🔑 How to Get Your Nexus Session\n\nFollow the steps below to grab your Nexus session cookie using the Cookie-Editor extension.\n\n### 📥 Step 1: Install the Extension\nInstall **Cookie-Editor** from the Chrome Web Store:\n<https://chromewebstore.google.com/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm>\n\n### 🌐 Step 2: Log In to Nexus\n1. Open Nexus in your browser and make sure you are **fully logged in**.\n2. Keep the Nexus tab open and active.\n\n### 🍪 Step 3: Copy the Session Cookie\n1. Click the **Cookie-Editor** icon in your browser toolbar *(you may need to click the puzzle piece icon 🧩 to find it)*.\n2. Use the search bar inside the extension or scroll to find your **session** cookie.\n3. Click on it to expand its details.\n4. Copy the text inside the **`Value`** box.\n\n---\n\n> ⚠️ **Important Security Reminder:**\n> Never share your session cookie publicly or paste it in public Discord channels. Anyone with this value can access your account\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585192544411586651.gif)\n\n---\n\n# **How To download Using Nexus Downloader**\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205171485548695.gif)\n\n---\n\n# **How To Download Nexus Collection in Nexus Downloader**\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205968424276029.gif)\n\n---\n\n# **How To Update Patches In Wand(V2.5.0+)**\n\n![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1586605890763624458.gif)\n"
   },
   {
     "id": "wand-pro",
@@ -313,5 +219,101 @@
     "version": "1.0",
     "date": "2026-10-14",
     "content": "\n# Wand/Wemod Pro\n\n# 🪄 Wand / WeMod Auto-Updater & Tools\n\n• **Auto-Update:** Automatically downloads and updates Wand/WeMod to the latest version.\n• **Self-Healing:** Built-in auto-patch, reinstall, and repair capabilities.\n• **Custom UI:** Clean **Steam Theme** integration.\n• **Remote Ready:** Full support for **Wand Remote**.\n\n---\n\n> 💡 **Notice:** The Wand/WeMod patch is **100% free and open-source**. If you paid for this tool, you have been scammed!\n"
+  },
+  {
+    "id": "star-wars-outlaws-2842040",
+    "appId": 2842040,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/header_2x.jpg?t=1773407100",
+    "title": "Star Wars Outlaws - 2842040",
+    "game": "Star Wars Outlaws",
+    "desc": "1. Make sure the game version is locked",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-12",
+    "content": "\n# Star Wars Outlaws - 2842040\n\n1. Make sure the game version is locked\n2. Click Bypass Game from Steam Unlock Onennabe Library \n3. Make sure antivirus is off\n4. run game from Steam Unlock, click PLAY, choose .exe\n5. choose Outlaws.exe\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430399602758.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220430806712350.png)\n\n\n![Attached Image](assets/star-wars-outlaws-2842040_1559220431217623051.png)\n"
+  },
+  {
+    "id": "general-knowledge",
+    "appId": null,
+    "poster": null,
+    "title": "#General Knowledge",
+    "game": "General Knowledge",
+    "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
+    "tags": [
+      "online",
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-11",
+    "content": "\n# #General Knowledge\n\n# Controller\nIf you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4-windows.com/download/ryochan7-ds4windows/#\nInstall it and setup your controller, it will emulate XBOX 360 controller\n\nfor PS5 controller, you can try using https://ds5windows.dev/wp-content/uploads/2026/10/DualSenseX-by-DS5Windows.dev-Setup.zip\n\n# Unable to sync cloud saves\nUse CloudRedirect, download at https://discord.com/channels/333191744873299978/1495014736515829760\n\n# Achievements\nAchievements is only local and not sync to your original steam.\n\n# Updating games with bypass/online patch/hypervisor\nGame with these tags will have lower chances getting update because once crack or hypervisor version of the game version, it is impossible to update the game, updating games mean crack will not work.\n\n# Error 54, 86, 6005432\nUse Steamless on the game, refer to the guide\nhttps://steamunlockonennabe.click/docs/library-tab/#steamless-remove-steam-drm\n\n---\n\n#General Knowledge\n"
+  },
+  {
+    "id": "suo-remote",
+    "appId": null,
+    "poster": null,
+    "title": "SUO Remote",
+    "game": "SUO Remote",
+    "desc": "ONLINE ONLY, if you go OFFLINE, game will turn purchase.",
+    "tags": [
+      "crack",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-10-06",
+    "content": "\n# SUO Remote\n\n# Experimental features\n# ONLINE ONLY, if you go OFFLINE, game will turn purchase.\n**Remote game unlocking to your steam**\n\nGo to this website\nhttps://onennabe.duckdns.org/dashboard\n\n1. Sign in using your own steam account, it will auto detect of for existing user. (can be done on phone/tablet/macbook/iphone duo 1tb whichever u preferred).\n2. Then back to your PC/Desktop/Laptop/ whatever top you have.\n3. Open powershell , type powershell at start menu or WIN + R, type powershell \n4. Copy this ``irm onennabe.duckdns.org | iex``\n5. Paste in the powershell, press enter\n6. Steam will restart\n7. You can start using the website to unlock your game remotely, or you can go to the game store page, there will be \"UNLOCK VIA ONENNABE\" next to the Community Hub button. \n\nP/S:\n- Please take note, Unlocking game sometimes takes longer to appear in steam depend on your internet, its 15 seconds to 30 seconds\n- There is no auto update features.\n- Denuv0 games are excluded.\n- if the server crash, it's your fault.\n- No need to open SUO at all.\n- No, we do not store your login information and credentials, we just store your steamid64 to cross check with server for activation.\n\n![Attached Image](assets/suo-remote_1557071487213764788.webp)\n\n\n![Attached Image](assets/suo-remote_1557071488841027604.png)\n\n\n![Attached Image](assets/suo-remote_1557071490799632434.gif)\n\n\n![Attached Image](assets/suo-remote_1557071491437436970.gif)\n\n\n![Attached Image](assets/suo-remote_1557071493026811904.gif)\n\n---\n\nWhen Click **Reinstall steam**/Click **Fix Unlock** at SUO\n\nmake sure run ``irm onennabe.duckdns.org | iex`` cmd again at windows powershell\n"
+  },
+  {
+    "id": "minecraft-dungeon-2-1912410",
+    "appId": 1912410,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/86cbba83c1aaffa0b0efa4197ce29c2264ea9dc2/header_2x.jpg?t=1796114035",
+    "title": "Minecraft Dungeon 2 - 1912410",
+    "game": "Minecraft Dungeon 2",
+    "desc": "Make sure Game Already Locked Version(by default is locked)",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-04",
+    "content": "\n# Minecraft Dungeon 2 - 1912410\n\nMake sure Game Already **Locked** Version(by default is locked)\n\n1) Add game from SUO/SUO Remote\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n"
+  },
+  {
+    "id": "dying-light-the-beast-3008130",
+    "appId": 3008130,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header_2x.jpg?t=1797517442",
+    "title": "Dying Light: The Beast - 3008130",
+    "game": "Dying Light: The Beast",
+    "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
+    "tags": [
+      "online"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-02",
+    "content": "\n# Dying Light: The Beast - 3008130\n\n# BEFORE ANYTHING ELSE\n1. Download EPIC Games Store at https://store.epicgames.com/\n2. Register an account at https://www.epicgames.com/id/login?lang=en-US, login using Google also accepted\n\n# Installation\n1. Off Antivirus/Smart App Control\n2. Unlock game from steam Unlock(make sure game is disable auto update)\n3. Download game from Steam\n4. After Game done download go to ```Steam Unlock > library > game name > click online patch```\n5. And Play games from steam\n"
+  },
+  {
+    "id": "ace-combat-8-wings-of-theve-2288380",
+    "appId": 2288380,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288380/header.jpg?t=1722249454",
+    "title": "ACE COMBAT 8: WINGS OF THEVE - 2288380",
+    "game": "ACE COMBAT 8: WINGS OF THEVE",
+    "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-10-01",
+    "content": "\n# ACE COMBAT 8: WINGS OF THEVE - 2288380\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from Steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
   }
 ]
