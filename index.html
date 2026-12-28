@@ -1177,19 +1177,57 @@
     white-space: nowrap;
   }
   .fab-item:hover { border-color: var(--cyan); color: var(--cyan); }
+  /* Hide ugly Google Translate top banner */
+  .goog-te-banner-frame.skiptranslate,
+  .VIpgJd-ZVi9od-ORHb-OEVmcd { display: none !important; }
+  body { top: 0 !important; }
   #gt-box {
     display: none;
     position: fixed;
-    right: 20px;
-    bottom: 78px;
+    right: 78px;
+    bottom: 20px;
     z-index: 950;
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 8px 12px;
+    padding: 10px 12px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    min-width: 190px;
   }
   #gt-box.open { display: block; }
+  .gt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text-dim);
+  }
+  .gt-close {
+    background: none;
+    border: none;
+    color: var(--text-dim);
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    padding: 2px 4px;
+  }
+  .gt-close:hover { color: var(--cyan); }
+  #gt-box .goog-te-combo {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-family: var(--sans);
+    font-size: 13px;
+    outline: none;
+  }
+  #gt-box .goog-te-combo:focus { border-color: var(--cyan); }
+  .goog-te-gadget { color: var(--text-muted) !important; font-size: 11px !important; }
+  .goog-te-gadget a { color: var(--cyan) !important; }
 
   /* Responsive */
   @media(max-width: 640px) {
@@ -1395,7 +1433,13 @@
 
 <!-- ── TOAST ── -->
 <!-- ── FLOATING ACTION BUTTON (FAB) ── -->
-<div id="gt-box"><div id="google_translate_element"></div></div>
+<div id="gt-box">
+  <div class="gt-header">
+    <span>Translate</span>
+    <button class="gt-close" onclick="document.getElementById('gt-box').classList.remove('open')" title="Close">✕</button>
+  </div>
+  <div id="google_translate_element"></div>
+</div>
 <div class="fab-wrap" id="fab-wrap">
   <button class="fab-main" title="Quick Actions" onclick="document.getElementById('fab-wrap').classList.toggle('open')">＋</button>
   <div class="fab-menu">
