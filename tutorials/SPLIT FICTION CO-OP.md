@@ -1,7 +1,8 @@
 ---
 id: split-fiction-co-op
 title: SPLIT FICTION CO-OP
-game: SPLIT FICTION CO-OP
+game: Split Fiction
+appid: 2001120
 author: The Weekdys
 version: 1.0
 desc: Bypass Game after download

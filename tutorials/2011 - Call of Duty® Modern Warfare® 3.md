@@ -2,7 +2,7 @@
 id: call-of-duty-modern-warfare-3-2011
 title: Call of Duty®: Modern Warfare® 3  Bypass
 game: Call of Duty®: Modern Warfare® 3
-appid: 2011
+appid: 42680
 author: ProSub
 version: 1.0
 desc: Call of Duty®: Modern Warfare® 3 (2011) Bypass

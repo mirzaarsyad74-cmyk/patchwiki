@@ -2,7 +2,7 @@
 id: 1222680-updated-steps-nfs-heat
 title: 1222680 UPDATED STEPS NFS HEAT
 game: UPDATED STEPS NFS HEAT
-appid: 533
+appid: 1222680
 author: MinamiRX20
 version: 1.0
 desc: Run game from suo ( Steam Unlock Onennabe)

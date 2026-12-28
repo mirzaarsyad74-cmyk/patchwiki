@@ -2,7 +2,7 @@
 id: 1250410-microsoft-flight-simulator-2020
 title: 1250410 Microsoft Flight Simulator (2020)
 game: Microsoft Flight Simulator
-appid: 2020
+appid: 1250410
 author: MinamiRX20
 version: 1.0
 desc: After patch, open game folder
