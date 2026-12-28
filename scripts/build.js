@@ -302,8 +302,27 @@ function build() {
     .filter(t => !(t._isDefault && t.appId && nonDefaultAppIds.has(String(t.appId))))
     .map(({ _isDefault, ...rest }) => rest);
 
+  // Deduplicate by id (e.g. when a Discord thread is renamed to add/remove '#')
+  // Keep newest date, then longest content, then title without leading '#'
+  const byId = new Map();
+  for (const t of filteredTutorials) {
+    const existing = byId.get(t.id);
+    if (!existing) {
+      byId.set(t.id, t);
+      continue;
+    }
+    const dateCmp = (t.date || '').localeCompare(existing.date || '');
+    const tLen = (t.content || '').length;
+    const eLen = (existing.content || '').length;
+    const tClean = !t.title.startsWith('#');
+    const eClean = !existing.title.startsWith('#');
+    if (dateCmp > 0 || (dateCmp === 0 && (tLen > eLen || (tLen === eLen && tClean && !eClean)))) {
+      byId.set(t.id, t);
+    }
+  }
+
   tutorials.length = 0;
-  tutorials.push(...filteredTutorials);
+  tutorials.push(...byId.values());
 
   tutorials.sort((a, b) => b.date.localeCompare(a.date));
 
