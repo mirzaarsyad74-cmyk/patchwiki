@@ -27,8 +27,23 @@ function isRealContentChange(fpath) {
   }
 }
 
+function getPrevSyncedFilenames() {
+  try {
+    const raw = execSync('git show HEAD:data/discord_sync_state.json', { encoding: 'utf8' });
+    const state = JSON.parse(raw);
+    const set = new Set();
+    for (const item of Object.values(state.syncedItems || {})) {
+      if (item && item.filename) set.add(item.filename);
+    }
+    return set;
+  } catch {
+    return new Set();
+  }
+}
+
 function getChangedTutorials() {
   const out = execSync('git -c core.quotepath=false status --porcelain tutorials/', { encoding: 'utf8' });
+  const prevSynced = getPrevSyncedFilenames();
   const added = [];
   const updated = [];
 
@@ -39,8 +54,11 @@ function getChangedTutorials() {
     if (fpath.startsWith('"') && fpath.endsWith('"')) fpath = fpath.slice(1, -1);
     if (!fpath.endsWith('.md')) continue;
 
+    const basename = path.basename(fpath);
     const name = path.basename(fpath, '.md');
     if (status.includes('?') || status.includes('A')) {
+      // Ignore files that were already recorded in discord_sync_state.json
+      if (prevSynced.has(basename)) continue;
       added.push(name);
     } else if (status.includes('M')) {
       if (isRealContentChange(fpath)) {
