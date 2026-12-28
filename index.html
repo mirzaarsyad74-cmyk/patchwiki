@@ -279,12 +279,93 @@
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
-    padding: 20px;
+    padding: 0;
     cursor: pointer;
     transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
     position: relative;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
+  .card-poster-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 460 / 215;
+    background: linear-gradient(135deg, #10161e 0%, #16202c 100%);
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+  }
+  .card-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.25s ease;
+  }
+  .card-poster.is-fallback {
+    object-fit: contain;
+    padding: 20px;
+    opacity: 0.85;
+  }
+  .tutorial-card:hover .card-poster:not(.is-fallback) {
+    transform: scale(1.04);
+  }
+  .card-appid-badge {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(13, 17, 23, 0.86);
+    border: 1px solid var(--border);
+    color: var(--cyan);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 99px;
+    backdrop-filter: blur(4px);
+  }
+  .card-appid-badge:hover {
+    border-color: var(--cyan);
+    background: var(--bg2);
+  }
+  .card-body {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .card-body .card-meta { margin-top: auto; }
+  /* Reader hero banner */
+  .reader-banner {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    margin-bottom: 18px;
+    background: #10161e;
+    display: block;
+  }
+  /* Image lightbox */
+  .dc-lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.88);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .dc-lightbox.open { display: flex; }
+  .dc-lightbox img {
+    max-width: 95vw;
+    max-height: 92vh;
+    border-radius: var(--radius);
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.7);
+  }
+  #reader-content img:not(.dc-emoji) { cursor: zoom-in; }
   .tutorial-card::before {
     content: '';
     position: absolute; top: 0; left: 0; right: 0; height: 2px;
@@ -1516,10 +1597,17 @@ function tagHTML(t) {
 
 function renderGrid(list) {
   const grid = document.getElementById('tutorial-grid');
-  const q = document.getElementById('search-input').value.toLowerCase();
+  let q = document.getElementById('search-input').value.trim().toLowerCase();
+  const steamUrlMatch = q.match(/store\.steampowered\.com\/app\/(\d+)/);
+  if (steamUrlMatch) q = steamUrlMatch[1];
+
   let shown = list.filter(t => {
-    const matchQ = !q || t.title.toLowerCase().includes(q) || t.game.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q);
-    const matchF = currentFilter === 'all' || t.tags.includes(currentFilter);
+    const matchQ = !q ||
+      (t.title || '').toLowerCase().includes(q) ||
+      (t.game || '').toLowerCase().includes(q) ||
+      (t.desc || '').toLowerCase().includes(q) ||
+      (t.appId && String(t.appId).includes(q));
+    const matchF = currentFilter === 'all' || (t.tags || []).includes(currentFilter);
     return matchQ && matchF;
   });
 
@@ -1534,21 +1622,37 @@ function renderGrid(list) {
     return;
   }
 
-  grid.innerHTML = shown.map(t => `
+  grid.innerHTML = shown.map(t => {
+    const posterUrl = t.appId
+      ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(t.appId)}/header.jpg`
+      : 'steamunlock_wannabe.ico';
+    const isFallbackCls = t.appId ? '' : ' is-fallback';
+    const appBadge = t.appId
+      ? `<span class="card-appid-badge" title="Click to copy AppID" onclick="event.stopPropagation();navigator.clipboard.writeText('${t.appId}').then(()=>showToast('Copied AppID ${t.appId}','📋'))">#${t.appId}</span>`
+      : '';
+    const author = t.author || 'Community';
+    return `
     <div class="tutorial-card" onclick="navigate('read','${t.id}')">
-      <div class="card-tags">${t.tags.map(tagHTML).join('')}</div>
-      <div class="card-title">${t.title}</div>
-      <div class="card-desc">${t.desc}</div>
-      <div class="card-meta">
-        <div class="card-author">
-          <div class="avatar">${t.author[0].toUpperCase()}</div>
-          ${t.author}
-          ${t.version ? `<span style="color:var(--text-muted)">· ${t.version}</span>` : ''}
-        </div>
-        <span class="card-date">${t.date}</span>
+      <div class="card-poster-wrap">
+        <img class="card-poster${isFallbackCls}" src="${posterUrl}" alt="${escHtml(t.game || t.title || '')}" loading="lazy"
+             onerror="this.onerror=null;this.src='steamunlock_wannabe.ico';this.classList.add('is-fallback');">
+        ${appBadge}
       </div>
-    </div>
-  `).join('');
+      <div class="card-body">
+        <div class="card-tags">${(t.tags || []).map(tagHTML).join('')}</div>
+        <div class="card-title">${escHtml(t.title || '')}</div>
+        <div class="card-desc">${escHtml(t.desc || '')}</div>
+        <div class="card-meta">
+          <div class="card-author">
+            <div class="avatar">${escHtml(author[0].toUpperCase())}</div>
+            ${escHtml(author)}
+            ${t.version ? `<span style="color:var(--text-muted)">· ${escHtml(t.version)}</span>` : ''}
+          </div>
+          <span class="card-date">${escHtml(t.date || '')}</span>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
 }
 
 function filterTutorials() { renderGrid(tutorials); }
@@ -1614,6 +1718,40 @@ async function renderReader(id) {
       a.classList.add('asset-download-btn');
       a.setAttribute('download', '');
     }
+  });
+
+  // Add Steam poster banner above guide header
+  const oldBanner = document.getElementById('reader-banner');
+  if (oldBanner) oldBanner.remove();
+  if (t.appId) {
+    const banner = document.createElement('img');
+    banner.id = 'reader-banner';
+    banner.className = 'reader-banner';
+    banner.src = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(t.appId)}/header.jpg`;
+    banner.alt = t.game || t.title || '';
+    banner.onerror = () => banner.remove();
+    const readerTitleEl = document.getElementById('reader-title');
+    if (readerTitleEl && readerTitleEl.parentNode) {
+      readerTitleEl.parentNode.insertBefore(banner, document.getElementById('reader-tags'));
+    }
+  }
+
+  // Click-to-zoom lightbox for images in guides
+  let lb = document.getElementById('dc-lightbox');
+  if (!lb) {
+    lb = document.createElement('div');
+    lb.id = 'dc-lightbox';
+    lb.className = 'dc-lightbox';
+    lb.innerHTML = '<img src="" alt="Preview">';
+    lb.onclick = () => lb.classList.remove('open');
+    document.body.appendChild(lb);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+  }
+  contentEl.querySelectorAll('img:not(.dc-emoji)').forEach(img => {
+    img.onclick = () => {
+      lb.querySelector('img').src = img.src;
+      lb.classList.add('open');
+    };
   });
 
   // Wrap pre blocks for copy button
