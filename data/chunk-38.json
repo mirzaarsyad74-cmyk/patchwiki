@@ -1,67 +1,5 @@
 [
   {
-    "id": "1693980-dead-space-remake-denu-bypass",
-    "appId": 1693980,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg?t=1777396576",
-    "title": "(1693980) DEAD SPACE REMAKE DENU BYPASS",
-    "game": "DEAD SPACE REMAKE",
-    "desc": "run game from steam after patch,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30",
-    "content": "\n# (1693980) DEAD SPACE REMAKE DENU BYPASS\n\n-run game from steam after patch,\n-wait for shader complete build.\n"
-  },
-  {
-    "id": "2129530-reanimal-online-co-op",
-    "appId": 2129530,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header_2x.jpg?t=1797617935",
-    "title": "(2129530) REANIMAL ONLINE CO-OP",
-    "game": "REANIMAL",
-    "desc": "Just add friend pass from Steam Store and then play with your friend via normal steam invite",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30",
-    "content": "\n# (2129530) REANIMAL ONLINE CO-OP\n\n-Just add friend pass from Steam Store and then play with your friend via normal steam invite\n\n![Attached Image](assets/2129530-reanimal-online-co-op_1499261977397035098.png)\n"
-  },
-  {
-    "id": "2221920-ubisoft-bypass-for-immortals-fenyx-rising",
-    "appId": 2221920,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg?t=1778099749",
-    "title": "(2221920) UBISOFT BYPASS FOR IMMORTALS FENYX RISING",
-    "game": "IMMORTALS FENYX RISING",
-    "desc": "Open folder and run game from \"scimitarenginewin64vs2017dx11fx.exe\"",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30",
-    "content": "\n# (2221920) UBISOFT BYPASS FOR IMMORTALS FENYX RISING\n\n-Open folder and run game from \"scimitar_engine_win64_vs2017_dx11_fx.exe\"\n"
-  },
-  {
-    "id": "629820-maneater-denuv-bypass",
-    "appId": 629820,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629820/header.jpg?t=1789673023",
-    "title": "(629820) MANEATER DENUV BYPASS",
-    "game": "MANEATER",
-    "desc": "if cant run from steam, run from binaries/win64 folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30",
-    "content": "\n# (629820) MANEATER DENUV BYPASS\n\n-run game from steam,\n-if cant run from steam, run from binaries/win64 folder,\n-if can, means its only compatible with WIN 11\n"
-  },
-  {
     "id": "637100-sonic-forces-denuv-bypass",
     "appId": 637100,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/637100/header.jpg?t=1762752729",
@@ -315,5 +253,66 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# (228200) COMPANY OF HEROES BYPASS\n\n-Open folder after patch and run from RelicCOH.exe\n"
+  },
+  {
+    "id": "2951630-total-war-pharaoh-dynasties-denu-bypass",
+    "appId": 2951630,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2951630/header.jpg?t=1763648466",
+    "title": "(2951630) TOTAL WAR: PHARAOH DYNASTIES DENU BYPASS",
+    "game": "TOTAL WAR: PHARAOH DYNASTIES",
+    "desc": "Tutorial and guide for TOTAL WAR: PHARAOH DYNASTIES.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (2951630) TOTAL WAR: PHARAOH DYNASTIES DENU BYPASS\n\n-run game from steam\n"
+  },
+  {
+    "id": "770240-pro-evolution-soccer-2019-denuvo-bypass",
+    "appId": 770240,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770240/header.jpg?t=1575564805",
+    "title": "(770240) PRO EVOLUTION SOCCER 2019 DENUVO BYPASS",
+    "game": "PRO EVOLUTION SOCCER 2019",
+    "desc": "After patch run from Steam",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (770240) PRO EVOLUTION SOCCER 2019 DENUVO BYPASS\n\n- After patch run from Steam\n"
+  },
+  {
+    "id": "816020-jump-force",
+    "appId": 816020,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/816020/header.jpg?t=1644281556",
+    "title": "(816020) JUMP FORCE",
+    "game": "JUMP FORCE",
+    "desc": "I fixed mine by reinstalling the AntiCheat software, can be found it \"yourinstalldrive\":\\SteamLibrary\\steamapps\\common\\JUMP FORCE\\EasyAntiCheat",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# (816020) JUMP FORCE\n\nI fixed mine by reinstalling the Anti-Cheat software, can be found it \"yourinstalldrive\":\\SteamLibrary\\steamapps\\common\\JUMP FORCE\\EasyAntiCheat\n\n![Attached Image](assets/816020-jump-force_1499097716683182261.png)\n"
+  },
+  {
+    "id": "added-cure-a-hospital-simulator-online-patch-2786550",
+    "appId": 2786550,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2786550/5332b0ed7c1592f404d43a3ab7f706f9ff7c394e/header_2x.jpg?t=1797449034",
+    "title": "Added CURE - A Hospital Simulator online patch (2786550)",
+    "game": "CURE - A Hospital Simulator",
+    "desc": "try run from steam once patch or",
+    "tags": [
+      "online"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Added CURE - A Hospital Simulator online patch (2786550)\n\n- try run from steam once patch or\n- open game folder and run from **Cure.exe**\n"
   }
 ]

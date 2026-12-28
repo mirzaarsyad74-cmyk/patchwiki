@@ -1,50 +1,5 @@
 [
   {
-    "id": "virtua-fighter-5-r-e-v-o-3112260",
-    "appId": 3112260,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3112260/9501a2ea86226e8620f07dd889e1c365e2d32e66/header_2x.jpg?t=1796997575",
-    "title": "Virtua Fighter 5 R.E.V.O. Online Fix",
-    "game": "Virtua Fighter 5 R.E.V.O.",
-    "desc": "Virtua Fighter 5 R.E.V.O. Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Virtua Fighter 5 R.E.V.O. Online Fix\n\n# Virtua Fighter 5 R.E.V.O. Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "zort-3121110",
-    "appId": 3121110,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3121110/427d86c164dad942ec3a769cdbfa9dc358f23e37/header_2x.jpg?t=1760437839",
-    "title": "Zort Online Fix",
-    "game": "Zort",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Zort Online Fix\n\n# Zort Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "far-far-west-3124540",
-    "appId": 3124540,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/2d55092d45b1784dcc7cb0ba6ad3f919e62eb5d0/header_2x.jpg?t=1796730226",
-    "title": "Far Far West Online Fix",
-    "game": "Far Far West",
-    "desc": "Far Far West Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Far Far West Online Fix\n\n# Far Far West Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "storror-parkour-pro-3125250",
     "appId": 3125250,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3125250/29996353ffef973bfcb3f2293dc5736ba22200e8/header_2x.jpg?t=1791556947",
@@ -298,5 +253,50 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# R.E.P.O. Online Fix\n\n# R.E.P.O. Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "outworld-station-3242950",
+    "appId": 3242950,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3242950/e5e55c6f4b10303151dc964950b78b9ea501e7ac/header_alt_assets_1_2x.jpg?t=1786016284",
+    "title": "Outworld Station Online Fix",
+    "game": "Outworld Station",
+    "desc": "Outworld Station Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Outworld Station Online Fix\n\n# Outworld Station Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "before-exit-gas-station-3268520",
+    "appId": 3268520,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3268520/header_2x.jpg?t=1782284449",
+    "title": "Before Exit: Gas Station Bypass",
+    "game": "Before Exit: Gas Station",
+    "desc": "Before Exit: Gas Station Bypass",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Before Exit: Gas Station Bypass\n\n# Before Exit: Gas Station Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "lanesplit-3278310",
+    "appId": 3278310,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3278310/4e835de60479dedc62325cf7534a893abe788261/header_alt_assets_1_2x.jpg?t=1794336064",
+    "title": "LANESPLIT Online Fix",
+    "game": "LANESPLIT",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# LANESPLIT Online Fix\n\n# LANESPLIT Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

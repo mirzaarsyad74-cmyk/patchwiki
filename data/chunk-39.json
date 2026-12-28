@@ -1,66 +1,5 @@
 [
   {
-    "id": "2951630-total-war-pharaoh-dynasties-denu-bypass",
-    "appId": 2951630,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2951630/header.jpg?t=1763648466",
-    "title": "(2951630) TOTAL WAR: PHARAOH DYNASTIES DENU BYPASS",
-    "game": "TOTAL WAR: PHARAOH DYNASTIES",
-    "desc": "Tutorial and guide for TOTAL WAR: PHARAOH DYNASTIES.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (2951630) TOTAL WAR: PHARAOH DYNASTIES DENU BYPASS\n\n-run game from steam\n"
-  },
-  {
-    "id": "770240-pro-evolution-soccer-2019-denuvo-bypass",
-    "appId": 770240,
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770240/header.jpg?t=1575564805",
-    "title": "(770240) PRO EVOLUTION SOCCER 2019 DENUVO BYPASS",
-    "game": "PRO EVOLUTION SOCCER 2019",
-    "desc": "After patch run from Steam",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (770240) PRO EVOLUTION SOCCER 2019 DENUVO BYPASS\n\n- After patch run from Steam\n"
-  },
-  {
-    "id": "816020-jump-force",
-    "appId": 816020,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/816020/header.jpg?t=1644281556",
-    "title": "(816020) JUMP FORCE",
-    "game": "JUMP FORCE",
-    "desc": "I fixed mine by reinstalling the AntiCheat software, can be found it \"yourinstalldrive\":\\SteamLibrary\\steamapps\\common\\JUMP FORCE\\EasyAntiCheat",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (816020) JUMP FORCE\n\nI fixed mine by reinstalling the Anti-Cheat software, can be found it \"yourinstalldrive\":\\SteamLibrary\\steamapps\\common\\JUMP FORCE\\EasyAntiCheat\n\n![Attached Image](assets/816020-jump-force_1499097716683182261.png)\n"
-  },
-  {
-    "id": "added-cure-a-hospital-simulator-online-patch-2786550",
-    "appId": 2786550,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2786550/5332b0ed7c1592f404d43a3ab7f706f9ff7c394e/header_2x.jpg?t=1797449034",
-    "title": "Added CURE - A Hospital Simulator online patch (2786550)",
-    "game": "CURE - A Hospital Simulator",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added CURE - A Hospital Simulator online patch (2786550)\n\n- try run from steam once patch or\n- open game folder and run from **Cure.exe**\n"
-  },
-  {
     "id": "added-denu-bypass-for-doom-the-dark-ages-3017860",
     "appId": 3017860,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/header_2x.jpg?t=1793834110",
@@ -303,5 +242,68 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Call of Duty: Modern Warfare III - 3595270\n\n- Firstly, make sure the path on where you put the game folder is short and doesn't contain non latin characters or symbols to avoid issues with game launching.\n- Extract everything in this archive into where you installed the game.\n- Start the game ONLY FROM !start_cod23.bat (for MP) or !start_sp23.bat (for SP) and keep the console window open until it closes by itself when you close the game.\n- If running either *.bat doesn't do anything, read the 1st step again (or check bootstrapper.log).\n\n![Attached Image](assets/call-of-duty-modern-warfare-iii-3595270_1499023253304246353.png)\n\n---\n\n## **How To Bypass**\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n\n## **Launch Option (From Folder Only)**\n1) !start_cod23.bat (for MP)\n2) !start_sp23.bat (for SP)\n\nMP: Multiplayer (online)\n​SP: Singleplayer \n\n```keep the console window open until it closes```\n"
+  },
+  {
+    "id": "carx-street-1114150",
+    "appId": 1114150,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1114150/0934c303e92228bee29d7b0c58a75cc0f4710b2b/header_2x.jpg?t=1797509763",
+    "title": "CarX Street - 1114150",
+    "game": "CarX Street",
+    "desc": "1. Download game Carx from Steam",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# CarX Street - 1114150\n\n1. Download game Carx from Steam\n2. Bypass game and launching the game using CarX Street.exe\n"
+  },
+  {
+    "id": "crimson-desert-3321460",
+    "appId": 3321460,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header_2x.jpg?t=1798107232",
+    "title": "Crimson Desert - 3321460",
+    "game": "Crimson Desert",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Crimson Desert - 3321460\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n![Attached Image](assets/crimson-desert-3321460_1499035872069419008.png)\n\n\n![Attached Image](assets/crimson-desert-3321460_1499035873050759198.png)\n\n---\n\n<:5726toothymaw:1239134161835655198>\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) play from steam\n"
+  },
+  {
+    "id": "dirt-4-online-patch-421020",
+    "appId": 421020,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421020/header.jpg?t=1667844319",
+    "title": "DiRT 4 online patch - 421020",
+    "game": "DiRT 4",
+    "desc": "Finish the prologue tutorial.",
+    "tags": [
+      "online",
+      "coop"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# DiRT 4 online patch - 421020\n\n- Finish the prologue tutorial.\n- Once finish, exit the academy, go to events\n- select Multiplayer > Jam Sessions\n- Friend join the lobby created.\n\n![Attached Image](assets/dirt-4-online-patch-421020_1498981715014844519.png)\n"
+  },
+  {
+    "id": "digimon-story-time-stranger-1984270",
+    "appId": 1984270,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1984270/723bccb3bf302c7c065201b578fbc7030b4e3c41/header_2x.jpg?t=1790325181",
+    "title": "Digimon Story Time Stranger - 1984270",
+    "game": "Digimon Story Time Stranger",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Digimon Story Time Stranger - 1984270\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n![Attached Image](assets/digimon-story-time-stranger-1984270_1499139332424859678.png)\n"
   }
 ]

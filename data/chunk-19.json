@@ -1,50 +1,5 @@
 [
   {
-    "id": "farm-together-2-2418520",
-    "appId": 2418520,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2418520/2d3d3334350852e452327ee9feb81249f0e8bba6/header_2x.jpg?t=1795449785",
-    "title": "Farm Together 2 Online Fix",
-    "game": "Farm Together 2",
-    "desc": "Farm Together 2 Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Farm Together 2 Online Fix\n\n# Farm Together 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "assassin-s-creed-iv-black-flag-242050",
-    "appId": 242050,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg?t=1777052740",
-    "title": "Assassin's Creed IV Black Flag Bypass",
-    "game": "Assassin's Creed IV Black Flag",
-    "desc": "Assassin's Creed IV Black Flag Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Assassin's Creed IV Black Flag Bypass\n\n# Assassin's Creed IV Black Flag Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "avatar-legends-the-fighting-game-2424420",
-    "appId": 2424420,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2424420/4fe2506a0ac46334b71d0d99d88dce82c73ae369/header_2x.jpg?t=1797875989",
-    "title": "Avatar Legends: The Fighting Game Online Fix",
-    "game": "Avatar Legends: The Fighting Game",
-    "desc": "Avatar Legends: The Fighting Game Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Avatar Legends: The Fighting Game Online Fix\n\n# Avatar Legends: The Fighting Game Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "megaloot-2440380",
     "appId": 2440380,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2440380/header_2x.jpg?t=1798127884",
@@ -298,5 +253,50 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Biped 2 Online Fix\n\n# Biped 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "gedonia-2-2566340",
+    "appId": 2566340,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2566340/header.jpg?t=1771882458",
+    "title": "Gedonia 2 Online Fix",
+    "game": "Gedonia 2",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Gedonia 2 Online Fix\n\n# Gedonia 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "chained-together-2567870",
+    "appId": 2567870,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/f93d3397e599dd7a340792fff98ef850d50d29ce/header_alt_assets_2_2x.jpg?t=1797518903",
+    "title": "Chained Together Online Fix",
+    "game": "Chained Together",
+    "desc": "Chained Together Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Chained Together Online Fix\n\n# Chained Together Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "serious-sam-4-257420",
+    "appId": 257420,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257420/header.jpg?t=1781867663",
+    "title": "Serious Sam 4 Bypass",
+    "game": "Serious Sam 4",
+    "desc": "1. Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Serious Sam 4 Bypass\n\n# Serious Sam 4 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   }
 ]

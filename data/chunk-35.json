@@ -1,68 +1,5 @@
 [
   {
-    "id": "gamble-with-your-friends-3892270",
-    "appId": 3892270,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3892270/395e6d7972474333a698b26f8aa5597bf38109a1/header_2x.jpg?t=1797262261",
-    "title": "Gamble With Your Friends - 3892270",
-    "game": "Gamble With Your Friends",
-    "desc": "Tutorial and guide for Gamble With Your Friends.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Gamble With Your Friends - 3892270\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
-    "id": "rest-area-simulator-3732960",
-    "appId": 3732960,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3732960/cd47f627122d6110739e99ca93b3713e426d3b3c/header_2x.jpg?t=1796651664",
-    "title": "Rest Area Simulator - 3732960",
-    "game": "Rest Area Simulator",
-    "desc": "Tutorial and guide for Rest Area Simulator.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Rest Area Simulator - 3732960\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
-    "id": "1222700-a-way-out-bypass",
-    "appId": 1222700,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg?t=1777323433",
-    "title": "1222700 A WAY OUT BYPASS",
-    "game": "A WAY OUT",
-    "desc": "or Play using https://parsec.app/",
-    "tags": [
-      "bypass",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 1222700 A WAY OUT BYPASS\n\nor Play using https://parsec.app/\n\n---\n\n## **​Launch the Game**:\n```\\SteamLibrary\\steamapps\\common\\AWayOut\\Haze1\\Binaries\\Win64```\n​Double-click `AWayOut.exe` inside game folder to start the game\n\n## Skip this if Offline/SP\nInstall the Steam Demo:\n1) Open your games installation folder\n2) ​Double-click the `install_game.bat` file\n\nNote: This adds the \"Blastzone 2 Demo\" to your Steam account, which is required to trick Steam into allowing Remote Play.\n​Navigate to the Game\n\n## ​Invite Your Friend:\n1) ​Select the Play Local option in the main menu\n2) ​Open the Steam Overlay by pressing SHIFT + TAB\n3) ​Right-click your friend's name in your friends list and select Remote Play Together to invite them\n"
-  },
-  {
-    "id": "1659040-hitman-world-of-assassination",
-    "appId": 1659040,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/c62446d5c95f583a296d7f1b99045a61e2f81dea/header_2x.jpg?t=1798033586",
-    "title": "1659040 HITMAN WORLD OF ASSASSINATION",
-    "game": "HITMAN WORLD OF ASSASSINATION",
-    "desc": "3. The official launcher will pop up",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 1659040 HITMAN WORLD OF ASSASSINATION\n\nGEGE\n\n---\n\n1. Bypass Game\n2. Play from Steam\n3. The official launcher will pop up\n4. Play as usual, everything already set up by Bypass\n"
-  },
-  {
     "id": "1702010-sengoku-dynasty",
     "appId": 1702010,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1702010/16a107028f000149c4a391b2eb4db71bac77c9b5/header_2x.jpg?t=1796976825",
@@ -154,8 +91,8 @@
   },
   {
     "id": "1222680-updated-steps-nfs-heat",
-    "appId": 533,
-    "poster": null,
+    "appId": 1222680,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg?t=1777414224",
     "title": "1222680 UPDATED STEPS NFS HEAT",
     "game": "UPDATED STEPS NFS HEAT",
     "desc": "Run game from suo ( Steam Unlock Onennabe)",
@@ -184,8 +121,8 @@
   },
   {
     "id": "1250410-microsoft-flight-simulator-2020",
-    "appId": 2020,
-    "poster": null,
+    "appId": 1250410,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
     "title": "1250410 Microsoft Flight Simulator (2020)",
     "game": "Microsoft Flight Simulator",
     "desc": "After patch, open game folder",
@@ -301,5 +238,65 @@
     "version": "1.0",
     "date": "2026-05-05",
     "content": "\n# 2215260  SCOTT PILGRIM VS THE WORLD BYPASS\n\n-After patching, open folder and start game using Scott.exe\n"
+  },
+  {
+    "id": "2340870-rugby-25-bypass",
+    "appId": 2340870,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2340870/header.jpg?t=1780526990",
+    "title": "2340870 RUGBY 25 BYPASS",
+    "game": "RUGBY 25",
+    "desc": "Tutorial and guide for RUGBY 25.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 2340870 RUGBY 25 BYPASS\n\n-After patching\n\n-Run game from Steam.\n"
+  },
+  {
+    "id": "2622380-elden-ring-nightreign-co-op-patch-to-v-1-1-0",
+    "appId": 2622380,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2622380/header_2x.jpg?t=1791488960",
+    "title": "2622380 ELDEN RING NIGHTREIGN CO-OP PATCH TO V.1.1.0",
+    "game": "ELDEN RING NIGHTREIGN CO-OP PATCH TO V.1.1.0",
+    "desc": "Open folder after patching, run game from nrsclauncher.exe",
+    "tags": [
+      "coop"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 2622380 ELDEN RING NIGHTREIGN CO-OP PATCH TO V.1.1.0\n\n-Open folder after patching, run game from nrsc_launcher.exe\n\n---\n\nUpdated seamless co-op to v1.1.2\n"
+  },
+  {
+    "id": "3240220-gta-v-enhanced-fix",
+    "appId": 3240220,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/header_2x.jpg?t=1781187782",
+    "title": "3240220 GTA V ENHANCED FIX",
+    "game": "GTA V ENHANCED",
+    "desc": "HERE VIDEO TUTORIAL https://discord.com/channels/333191744873299978/1250770248328675378/1459906591481397473",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 3240220 GTA V ENHANCED FIX\n\nHERE VIDEO TUTORIAL https://discord.com/channels/333191744873299978/1250770248328675378/1459906591481397473\n\n---\n\nMissing PlayGTAV.exe earlier\n\n-Patch and run game from Steam.\n\n---\n\n3240220 GTA V ENHANCED FIX\n"
+  },
+  {
+    "id": "394510-helldivers-1-online-patch",
+    "appId": 394510,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394510/header.jpg?t=1750950223",
+    "title": "394510 HELLDIVERS 1 ONLINE PATCH",
+    "game": "HELLDIVERS 1",
+    "desc": "After patching, open game folder, launch from Launcher.exe",
+    "tags": [
+      "online"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 394510 HELLDIVERS 1 ONLINE PATCH\n\n-After patching, open game folder, launch from Launcher.exe\n"
   }
 ]

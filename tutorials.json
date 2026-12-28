@@ -2828,20 +2828,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "need-for-speed-heat-1222680",
-    "appId": 1222680,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg?t=1777414224",
-    "title": "Need for Speed™ Heat Bypass",
-    "game": "Need for Speed™ Heat",
-    "desc": "Need for Speed™ Heat Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "dragon-age-inquisition-1222690",
     "appId": 1222690,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg?t=1779987585",
@@ -4034,20 +4020,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "1735950",
-    "appId": 1735950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
-    "title": "纸嫁衣 Bypass",
-    "game": "纸嫁衣",
-    "desc": "1. Download the game from Steam.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "jump-space-1757300",
     "appId": 1757300,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1757300/72b6537cd246f5ca8e4d75143ec74a18d634766f/header_alt_assets_5_2x.jpg?t=1797545482",
@@ -4482,20 +4454,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "split-fiction-2001120",
-    "appId": 2001120,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header_2x.jpg?t=1763484567",
-    "title": "Split Fiction Online Fix",
-    "game": "Split Fiction",
-    "desc": "Split Fiction Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "out-of-ore-2009350",
     "appId": 2009350,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2009350/header_2x.jpg?t=1797004608",
@@ -4525,8 +4483,8 @@
   },
   {
     "id": "call-of-duty-modern-warfare-3-2011",
-    "appId": 2011,
-    "poster": null,
+    "appId": 42680,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42680/header.jpg?t=1788479870",
     "title": "Call of Duty®: Modern Warfare® 3  Bypass",
     "game": "Call of Duty®: Modern Warfare® 3",
     "desc": "Call of Duty®: Modern Warfare® 3 (2011) Bypass",
@@ -8222,20 +8180,6 @@
     "date": "2026-08-11"
   },
   {
-    "id": "rayman-30th-anniversary-edition-4094670",
-    "appId": 4094670,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header_2x.jpg?t=1790072824",
-    "title": "Rayman: 30th Anniversary Edition Bypass",
-    "game": "Rayman: 30th Anniversary Edition",
-    "desc": "Rayman: 30th Anniversary Edition Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11"
-  },
-  {
     "id": "ore-factory-squad-4210580",
     "appId": 4210580,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4210580/0ccb8d345d1edd05e2595407ed385822863407e2/header_alt_assets_0_2x.jpg?t=1797515169",
@@ -10017,10 +9961,10 @@
   },
   {
     "id": "split-fiction-co-op",
-    "appId": null,
-    "poster": null,
+    "appId": 2001120,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header_2x.jpg?t=1763484567",
     "title": "SPLIT FICTION CO-OP",
-    "game": "SPLIT FICTION CO-OP",
+    "game": "Split Fiction",
     "desc": "Bypass Game after download",
     "tags": [
       "online",
@@ -10191,8 +10135,8 @@
   },
   {
     "id": "1222680-updated-steps-nfs-heat",
-    "appId": 533,
-    "poster": null,
+    "appId": 1222680,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg?t=1777414224",
     "title": "1222680 UPDATED STEPS NFS HEAT",
     "game": "UPDATED STEPS NFS HEAT",
     "desc": "Run game from suo ( Steam Unlock Onennabe)",
@@ -10219,8 +10163,8 @@
   },
   {
     "id": "1250410-microsoft-flight-simulator-2020",
-    "appId": 2020,
-    "poster": null,
+    "appId": 1250410,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
     "title": "1250410 Microsoft Flight Simulator (2020)",
     "game": "Microsoft Flight Simulator",
     "desc": "After patch, open game folder",
@@ -11647,10 +11591,10 @@
   },
   {
     "id": "paper-bride-series-from-1-6-online-check-bypass",
-    "appId": null,
-    "poster": null,
+    "appId": 1735950,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
     "title": "Paper Bride Series from 1 - 6 online check bypass",
-    "game": "Paper Bride Series from 1 - 6 check",
+    "game": "Paper Bride Series",
     "desc": "Download the attached, extract and copy all the folders and paste into Appdata/Roaming",
     "tags": [
       "online",
@@ -11704,8 +11648,8 @@
   },
   {
     "id": "rayman-30th-anniversary-edition-1435114",
-    "appId": 1435114,
-    "poster": null,
+    "appId": 4094670,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header_2x.jpg?t=1790072824",
     "title": "Rayman: 30th Anniversary Edition - 1435114",
     "game": "Rayman: 30th Anniversary Edition",
     "desc": "after patch, run from Steam directly",

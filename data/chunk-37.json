@@ -1,66 +1,5 @@
 [
   {
-    "id": "3501070-car-service-together",
-    "appId": 3501070,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3501070/aaf24bc15ef0485faa1cd7c6f63bad3543273a4c/header_2x.jpg?t=1793882468",
-    "title": "3501070 CAR SERVICE TOGETHER",
-    "game": "CAR SERVICE TOGETHER",
-    "desc": "Tutorial and guide for CAR SERVICE TOGETHER.",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3501070 CAR SERVICE TOGETHER\n\n-run game from Steam\n"
-  },
-  {
-    "id": "3569500-card-shop-simulator-online",
-    "appId": 3569500,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3569500/c8cf36a77e591a2bd4db2e0852da2209410a18c4/header_2x.jpg?t=1784000862",
-    "title": "3569500 CARD SHOP SIMULATOR ONLINE",
-    "game": "CARD SHOP SIMULATOR",
-    "desc": "Tutorial and guide for CARD SHOP SIMULATOR.",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3569500 CARD SHOP SIMULATOR ONLINE\n\n-run game from Steam\n"
-  },
-  {
-    "id": "3681010-nioh-3-online-patch",
-    "appId": 3681010,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header_2x.jpg?t=1798172696",
-    "title": "3681010 NIOH 3 ONLINE PATCH",
-    "game": "NIOH 3",
-    "desc": "After patch, play game from Steam,",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 3681010 NIOH 3 ONLINE PATCH\n\n-After patch, play game from Steam,\n-Make sure antivirus is disabled before starting game,\n-Progress through story first before unlocking story co-op mode.\n"
-  },
-  {
-    "id": "47790-medal-of-honor-ea-bypass",
-    "appId": 47790,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg?t=1777494872",
-    "title": "47790 MEDAL OF HONOR EA BYPASS",
-    "game": "MEDAL OF HONOR",
-    "desc": "Tutorial and guide for MEDAL OF HONOR.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 47790 MEDAL OF HONOR EA BYPASS\n\nPlay from Steam.\n"
-  },
-  {
     "id": "49540-bypass-for-aliens-colonial-marines",
     "appId": 49540,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49540/header.jpg?t=1763649735",
@@ -307,5 +246,67 @@
     "version": "1.0",
     "date": "2026-04-30",
     "content": "\n# (1677280) COMPANY OF HEROES 3 DENUV BYPASS\n\n-Run game from Steam\n"
+  },
+  {
+    "id": "1693980-dead-space-remake-denu-bypass",
+    "appId": 1693980,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg?t=1777396576",
+    "title": "(1693980) DEAD SPACE REMAKE DENU BYPASS",
+    "game": "DEAD SPACE REMAKE",
+    "desc": "run game from steam after patch,",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1693980) DEAD SPACE REMAKE DENU BYPASS\n\n-run game from steam after patch,\n-wait for shader complete build.\n"
+  },
+  {
+    "id": "2129530-reanimal-online-co-op",
+    "appId": 2129530,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header_2x.jpg?t=1797617935",
+    "title": "(2129530) REANIMAL ONLINE CO-OP",
+    "game": "REANIMAL",
+    "desc": "Just add friend pass from Steam Store and then play with your friend via normal steam invite",
+    "tags": [
+      "online",
+      "coop"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (2129530) REANIMAL ONLINE CO-OP\n\n-Just add friend pass from Steam Store and then play with your friend via normal steam invite\n\n![Attached Image](assets/2129530-reanimal-online-co-op_1499261977397035098.png)\n"
+  },
+  {
+    "id": "2221920-ubisoft-bypass-for-immortals-fenyx-rising",
+    "appId": 2221920,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg?t=1778099749",
+    "title": "(2221920) UBISOFT BYPASS FOR IMMORTALS FENYX RISING",
+    "game": "IMMORTALS FENYX RISING",
+    "desc": "Open folder and run game from \"scimitarenginewin64vs2017dx11fx.exe\"",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (2221920) UBISOFT BYPASS FOR IMMORTALS FENYX RISING\n\n-Open folder and run game from \"scimitar_engine_win64_vs2017_dx11_fx.exe\"\n"
+  },
+  {
+    "id": "629820-maneater-denuv-bypass",
+    "appId": 629820,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629820/header.jpg?t=1789673023",
+    "title": "(629820) MANEATER DENUV BYPASS",
+    "game": "MANEATER",
+    "desc": "if cant run from steam, run from binaries/win64 folder,",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (629820) MANEATER DENUV BYPASS\n\n-run game from steam,\n-if cant run from steam, run from binaries/win64 folder,\n-if can, means its only compatible with WIN 11\n"
   }
 ]

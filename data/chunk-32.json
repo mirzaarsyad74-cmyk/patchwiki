@@ -1,65 +1,5 @@
 [
   {
-    "id": "assassin-s-creed-iii-remastered-911400",
-    "appId": 911400,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/911400/header.jpg?t=1786631735",
-    "title": "Assassin's Creed III Remastered Bypass",
-    "game": "Assassin's Creed III Remastered",
-    "desc": "Assassin's Creed III Remastered Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Assassin's Creed III Remastered Bypass\n\n# Assassin's Creed III Remastered Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "dead-island-2-934700",
-    "appId": 934700,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/934700/header.jpg?t=1790170542",
-    "title": "Dead Island 2 Online Fix",
-    "game": "Dead Island 2",
-    "desc": "Dead Island 2 Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Dead Island 2 Online Fix\n\n# Dead Island 2 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "the-dark-pictures-anthology-man-of-medan-939850",
-    "appId": 939850,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/939850/header.jpg?t=1728913265",
-    "title": "The Dark Pictures Anthology: Man of Medan Online Fix",
-    "game": "The Dark Pictures Anthology: Man of Medan",
-    "desc": "The Dark Pictures Anthology: Man of Medan Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# The Dark Pictures Anthology: Man of Medan Online Fix\n\n# The Dark Pictures Anthology: Man of Medan Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "resident-evil-3-952060",
-    "appId": 952060,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg?t=1790215956",
-    "title": "Resident Evil 3 Bypass",
-    "game": "Resident Evil 3",
-    "desc": "Resident Evil 3 Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Resident Evil 3 Bypass\n\n# Resident Evil 3 Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
     "id": "grounded-962130",
     "appId": 962130,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg?t=1768264530",
@@ -304,5 +244,66 @@
     "version": "1.0",
     "date": "2026-08-04",
     "content": "\n# Metaphor: ReFantazio - 2679460\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n\n---\n\nUsing Crack: Voices38\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n5) Play from steam\n\n---\n\n⚠️ **IMPORTANT NOTICE** ⚠️\n\nIf you used the **Hypervisor Bypass** before, please make sure to:\n1. Click **Remove Hypervisor Patch** in SUO.\n2. **Back up your game data** somewhere else first before proceeding\n3. Uninstall Game and at suo > library > gamename > click redownload game\n4. At SUO > Tools > Click  Clear Steam download Cache\n"
+  },
+  {
+    "id": "far-cry-5-552520",
+    "appId": 552520,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552520/0dbbd22689fafc2b5b86996257a8e115ff935e81/header_2x.jpg?t=1792530774",
+    "title": "Far Cry 5 - 552520",
+    "game": "Far Cry 5",
+    "desc": "After Bypass, run game from SUO, choose exe FarCry5.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-02",
+    "content": "\n# Far Cry 5 - 552520\n\nAfter Bypass, run game from SUO, choose exe FarCry5.exe\n\n![Attached Image](assets/far-cry-5-552520_1533373335499440239.png)\n"
+  },
+  {
+    "id": "no-man-s-sky-275850",
+    "appId": 275850,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header_2x.jpg?t=1795617043",
+    "title": "No Man's Sky - 275850",
+    "game": "No Man's Sky",
+    "desc": "To be able to play this game, since there are no online patch or bypass.",
+    "tags": [
+      "online",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-02",
+    "content": "\n# No Man's Sky - 275850\n\nTo be able to play this game, since there are no online patch or bypass.\n\nGo to SUO > Library > No Man Sky > Enable Online Function.\n\nFully unlock but single player only.\n"
+  },
+  {
+    "id": "responding-2658040",
+    "appId": 2658040,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2658040/5827a7e5b541d2db05f2b1431670e22c3307b628/header_2x.jpg?t=1790864844",
+    "title": "Responding - 2658040",
+    "game": "Responding",
+    "desc": "To be able to play this game, go to the SUO  Library  find the game Responding  Enable Online Function",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-02",
+    "content": "\n# Responding - 2658040\n\nTo be able to play this game, go to the SUO > Library > find the game Responding > Enable Online Function\n\n-# but this game is shit\n"
+  },
+  {
+    "id": "red-dead-redemption-2668510",
+    "appId": 2668510,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+    "title": "Red Dead Redemption - 2668510",
+    "game": "Red Dead Redemption",
+    "desc": "After Bypass, run game from SUO, choose .exe, choose PlayRDR.exe, or open folder and run game from the folder.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-02",
+    "content": "\n# Red Dead Redemption - 2668510\n\nAfter Bypass, run game from SUO, choose .exe, choose PlayRDR.exe, or open folder and run game from the folder.\n\n![Attached Image](assets/red-dead-redemption-2668510_1533374516762382407.png)\n"
   }
 ]
