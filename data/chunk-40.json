@@ -1,20 +1,5 @@
 [
   {
-    "id": "echoes-of-elysium-online-patch-2644050",
-    "appId": 2644050,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2644050/82170d15d8d11b8bfe5408c608b851ad0d6ef376/header_2x.jpg?t=1793743382",
-    "title": "Echoes of Elysium Online Patch  (2644050)",
-    "game": "Echoes of Elysium",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Echoes of Elysium Online Patch  (2644050)\n\ntry run from steam once patch or \nopen game folder & run from Elysium.exe\n"
-  },
-  {
     "id": "fc-26-hypervisor-denuvo-ea-bypass-3405690",
     "appId": 3405690,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header_2x.jpg?t=1789751159",
@@ -313,5 +298,20 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Watch Dogs 2 Ubisoft bypass - 447040\n\n- Download the game\n- After Patching, go to game folder and then go inside `\\SteamLibrary\\steamapps\\common\\Watch_Dogs2\\bin`\n- Start the game through `WatchDogs2.exe`\n- Happy Gaming!\n\n![Attached Image](assets/watch-dogs-2-ubisoft-bypass-447040_1498996428243206264.png)\n"
+  },
+  {
+    "id": "wreckfest-2-1203190",
+    "appId": 1203190,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203190/f0acbaf43e916d6bda1f37537b624eeda4ce93b0/header_alt_assets_11_2x.jpg?t=1797344773",
+    "title": "Wreckfest 2- 1203190",
+    "game": "Wreckfest 2",
+    "desc": "Added Wreckfest 2 online patch update",
+    "tags": [
+      "online"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Wreckfest 2- 1203190\n\nAdded Wreckfest 2 online patch update\n- patch the game\n- after patching, open the game folder\n- run the game from Wreckfest2.exe as admin\n- 1203190\n"
   }
 ]

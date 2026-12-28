@@ -1,20 +1,5 @@
 [
   {
-    "id": "dragonsword-awakening-4570720",
-    "appId": 4570720,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header_2x.jpg?t=1797472374",
-    "title": "DragonSword : Awakening Online Fix",
-    "game": "DragonSword : Awakening",
-    "desc": "DragonSword : Awakening Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# DragonSword : Awakening Online Fix\n\n# DragonSword : Awakening Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "red-flag-4601770",
     "appId": 4601770,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4601770/4869210825909c6206d1e1f630300d06c5ec1709/header_2x.jpg?t=1797777634",
@@ -299,5 +284,20 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Dying Light 2: Reloaded Edition Online Fix\n\n# Dying Light 2: Reloaded Edition Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "soulcalibur-vi-544750",
+    "appId": 544750,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/544750/header.jpg?t=1718967845",
+    "title": "SOULCALIBUR VI Online Fix",
+    "game": "SOULCALIBUR VI",
+    "desc": "SOULCALIBUR VI Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# SOULCALIBUR VI Online Fix\n\n# SOULCALIBUR VI Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

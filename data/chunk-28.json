@@ -1,20 +1,5 @@
 [
   {
-    "id": "nascar-25-3873970",
-    "appId": 3873970,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3873970/5993fe7123701b2a7baa25b60d728dd7787de3bf/header_2x.jpg?t=1766082114",
-    "title": "NASCAR 25 Online Fix",
-    "game": "NASCAR 25",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# NASCAR 25 Online Fix\n\n# NASCAR 25 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "tekken-7-389730",
     "appId": 389730,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389730/header.jpg?t=1765812753",
@@ -298,5 +283,20 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Company of Heroes - Legacy Edition Bypass\n\n# Company of Heroes - Legacy Edition Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "dragonsword-awakening-4570720",
+    "appId": 4570720,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header_2x.jpg?t=1797472374",
+    "title": "DragonSword : Awakening Online Fix",
+    "game": "DragonSword : Awakening",
+    "desc": "DragonSword : Awakening Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# DragonSword : Awakening Online Fix\n\n# DragonSword : Awakening Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

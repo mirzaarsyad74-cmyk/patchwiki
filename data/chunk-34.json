@@ -1,21 +1,5 @@
 [
   {
-    "id": "242760-the-forest",
-    "appId": 242760,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053",
-    "title": "242760 ( The Forest)",
-    "game": "The Forest",
-    "desc": "1. Unlock the game from SUO.",
-    "tags": [
-      "online",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-06-13",
-    "content": "\n# 242760 ( The Forest)\n\n1. Unlock the game from SUO.\n\n2. Download and install as usual.\n\n3. Temporarily disable your antivirus, especially Real-time Protection:\n*Open Windows Security\n*Go to Virus & threat protection\n*Click Manage settings\n*Turn Real-time Protection OFF\n\n4. Apply the online patch.\n\n5. Verify integrity of game files at steam at game properties.\n\n6. Go to your game installation folder:\n*Steam → steamapps → common → The Forest\n*Locate TheForest32.exe\n*Right-click TheForest32.exe → Properties → Compatibility\nTick \"Run this program as an administrator\"\n*Click Apply → OK\n\n7. Launch the game from Steam.\n\n![Attached Image](assets/242760-the-forest_1515383560373276733.png)\n\n---\n\n![Attached Image](assets/242760-the-forest_1515384473313738893.png)\n\n---\n\nSila hold shift bila run exe juga untuk memaksa pop up ni.\n\n![Attached Image](assets/242760-the-forest_1515390327849095278.png)\n"
-  },
-  {
     "id": "company-of-heroes-3-1677280",
     "appId": 1677280,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677280/header.jpg?t=1795631043",
@@ -314,5 +298,20 @@
     "version": "1.0",
     "date": "2026-05-06",
     "content": "\n# 1659040 HITMAN WORLD OF ASSASSINATION\n\nGEGE\n\n---\n\n1. Bypass Game\n2. Play from Steam\n3. The official launcher will pop up\n4. Play as usual, everything already set up by Bypass\n"
+  },
+  {
+    "id": "1702010-sengoku-dynasty",
+    "appId": 1702010,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1702010/16a107028f000149c4a391b2eb4db71bac77c9b5/header_2x.jpg?t=1796976825",
+    "title": "1702010 SENGOKU DYNASTY",
+    "game": "SENGOKU DYNASTY",
+    "desc": "Tutorial and guide for SENGOKU DYNASTY.",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-06",
+    "content": "\n# 1702010 SENGOKU DYNASTY\n\n\n"
   }
 ]

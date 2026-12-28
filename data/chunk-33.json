@@ -1,20 +1,5 @@
 [
   {
-    "id": "the-dark-pictures-anthology-house-of-ashes-1281590",
-    "appId": 1281590,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1281590/header.jpg?t=1728912876",
-    "title": "The Dark Pictures Anthology: House of Ashes - 1281590",
-    "game": "The Dark Pictures Anthology: House of Ashes",
-    "desc": "After bypass, Run game from SUO, choose HouseOfAshes.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-08-02",
-    "content": "\n# The Dark Pictures Anthology: House of Ashes - 1281590\n\nAfter bypass, Run game from SUO, choose HouseOfAshes.exe\n\n![Attached Image](assets/the-dark-pictures-anthology-house-of-ashes-1281590_1533374127728234616.png)\n\n---\n\nThe Dark Pictures Anthology: House of Ashes - 1281590\n"
-  },
-  {
     "id": "1501310-the-ranchers-new-beginning",
     "appId": 1501310,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501310/b8258752d3b30de139ef8d46fab2ca8843cc996a/header_2x.jpg?t=1788946414",
@@ -310,5 +295,21 @@
     "version": "1.0",
     "date": "2026-06-15",
     "content": "\n# BMX Streets - 871540\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click Online patch```\n5) play from steam\n"
+  },
+  {
+    "id": "242760-the-forest",
+    "appId": 242760,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053",
+    "title": "242760 ( The Forest)",
+    "game": "The Forest",
+    "desc": "1. Unlock the game from SUO.",
+    "tags": [
+      "online",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-06-13",
+    "content": "\n# 242760 ( The Forest)\n\n1. Unlock the game from SUO.\n\n2. Download and install as usual.\n\n3. Temporarily disable your antivirus, especially Real-time Protection:\n*Open Windows Security\n*Go to Virus & threat protection\n*Click Manage settings\n*Turn Real-time Protection OFF\n\n4. Apply the online patch.\n\n5. Verify integrity of game files at steam at game properties.\n\n6. Go to your game installation folder:\n*Steam → steamapps → common → The Forest\n*Locate TheForest32.exe\n*Right-click TheForest32.exe → Properties → Compatibility\nTick \"Run this program as an administrator\"\n*Click Apply → OK\n\n7. Launch the game from Steam.\n\n![Attached Image](assets/242760-the-forest_1515383560373276733.png)\n\n---\n\n![Attached Image](assets/242760-the-forest_1515384473313738893.png)\n\n---\n\nSila hold shift bila run exe juga untuk memaksa pop up ni.\n\n![Attached Image](assets/242760-the-forest_1515390327849095278.png)\n"
   }
 ]

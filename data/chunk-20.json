@@ -1,20 +1,5 @@
 [
   {
-    "id": "cuffbust-2592220",
-    "appId": 2592220,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2592220/header.jpg?t=1760535283",
-    "title": "CUFFBUST Online Fix",
-    "game": "CUFFBUST",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# CUFFBUST Online Fix\n\n# CUFFBUST Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "deathwatchers-2599370",
     "appId": 2599370,
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599370/header.jpg?t=1793406811",
@@ -298,5 +283,20 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Gladio Mori Online Fix\n\n# Gladio Mori Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "contractville-2698780",
+    "appId": 2698780,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2698780/1adb47e8aa5c6404f99b5b8be94449f96094bced/header_2x.jpg?t=1798047169",
+    "title": "ContractVille Online Fix",
+    "game": "ContractVille",
+    "desc": "ContractVille Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# ContractVille Online Fix\n\n# ContractVille Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]
