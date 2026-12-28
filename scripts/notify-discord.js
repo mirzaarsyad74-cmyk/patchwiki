@@ -46,6 +46,7 @@ function getChangedTutorials() {
   const prevSynced = getPrevSyncedFilenames();
   const added = [];
   const updated = [];
+  const removed = [];
 
   for (const rawLine of out.split(/\r?\n/)) {
     if (rawLine.length < 4) continue;
@@ -56,7 +57,9 @@ function getChangedTutorials() {
 
     const basename = path.basename(fpath);
     const name = path.basename(fpath, '.md');
-    if (status.includes('?') || status.includes('A')) {
+    if (status.includes('D')) {
+      removed.push(name);
+    } else if (status.includes('?') || status.includes('A')) {
       // Ignore files that were already recorded in discord_sync_state.json
       if (prevSynced.has(basename)) continue;
       added.push(name);
@@ -67,18 +70,18 @@ function getChangedTutorials() {
     }
   }
 
-  return { added, updated };
+  return { added, updated, removed };
 }
 
-function buildMessage(added, updated) {
+function buildMessage(added, updated, removed) {
   const lines = ['**PatchWiki Changelog**'];
 
   if (added.length > 0) {
     lines.push('', '**Added:**');
     for (const item of added) {
       const next = `- ${item}`;
-      if (lines.join('\n').length + next.length + 1 > MAX_LEN - 40) {
-        lines.push(`- ... and ${added.length - lines.filter(l => l.startsWith('- ')).length} more`);
+      if (lines.join('\n').length + next.length + 1 > MAX_LEN - 80) {
+        lines.push('- ... and more');
         break;
       }
       lines.push(next);
@@ -88,6 +91,18 @@ function buildMessage(added, updated) {
   if (updated.length > 0) {
     lines.push('', '**Updated:**');
     for (const item of updated) {
+      const next = `- ${item}`;
+      if (lines.join('\n').length + next.length + 1 > MAX_LEN - 40) {
+        lines.push('- ... and more');
+        break;
+      }
+      lines.push(next);
+    }
+  }
+
+  if (removed.length > 0) {
+    lines.push('', '**Removed:**');
+    for (const item of removed) {
       const next = `- ${item}`;
       if (lines.join('\n').length + next.length + 1 > MAX_LEN) {
         lines.push('- ... and more');
@@ -106,13 +121,13 @@ async function main() {
     return;
   }
 
-  const { added, updated } = getChangedTutorials();
-  if (added.length === 0 && updated.length === 0) {
-    console.log('No new or updated tutorials detected; skipping Discord announcement.');
+  const { added, updated, removed } = getChangedTutorials();
+  if (added.length === 0 && updated.length === 0 && removed.length === 0) {
+    console.log('No new, updated, or removed tutorials detected; skipping Discord announcement.');
     return;
   }
 
-  const content = buildMessage(added, updated);
+  const content = buildMessage(added, updated, removed);
   const url = `${WEBHOOK_URL}${WEBHOOK_URL.includes('?') ? '&' : '?'}thread_id=${encodeURIComponent(THREAD_ID)}`;
 
   const res = await fetch(url, {
@@ -126,7 +141,7 @@ async function main() {
     throw new Error(`Discord webhook failed (${res.status}): ${text}`);
   }
 
-  console.log(`Posted changelog to Discord thread ${THREAD_ID} (${added.length} added, ${updated.length} updated).`);
+  console.log(`Posted changelog to Discord thread ${THREAD_ID} (${added.length} added, ${updated.length} updated, ${removed.length} removed).`);
 }
 
 main().catch(err => {

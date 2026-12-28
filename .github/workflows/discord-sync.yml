@@ -71,7 +71,14 @@ jobs:
             git push origin main || true
           fi
 
-          # Batch commit and split-push all files in tutorials/ in safe chunks (<35MB per commit)
+          # Stage any deleted tutorial files first so deletions/renames mirror Discord
+          git add -u tutorials/ || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Remove deleted/renamed tutorials [skip ci]" || true
+            git push origin main || true
+          fi
+
+          # Batch commit and split-push all remaining files in tutorials/ in safe chunks (<35MB per commit)
           python3 -c "
           import subprocess, os
 

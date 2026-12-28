@@ -9,8 +9,13 @@
  * and saves/overwrites them as .md files inside /tutorials/.
  */
 
-const fs   = require('fs');
-const path = require('path');
+const fs     = require('fs');
+const path   = require('path');
+const crypto = require('crypto');
+
+function hashContent(str) {
+  return crypto.createHash('sha256').update(str || '', 'utf8').digest('hex').slice(0, 16);
+}
 
 // ── Configuration ────────────────────────────────────────────────────────
 const RAW_CHANNELS = process.env.DISCORD_CHANNEL_IDS || process.env.DISCORD_CHANNEL_ID || '1498980524297818142';
@@ -514,13 +519,9 @@ async function processThread(threadId, thread, authHeader, state) {
   const filename = `${safeBase || threadId}.md`;
   const filePath = path.join(TUTORIALS_DIR, filename);
 
-  // Check if up to date unless FORCE_OVERWRITE is set or file is missing
-  if (!FORCE_OVERWRITE && prev && prev.lastEdited === lastEdited && fs.existsSync(filePath)) {
-    return false;
-  }
-
-  console.log(`\nProcessing thread: "${thread.name}" (${threadId})`);
-  await sleep(200);
+  // Note: Always fetch messages so in-place edits of the first message are detected via contentHash
+  console.log(`\nChecking thread: "${thread.name}" (${threadId})`);
+  await sleep(150);
 
   // Fetch messages inside the thread (paginate if > 100)
   let messages = [];
@@ -596,6 +597,24 @@ async function processThread(threadId, thread, authHeader, state) {
   }
 
   const fullContent = bodySections.join('\n\n---\n\n');
+  const contentHash = hashContent(`${gameTitle}\n${fullContent}`);
+
+  // Skip rewrite if exact content and filename match (prevents churn & date-only updates)
+  if (!FORCE_OVERWRITE && prev && prev.contentHash === contentHash && prev.filename === filename && fs.existsSync(filePath)) {
+    // Keep parentId populated for safe deletion tracking
+    prev.parentId = thread.parent_id || prev.parentId || null;
+    return false;
+  }
+
+  // If the thread was renamed, delete its old markdown file so no duplicate remains
+  if (prev && prev.filename && prev.filename !== filename) {
+    const oldPath = path.join(TUTORIALS_DIR, prev.filename);
+    if (fs.existsSync(oldPath)) {
+      fs.unlinkSync(oldPath);
+      console.log(`  Removed renamed old file: tutorials/${prev.filename}`);
+    }
+  }
+
   const detectedTags = detectTags(`${gameTitle} ${fullContent}`);
   const tagsStr = detectedTags.length > 0 ? detectedTags.join(', ') : 'general';
 
@@ -634,6 +653,8 @@ ${fullContent}
 
   state.syncedItems[threadId] = {
     lastEdited,
+    contentHash,
+    parentId: thread.parent_id || prev?.parentId || null,
     filename,
     title: gameTitle,
     appId: appId || null,
@@ -847,6 +868,35 @@ async function main() {
       for (const [threadId, thread] of threadMap.entries()) {
         const updated = await processThread(threadId, thread, authHeader, state);
         if (updated) newOrUpdatedCount++;
+      }
+
+      // Safe 404-verified deletion: remove local guides whose Discord thread was truly deleted
+      if (threadMap.size > 0) {
+        const extraSet = new Set(EXTRA_THREAD_IDS);
+        const activeFilenames = new Set(
+          [...threadMap.values()].map(t => `${sanitizeFilename((t.name || `Guide-${t.id}`).trim()) || t.id}.md`)
+        );
+        for (const [savedId, savedItem] of Object.entries(state.syncedItems)) {
+          if (threadMap.has(savedId) || extraSet.has(savedId)) continue;
+          if (savedItem.parentId && savedItem.parentId !== chanId) continue;
+          try {
+            await discordFetch(`/channels/${savedId}`, authHeader);
+            // Thread still exists (e.g. skipped by pagination cap) — keep it
+          } catch (err) {
+            if (/404|Unknown Channel|10003/i.test(err.message || '')) {
+              if (savedItem.filename && !activeFilenames.has(savedItem.filename)) {
+                const delPath = path.join(TUTORIALS_DIR, savedItem.filename);
+                if (fs.existsSync(delPath)) {
+                  fs.unlinkSync(delPath);
+                  console.log(`  Deleted guide (removed in Discord): tutorials/${savedItem.filename}`);
+                }
+              }
+              delete state.syncedItems[savedId];
+              newOrUpdatedCount++;
+            }
+          }
+          await sleep(150);
+        }
       }
     } else {
       const added = await processTextChannel(chanId, channelInfo || { name: chanId, type: 0 }, authHeader, state);
