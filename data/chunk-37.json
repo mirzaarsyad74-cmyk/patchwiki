@@ -1,50 +1,5 @@
 [
   {
-    "id": "2077750-rennsport",
-    "appId": 2077750,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2077750/0931cfbf05ad8d0fdd8b4f4c5f58b02e5b3f6f4b/header_2x.jpg?t=1797695139",
-    "title": "2077750 RENNSPORT",
-    "game": "RENNSPORT",
-    "desc": "no bypass needed but u need to register account and login using the account in the game",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 2077750 RENNSPORT\n\nno bypass needed but u need to register account and login using the account in the game\nyou will be able to play online with official server\n"
-  },
-  {
-    "id": "2191500-vampire-bloodlord-rising",
-    "appId": 2191500,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2191500/891c979f6475cc4991017678fb4044c6e1b593a2/header_2x.jpg?t=1792681431",
-    "title": "2191500 VAMPIRE: BLOODLORD RISING",
-    "game": "VAMPIRE: BLOODLORD RISING",
-    "desc": "Start game from Steam and then login to epic games",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 2191500 VAMPIRE: BLOODLORD RISING\n\n-After patch\n-Start game from Steam and then login to epic games\n"
-  },
-  {
-    "id": "287700-metal-gear-solid-v-the-phantom-pain",
-    "appId": 287700,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/header.jpg?t=1778872866",
-    "title": "287700 METAL GEAR SOLID V: THE PHANTOM PAIN",
-    "game": "METAL GEAR SOLID V: THE PHANTOM PAIN",
-    "desc": "Patch and then play from steam",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-04",
-    "content": "\n# 287700 METAL GEAR SOLID V: THE PHANTOM PAIN\n\nExclusive for Onennabe\n\nPatch and then play from steam\n\n![Attached Image](assets/287700-metal-gear-solid-v-the-phantom-pain_1500854126832255158.png)\n"
-  },
-  {
     "id": "3501070-car-service-together",
     "appId": 3501070,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3501070/aaf24bc15ef0485faa1cd7c6f63bad3543273a4c/header_2x.jpg?t=1793882468",
@@ -307,5 +262,50 @@
     "version": "1.0",
     "date": "2026-05-02",
     "content": "\n# Resident Evil Requiem - 3764200\n\nDownload Game, make sure game auto update is lock. \nthen bypass game, play from steam\n\n---\n\n<:5726toothymaw:1239134161835655198>\n\n---\n\nGot same issues?\n\nDownload [REFramework](https://github.com/praydog/REFramework-nightly/releases/download/nightly-01424-d1461375aee4ec3f313170f8eaad12064eb542d9/REFramework.zip)\n\n• Extract folder and copy/move **dinput8.dll** to game installation Folder and try run game again\n\n![Attached Image](assets/resident-evil-requiem-3764200_1554156829628698684.jpg)\n"
+  },
+  {
+    "id": "1088850-marvel-s-guardians-of-the-galaxy-denuv-bypass",
+    "appId": 1088850,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header_2x.jpg?t=1780588517",
+    "title": "(1088850) MARVEL'S GUARDIANS OF THE GALAXY DENUV BYPASS",
+    "game": "MARVEL'S GUARDIANS OF THE GALAXY",
+    "desc": "tested on win11 build 26100.6725",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1088850) MARVEL'S GUARDIANS OF THE GALAXY DENUV BYPASS\n\n-run game from steam,\n-tested on win11 build 26100.6725\n"
+  },
+  {
+    "id": "1262560-need-for-speed-most-wanted-ea-bypass",
+    "appId": 1262560,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262560/header.jpg?t=1777484382",
+    "title": "(1262560) NEED FOR SPEED MOST WANTED EA BYPASS",
+    "game": "NEED FOR SPEED MOST WANTED",
+    "desc": "After patch, open folder and run the game from NFS13.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1262560) NEED FOR SPEED MOST WANTED EA BYPASS\n\n-After patch, open folder and run the game from NFS13.exe\n"
+  },
+  {
+    "id": "1677280-company-of-heroes-3-denuv-bypass",
+    "appId": 1677280,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677280/header.jpg?t=1795631043",
+    "title": "(1677280) COMPANY OF HEROES 3 DENUV BYPASS",
+    "game": "COMPANY OF HEROES 3",
+    "desc": "Tutorial and guide for COMPANY OF HEROES 3.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-04-30",
+    "content": "\n# (1677280) COMPANY OF HEROES 3 DENUV BYPASS\n\n-Run game from Steam\n"
   }
 ]

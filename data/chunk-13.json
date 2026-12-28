@@ -1,35 +1,5 @@
 [
   {
-    "id": "firefighting-simulator-ignite-1669480",
-    "appId": 1669480,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1669480/8aa875a37e5dfc6d6a7401d7db3b5fc1a860e17a/header_2x.jpg?t=1794473036",
-    "title": "Firefighting Simulator: Ignite Online Fix",
-    "game": "Firefighting Simulator: Ignite",
-    "desc": "Firefighting Simulator: Ignite Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Firefighting Simulator: Ignite Online Fix\n\n# Firefighting Simulator: Ignite Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "gundam-breaker-4-1672500",
-    "appId": 1672500,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672500/header.jpg?t=1788195356",
-    "title": "GUNDAM BREAKER 4 Online Fix",
-    "game": "GUNDAM BREAKER 4",
-    "desc": "GUNDAM BREAKER 4 Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# GUNDAM BREAKER 4 Online Fix\n\n# GUNDAM BREAKER 4 Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "prophunter-1682050",
     "appId": 1682050,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1682050/header.jpg?t=1798116768",
@@ -300,5 +270,35 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# STAR WARS Jedi: Survivor™ Bypass\n\n# STAR WARS Jedi: Survivor™ Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
+  },
+  {
+    "id": "dragon-ball-sparking-zero-1790600",
+    "appId": 1790600,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg?t=1785726916",
+    "title": "DRAGON BALL: Sparking! ZERO Online Fix",
+    "game": "DRAGON BALL: Sparking! ZERO",
+    "desc": "DRAGON BALL: Sparking! ZERO Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# DRAGON BALL: Sparking! ZERO Online Fix\n\n# DRAGON BALL: Sparking! ZERO Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "haste-1796470",
+    "appId": 1796470,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1796470/header_2x.jpg?t=1775640343",
+    "title": "Haste Online Fix",
+    "game": "Haste",
+    "desc": "2. Click \"ONLINE PATCH\"",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Haste Online Fix\n\n# Haste Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

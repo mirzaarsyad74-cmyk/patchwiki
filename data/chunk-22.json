@@ -1,35 +1,5 @@
 [
   {
-    "id": "assassin-s-creed-freedom-cry-277590",
-    "appId": 277590,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/277590/header.jpg?t=1747656414",
-    "title": "Assassin's Creed Freedom Cry Bypass",
-    "game": "Assassin's Creed Freedom Cry",
-    "desc": "Assassin's Creed Freedom Cry Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Assassin's Creed Freedom Cry Bypass\n\n# Assassin's Creed Freedom Cry Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "bunker-invaders-2780470",
-    "appId": 2780470,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2780470/038bb371bf5acbe38a2d254f13b6b23fabba3923/header_2x.jpg?t=1792953642",
-    "title": "Bunker Invaders Online Fix",
-    "game": "Bunker Invaders",
-    "desc": "Bunker Invaders Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Bunker Invaders Online Fix\n\n# Bunker Invaders Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "revenge-of-the-savage-planet-2787320",
     "appId": 2787320,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2787320/fe9c6fb0fc03a8f6884bca5662bab35f2d6a4824/header_2x.jpg?t=1766069600",
@@ -298,5 +268,35 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Gang Beasts Online Fix\n\n# Gang Beasts Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "tabletop-simulator-286160",
+    "appId": 286160,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header_2x.jpg?t=1798089698",
+    "title": "Tabletop Simulator Online Fix",
+    "game": "Tabletop Simulator",
+    "desc": "Tabletop Simulator Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Tabletop Simulator Online Fix\n\n# Tabletop Simulator Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "descending-the-woods-2868070",
+    "appId": 2868070,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868070/header.jpg?t=1737026666",
+    "title": "Descending The Woods Online Fix",
+    "game": "Descending The Woods",
+    "desc": "Descending The Woods Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Descending The Woods Online Fix\n\n# Descending The Woods Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

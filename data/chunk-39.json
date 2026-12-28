@@ -1,50 +1,5 @@
 [
   {
-    "id": "1413480-shin-megami-tensei-iii-nocturne-hd-remaster-denu-bypass",
-    "appId": 1413480,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413480/header.jpg?t=1798073197",
-    "title": "(1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS",
-    "game": "SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER",
-    "desc": "Tutorial and guide for SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (1413480) SHIN MEGAMI TENSEI III NOCTURNE HD REMASTER DENU BYPASS\n\n-run game from steam\n"
-  },
-  {
-    "id": "1430190-killing-floor-3",
-    "appId": 1430190,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1430190/a3d5b0b99c0b8d9de05981eae96e16acf8a8cd48/header_alt_assets_4_2x.jpg?t=1797884903",
-    "title": "(1430190) KILLING FLOOR 3",
-    "game": "KILLING FLOOR 3",
-    "desc": "Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder,",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (1430190) KILLING FLOOR 3\n\n-Run Killing Floor 3 from inside folder after patching bypass, its inside Binaries/Win64 folder, \n\n-run Nightfallclient_win64_shipping.exe\n\n![Attached Image](assets/1430190-killing-floor-3_1499095294632263750.png)\n\n---\n\n- Use Manifest Pinning from CloudRedirect in order to use bypass the online requirements\n\n---\n\n- or use entirely standalone\n"
-  },
-  {
-    "id": "228200-company-of-heroes-bypass",
-    "appId": 228200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228200/header.jpg?t=1777996337",
-    "title": "(228200) COMPANY OF HEROES BYPASS",
-    "game": "COMPANY OF HEROES",
-    "desc": "Open folder after patch and run from RelicCOH.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# (228200) COMPANY OF HEROES BYPASS\n\n-Open folder after patch and run from RelicCOH.exe\n"
-  },
-  {
     "id": "2951630-total-war-pharaoh-dynasties-denu-bypass",
     "appId": 2951630,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2951630/header.jpg?t=1763648466",
@@ -301,5 +256,52 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Assassin's Creed Syndicate - 368500\n\n- Turn off Anti-virus or exclude the game folder from windows Defender or anti-virus\n- Start the game from Steam or inside the game folder\n- at the `Press Any Key to continue` sometimes will hang, you will have to end task i task manager\n- then try again, tips: wait for few seconds or around 20seconds before click any key to continue\n"
+  },
+  {
+    "id": "beamng-drive-284160-multiplayer-mod-tutorial",
+    "appId": 284160,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header_2x.jpg?t=1797333371",
+    "title": "BeamNG.Drive - 284160 Multiplayer mod tutorial",
+    "game": "BeamNG.Drive",
+    "desc": "1. Launch the game in single player first, play for a bit.",
+    "tags": [
+      "coop"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# BeamNG.Drive - 284160 Multiplayer mod tutorial\n\n1. Launch the game in single player first, play for a bit.\n2. Then next step is go to game installation folder, launch `BeamMP-Launcher.exe`\n3. It will do some installation for Multiplayer mod.\n4. Then the normal BeamNG.drive game launcher will show up.\n5. Play the game! Enjoy!\n"
+  },
+  {
+    "id": "call-of-duty-black-ops-cold-war-1985810",
+    "appId": 1985810,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/header.jpg?t=1780964053",
+    "title": "Call of Duty: Black Ops Cold War - 1985810",
+    "game": "Call of Duty: Black Ops Cold War",
+    "desc": "2. From Steam Unlock, click Play, choose exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Call of Duty: Black Ops Cold War - 1985810\n\n1. Bypass Game\n2. From Steam Unlock, click Play, choose exe\n3. Launch using  BlackOpsColdWar.exe\n"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-iii-3595270",
+    "appId": 3595270,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/7d0f21912a075c33bbb5ea558100e187ceb234ac/header_2x.jpg?t=1778886604",
+    "title": "Call of Duty: Modern Warfare III - 3595270",
+    "game": "Call of Duty: Modern Warfare III",
+    "desc": "Firstly, make sure the path on where you put the game folder is short and doesn't contain non latin characters or symbols to avoid issues with game launching.",
+    "tags": [
+      "bypass",
+      "coop",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Call of Duty: Modern Warfare III - 3595270\n\n- Firstly, make sure the path on where you put the game folder is short and doesn't contain non latin characters or symbols to avoid issues with game launching.\n- Extract everything in this archive into where you installed the game.\n- Start the game ONLY FROM !start_cod23.bat (for MP) or !start_sp23.bat (for SP) and keep the console window open until it closes by itself when you close the game.\n- If running either *.bat doesn't do anything, read the 1st step again (or check bootstrapper.log).\n\n![Attached Image](assets/call-of-duty-modern-warfare-iii-3595270_1499023253304246353.png)\n\n---\n\n## **How To Bypass**\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n\n## **Launch Option (From Folder Only)**\n1) !start_cod23.bat (for MP)\n2) !start_sp23.bat (for SP)\n\nMP: Multiplayer (online)\n​SP: Singleplayer \n\n```keep the console window open until it closes```\n"
   }
 ]

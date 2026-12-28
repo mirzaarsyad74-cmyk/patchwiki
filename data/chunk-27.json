@@ -1,35 +1,5 @@
 [
   {
-    "id": "sniper-ghost-warrior-34830",
-    "appId": 34830,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34830/header.jpg?t=1728377870",
-    "title": "Sniper: Ghost Warrior Bypass",
-    "game": "Sniper: Ghost Warrior",
-    "desc": "Sniper: Ghost Warrior Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Sniper: Ghost Warrior Bypass\n\n# Sniper: Ghost Warrior Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
-    "id": "stellar-blade-3489700",
-    "appId": 3489700,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3489700/header_2x.jpg?t=1776466244",
-    "title": "Stellar Blade™ Bypass",
-    "game": "Stellar Blade™",
-    "desc": "Stellar Blade™ Bypass",
-    "tags": [
-      "bypass"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Stellar Blade™ Bypass\n\n# Stellar Blade™ Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
-  },
-  {
     "id": "naruto-shippuden-ultimate-ninja-storm-4-349040",
     "appId": 349040,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/349040/header.jpg?t=1703080866",
@@ -298,5 +268,35 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Shift At Midnight Online Fix\n\n# Shift At Midnight Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "dark-souls-iii-374320",
+    "appId": 374320,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg?t=1748630784",
+    "title": "DARK SOULS™ III Online Fix",
+    "game": "DARK SOULS™ III",
+    "desc": "DARK SOULS™ III Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# DARK SOULS™ III Online Fix\n\n# DARK SOULS™ III Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "together-moon-escape-3744430",
+    "appId": 3744430,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3744430/2b1989c2b09a474a13a9dc3db410248ad9fc04e4/header_2x.jpg?t=1778172724",
+    "title": "Together: Moon Escape Online Fix",
+    "game": "Together: Moon Escape",
+    "desc": "Together: Moon Escape Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Together: Moon Escape Online Fix\n\n# Together: Moon Escape Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
   }
 ]

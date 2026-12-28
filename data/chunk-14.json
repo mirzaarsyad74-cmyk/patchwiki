@@ -1,35 +1,5 @@
 [
   {
-    "id": "dragon-ball-sparking-zero-1790600",
-    "appId": 1790600,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg?t=1785726916",
-    "title": "DRAGON BALL: Sparking! ZERO Online Fix",
-    "game": "DRAGON BALL: Sparking! ZERO",
-    "desc": "DRAGON BALL: Sparking! ZERO Online Fix",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# DRAGON BALL: Sparking! ZERO Online Fix\n\n# DRAGON BALL: Sparking! ZERO Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
-    "id": "haste-1796470",
-    "appId": 1796470,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1796470/header_2x.jpg?t=1775640343",
-    "title": "Haste Online Fix",
-    "game": "Haste",
-    "desc": "2. Click \"ONLINE PATCH\"",
-    "tags": [
-      "online"
-    ],
-    "author": "ProSub",
-    "version": "1.0",
-    "date": "2026-08-11",
-    "content": "\n# Haste Online Fix\n\n# Haste Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
-  },
-  {
     "id": "mega-man-battle-network-legacy-collection-vol-1-1798010",
     "appId": 1798010,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798010/header.jpg?t=1769126434",
@@ -298,5 +268,35 @@
     "version": "1.0",
     "date": "2026-08-11",
     "content": "\n# Absolum Online Fix\n\n# Absolum Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "tears-of-metal-1913120",
+    "appId": 1913120,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1913120/9c62adaca165c8bc1a78990419e2cb35dd940b6b/header_2x.jpg?t=1791307030",
+    "title": "Tears of Metal Online Fix",
+    "game": "Tears of Metal",
+    "desc": "Tears of Metal Online Fix",
+    "tags": [
+      "online"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Tears of Metal Online Fix\n\n# Tears of Metal Online Fix\n\n### Instructions\n1. Install game\n2. Click \"ONLINE PATCH\"\n3. Run game from Steam or direct file exe\n"
+  },
+  {
+    "id": "demonologist-1929610",
+    "appId": 1929610,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1929610/header.jpg?t=1793873283",
+    "title": "Demonologist Bypass",
+    "game": "Demonologist",
+    "desc": "1. Download the game from Steam.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "ProSub",
+    "version": "1.0",
+    "date": "2026-08-11",
+    "content": "\n# Demonologist Bypass\n\n# Demonologist Bypass\n\n### Instructions\n1. Download the game from Steam.\n2. Click **Bypass Game** in Steam Unlock.\n3. Launch the game normally.\n4. Enjoy!\n"
   }
 ]

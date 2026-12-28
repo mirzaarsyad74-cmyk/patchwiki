@@ -1,53 +1,5 @@
 [
   {
-    "id": "appid-812140-assassins-creed-odyssey",
-    "appId": 812140,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
-    "title": "AppID : 812140 (Assassins Creed Odyssey)",
-    "game": "AppID (Assassins Creed Odyssey)",
-    "desc": "3. click !RUNTHIS from inside game folder",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-11",
-    "content": "\n# AppID : 812140 (Assassins Creed Odyssey)\n\nAssassin's Creed Odyssey\n\n1. Bypass Game\n2. Open game folder \n3. click !RUN_THIS from inside game folder\n4. wait for 2GB download, if download is slow, on WARP and try again.\n5. Total parts is 22 parts of .rar file.\n\nRUN GAME FROM STEAM after complete\n\n![Attached Image](assets/appid-812140-assassins-creed-odyssey_1503426079912886272.png)\n"
-  },
-  {
-    "id": "split-fiction-co-op",
-    "appId": null,
-    "poster": null,
-    "title": "SPLIT FICTION CO-OP",
-    "game": "SPLIT FICTION CO-OP",
-    "desc": "Bypass Game after download",
-    "tags": [
-      "online",
-      "bypass",
-      "coop"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-10",
-    "content": "\n# SPLIT FICTION CO-OP\n\n# SPLIT FICTION ONLINE CO-OP\n- Bypass Game after download\n- Now go to Split Fiction Steam store page\n- Add Friend's Pass to your Library (Ignore the error)\n- Run the game through Steam\n- Host Steam game and invite your friend\n\n![Attached Image](assets/split-fiction-co-op_1502954283832971284.png)\n"
-  },
-  {
-    "id": "bus-bound-2095420",
-    "appId": 2095420,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2095420/9803e0013dffba0e3e2577691ec09196046bce99/header_2x.jpg?t=1790865564",
-    "title": "Bus Bound - 2095420",
-    "game": "Bus Bound",
-    "desc": "Tutorial and guide for Bus Bound.",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-07",
-    "content": "\n# Bus Bound - 2095420\n\n- Added online patch\n- Download game\n- Bypass Game\n"
-  },
-  {
     "id": "gamble-with-your-friends-3892270",
     "appId": 3892270,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3892270/395e6d7972474333a698b26f8aa5597bf38109a1/header_2x.jpg?t=1797262261",
@@ -304,5 +256,50 @@
     "version": "1.0",
     "date": "2026-05-05",
     "content": "\n# 1506830 FIFA 22 BYPASS\n\n-After patching, open folder and start game using FIFA22.exe\n"
+  },
+  {
+    "id": "2055290-sonic-colors-ultimate",
+    "appId": 2055290,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2055290/header.jpg?t=1785747980",
+    "title": "2055290 SONIC COLORS: ULTIMATE",
+    "game": "SONIC COLORS: ULTIMATE",
+    "desc": "After patching, open folder and find exec folder and start game using SonicColorsUltimate.exe",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 2055290 SONIC COLORS: ULTIMATE\n\n- After patching, open folder and find exec folder and start game using SonicColorsUltimate.exe\n"
+  },
+  {
+    "id": "221100-dayz-priv8-server-online",
+    "appId": 221100,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+    "title": "221100 DAYZ PRIV8 SERVER ONLINE",
+    "game": "DAYZ PRIV8 SERVER",
+    "desc": "Open game folder after patching",
+    "tags": [
+      "general"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 221100 DAYZ PRIV8 SERVER ONLINE\n\n-Open game folder after patching\n\n-use DayZavr Dayz.exe to run the private server host\nregister and play using the launcher.\n"
+  },
+  {
+    "id": "2215260-scott-pilgrim-vs-the-world-bypass",
+    "appId": 2215260,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215260/header.jpg?t=1777993684",
+    "title": "2215260  SCOTT PILGRIM VS THE WORLD BYPASS",
+    "game": "SCOTT PILGRIM VS THE WORLD",
+    "desc": "After patching, open folder and start game using Scott.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 2215260  SCOTT PILGRIM VS THE WORLD BYPASS\n\n-After patching, open folder and start game using Scott.exe\n"
   }
 ]
