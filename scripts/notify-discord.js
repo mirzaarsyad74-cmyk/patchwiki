@@ -11,8 +11,24 @@ const WEBHOOK_URL = (process.env.DISCORD_WEBHOOK_URL || '').trim();
 const THREAD_ID = (process.env.DISCORD_ANNOUNCE_THREAD_ID || '1586415320317427945').trim();
 const MAX_LEN = 1900;
 
+function isRealContentChange(fpath) {
+  try {
+    const diff = execSync(`git diff HEAD -- ${JSON.stringify(fpath)}`, { encoding: 'utf8' });
+    const changed = diff
+      .split(/\r?\n/)
+      .filter(l => (l.startsWith('+') && !l.startsWith('+++')) || (l.startsWith('-') && !l.startsWith('---')))
+      .map(l => l.slice(1).trim())
+      .filter(Boolean);
+    if (changed.length === 0) return false;
+    // Ignore changes that only touch frontmatter date/version/desc
+    return changed.some(l => !/^(date|version|syncedAt)\s*:/i.test(l));
+  } catch {
+    return true;
+  }
+}
+
 function getChangedTutorials() {
-  const out = execSync('git status --porcelain tutorials/', { encoding: 'utf8' });
+  const out = execSync('git -c core.quotepath=false status --porcelain tutorials/', { encoding: 'utf8' });
   const added = [];
   const updated = [];
 
@@ -27,7 +43,9 @@ function getChangedTutorials() {
     if (status.includes('?') || status.includes('A')) {
       added.push(name);
     } else if (status.includes('M')) {
-      updated.push(name);
+      if (isRealContentChange(fpath)) {
+        updated.push(name);
+      }
     }
   }
 
