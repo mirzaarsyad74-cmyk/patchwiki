@@ -74,12 +74,6 @@ Wand Pro / Impulse / FlingTrainer
 
 ---
 
-# How To Update Patches In Wand
-
-![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582008545056915509.gif)
-
----
-
 Got this error? Make sure you install SUO before using it.
 
 ![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1582017495965900820.png)
@@ -147,18 +141,18 @@ Install **Cookie-Editor** from the Chrome Web Store:
 
 ---
 
-How To download Using Nexus Downloader
+# **How To download Using Nexus Downloader**
 
 ![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205171485548695.gif)
 
 ---
 
-How To Download Nexus Collection in Nexus Downloader
+# **How To Download Nexus Collection in Nexus Downloader**
 
 ![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585205968424276029.gif)
 
 ---
 
-V2.4.7
+# **How To Update Patches In Wand(V2.5.0+)**
 
-[Download WandPro.exe (4.2 MB)](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1585206902315556944.exe)
+![Attached Image](assets/wand-pro-impulse-flingtrainer-nexus-downloader_1586605890763624458.gif)
