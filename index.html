@@ -7,6 +7,8 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>PatchWiki — Online Patch & Game Bypass Guides</title>
+<link rel="icon" href="steamunlock_wannabe.ico" type="image/x-icon">
+<link rel="shortcut icon" href="steamunlock_wannabe.ico" type="image/x-icon">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <!-- marked.js for markdown rendering -->
@@ -1820,8 +1822,19 @@ function navigate(page, id) {
   const nb = document.getElementById("nav-" + page);
   if (nb) nb.classList.add("active");
 
-  if (page === "home") renderGrid(tutorials);
-  if (page === "read" && id) renderReader(id); // async, non-blocking
+  if (page === "home") {
+    if (window.location.hash && window.location.hash !== '#') {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    renderGrid(tutorials);
+  }
+  if (page === "read" && id) {
+    const readHash = '#read/' + encodeURIComponent(id);
+    if (window.location.hash !== readHash) {
+      history.replaceState(null, '', readHash);
+    }
+    renderReader(id); // async, non-blocking
+  }
   if (page === "docs") renderDocs(id || "index.md");
   if (page === "about") renderAbout();
 
