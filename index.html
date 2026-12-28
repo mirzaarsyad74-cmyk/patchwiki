@@ -1030,6 +1030,72 @@
     min-height: 400px;
   }
 
+  /* ── FLOATING ACTION BUTTON (FAB) ── */
+  .fab-wrap {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 900;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .fab-main {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--cyan);
+    background: var(--bg2);
+    color: var(--cyan);
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+    display: grid;
+    place-items: center;
+    transition: transform 0.2s, background 0.15s;
+  }
+  .fab-main:hover { background: var(--cyan-dim); }
+  .fab-wrap.open .fab-main { transform: rotate(45deg); }
+  .fab-menu {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+  .fab-wrap.open .fab-menu { display: flex; }
+  .fab-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 99px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    transition: border-color 0.15s, color 0.15s;
+    white-space: nowrap;
+  }
+  .fab-item:hover { border-color: var(--cyan); color: var(--cyan); }
+  #gt-box {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 78px;
+    z-index: 950;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 8px 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  }
+  #gt-box.open { display: block; }
+
   /* Responsive */
   @media(max-width: 640px) {
     .header-inner { gap: 16px; }
@@ -1233,6 +1299,18 @@
 </div>
 
 <!-- ── TOAST ── -->
+<!-- ── FLOATING ACTION BUTTON (FAB) ── -->
+<div id="gt-box"><div id="google_translate_element"></div></div>
+<div class="fab-wrap" id="fab-wrap">
+  <button class="fab-main" title="Quick Actions" onclick="document.getElementById('fab-wrap').classList.toggle('open')">＋</button>
+  <div class="fab-menu">
+    <button class="fab-item" onclick="fabSearch()">🔍 Search</button>
+    <button class="fab-item" onclick="window.scrollTo({top:0,behavior:'smooth'});document.getElementById('fab-wrap').classList.remove('open')">⬆️ Scroll Up</button>
+    <button class="fab-item" onclick="fabTranslate()">🌐 Translate Page</button>
+    <button class="fab-item" onclick="navigate('docs','index.md');document.getElementById('fab-wrap').classList.remove('open')">📘 SUO Guide</button>
+  </div>
+</div>
+
 <div class="toast" id="toast">
   <span class="toast-icon" id="toast-icon">✅</span>
   <span id="toast-msg"></span>
@@ -2356,6 +2434,34 @@ This wiki is a **fully static GitHub Pages site** — no server, no database. Tu
 
 Open an issue on GitHub or reach us on Discord.
   `);
+}
+
+// ─── FAB ACTIONS ───────────────────────────────────────────────
+function fabSearch() {
+  document.getElementById('fab-wrap').classList.remove('open');
+  const activePage = document.querySelector('.page.active');
+  if (!activePage || activePage.id !== 'page-home') navigate('home');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  setTimeout(() => {
+    const inp = document.getElementById('search-input');
+    if (inp) inp.focus();
+  }, 150);
+}
+
+let gtLoaded = false;
+function fabTranslate() {
+  document.getElementById('fab-wrap').classList.remove('open');
+  const box = document.getElementById('gt-box');
+  box.classList.toggle('open');
+  if (!gtLoaded) {
+    gtLoaded = true;
+    window.googleTranslateElementInit = () => {
+      new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
+    };
+    const s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    document.body.appendChild(s);
+  }
 }
 
 // ─── TOAST ─────────────────────────────────────────────────────
