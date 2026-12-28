@@ -338,6 +338,13 @@ function build() {
     console.log(`Copied assets to dist/assets`);
   }
 
+  const docsSrc = path.join(ROOT_DIR, 'docs');
+  const docsDist = path.join(DIST_DIR, 'docs');
+  if (fs.existsSync(docsSrc)) {
+    fs.cpSync(docsSrc, docsDist, { recursive: true });
+    console.log(`Copied docs to dist/docs`);
+  }
+
   const icoSrc = path.join(ROOT_DIR, 'steamunlock_wannabe.ico');
   if (fs.existsSync(icoSrc)) {
     fs.copyFileSync(icoSrc, path.join(DIST_DIR, 'steamunlock_wannabe.ico'));
