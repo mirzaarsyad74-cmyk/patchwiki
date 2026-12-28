@@ -1595,6 +1595,39 @@ function tagHTML(t) {
   return `<span class="tag ${d.cls}">${d.label}</span>`;
 }
 
+function getPosterCandidates(appId) {
+  const id = encodeURIComponent(appId);
+  return [
+    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
+    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/header.jpg`,
+    `https://cdn.akamai.steamstatic.com/steam/apps/${id}/header.jpg`,
+    `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
+    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/capsule_616x353.jpg`,
+    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/capsule_616x353.jpg`,
+    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`,
+    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/library_600x900.jpg`,
+    'steamunlock_wannabe.ico'
+  ];
+}
+
+function nextPosterFallback(img, appId) {
+  const list = getPosterCandidates(appId);
+  const idx = parseInt(img.dataset.fbIdx || '0', 10) + 1;
+  if (idx >= list.length) {
+    img.onerror = null;
+    img.src = 'steamunlock_wannabe.ico';
+    img.classList.add('is-fallback');
+    return;
+  }
+  img.dataset.fbIdx = String(idx);
+  const nextUrl = list[idx];
+  if (nextUrl === 'steamunlock_wannabe.ico') {
+    img.onerror = null;
+    img.classList.add('is-fallback');
+  }
+  img.src = nextUrl;
+}
+
 function renderGrid(list) {
   const grid = document.getElementById('tutorial-grid');
   let q = document.getElementById('search-input').value.trim().toLowerCase();
@@ -1635,7 +1668,7 @@ function renderGrid(list) {
     <div class="tutorial-card" onclick="navigate('read','${t.id}')">
       <div class="card-poster-wrap">
         <img class="card-poster${isFallbackCls}" src="${posterUrl}" alt="${escHtml(t.game || t.title || '')}" loading="lazy"
-             onerror="this.onerror=null;this.src='steamunlock_wannabe.ico';this.classList.add('is-fallback');">
+             data-fb-idx="0" onerror="nextPosterFallback(this,'${t.appId || ''}')">
         ${appBadge}
       </div>
       <div class="card-body">
