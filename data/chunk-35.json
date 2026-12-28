@@ -2,6 +2,7 @@
   {
     "id": "appid-812140-assassins-creed-odyssey",
     "appId": 812140,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
     "title": "AppID : 812140 (Assassins Creed Odyssey)",
     "game": "AppID (Assassins Creed Odyssey)",
     "desc": "3. click !RUNTHIS from inside game folder",
@@ -16,6 +17,7 @@
   {
     "id": "split-fiction-co-op",
     "appId": null,
+    "poster": null,
     "title": "SPLIT FICTION CO-OP",
     "game": "SPLIT FICTION CO-OP",
     "desc": "Bypass Game after download",
@@ -32,6 +34,7 @@
   {
     "id": "bus-bound-2095420",
     "appId": 2095420,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2095420/9803e0013dffba0e3e2577691ec09196046bce99/header_2x.jpg?t=1790865564",
     "title": "Bus Bound - 2095420",
     "game": "Bus Bound",
     "desc": "Tutorial and guide for Bus Bound.",
@@ -47,6 +50,7 @@
   {
     "id": "gamble-with-your-friends-3892270",
     "appId": 3892270,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3892270/395e6d7972474333a698b26f8aa5597bf38109a1/header_2x.jpg?t=1797262261",
     "title": "Gamble With Your Friends - 3892270",
     "game": "Gamble With Your Friends",
     "desc": "Tutorial and guide for Gamble With Your Friends.",
@@ -62,6 +66,7 @@
   {
     "id": "rest-area-simulator-3732960",
     "appId": 3732960,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3732960/cd47f627122d6110739e99ca93b3713e426d3b3c/header_2x.jpg?t=1796651664",
     "title": "Rest Area Simulator - 3732960",
     "game": "Rest Area Simulator",
     "desc": "Tutorial and guide for Rest Area Simulator.",
@@ -77,6 +82,7 @@
   {
     "id": "1222700-a-way-out-bypass",
     "appId": 1222700,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg?t=1777323433",
     "title": "1222700 A WAY OUT BYPASS",
     "game": "A WAY OUT",
     "desc": "or Play using https://parsec.app/",
@@ -92,6 +98,7 @@
   {
     "id": "1659040-hitman-world-of-assassination",
     "appId": 1659040,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/c62446d5c95f583a296d7f1b99045a61e2f81dea/header_2x.jpg?t=1798033586",
     "title": "1659040 HITMAN WORLD OF ASSASSINATION",
     "game": "HITMAN WORLD OF ASSASSINATION",
     "desc": "3. The official launcher will pop up",
@@ -106,6 +113,7 @@
   {
     "id": "1702010-sengoku-dynasty",
     "appId": 1702010,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1702010/16a107028f000149c4a391b2eb4db71bac77c9b5/header_2x.jpg?t=1796976825",
     "title": "1702010 SENGOKU DYNASTY",
     "game": "SENGOKU DYNASTY",
     "desc": "Tutorial and guide for SENGOKU DYNASTY.",
@@ -120,6 +128,7 @@
   {
     "id": "243470-watch-dogs",
     "appId": 243470,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243470/header.jpg?t=1739177057",
     "title": "243470 WATCH DOGS",
     "game": "WATCH DOGS",
     "desc": "Tutorial and guide for WATCH DOGS.",
@@ -134,6 +143,7 @@
   {
     "id": "311210-cod-black-ops-3-online-bypass",
     "appId": 311210,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/header.jpg?t=1780963650",
     "title": "311210 COD BLACK OPS 3 ONLINE BYPASS",
     "game": "COD BLACK OPS 3",
     "desc": "311210 COD BLACK OPS 3 ONLINE BYPASS",
@@ -148,6 +158,7 @@
   {
     "id": "939960-far-cry-new-dawn-bypass",
     "appId": 939960,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg?t=1793372426",
     "title": "939960 FAR CRY NEW DAWN BYPASS",
     "game": "FAR CRY NEW DAWN",
     "desc": "Screen might flicker few times. Just press Alt+Tab to the game mulitple times.",
@@ -162,6 +173,7 @@
   {
     "id": "1114150-carx-street-bypass-update-1-10-1",
     "appId": 1114150,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1114150/0934c303e92228bee29d7b0c58a75cc0f4710b2b/header_2x.jpg?t=1797509763",
     "title": "1114150 CARX STREET BYPASS UPDATE 1.10.1",
     "game": "CARX STREET",
     "desc": "After patching, open game folder and run the game from CarX Street.exe",
@@ -176,6 +188,7 @@
   {
     "id": "1134570-f1-2021-bypass-denuv",
     "appId": 1134570,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1134570/header.jpg?t=1683125705",
     "title": "1134570 F1 2021 BYPASS DENUV",
     "game": "F1 2021 DENUV",
     "desc": "Tutorial and guide for F1 2021 DENUV.",
@@ -190,6 +203,7 @@
   {
     "id": "1222680-updated-steps-nfs-heat",
     "appId": 533,
+    "poster": null,
     "title": "1222680 UPDATED STEPS NFS HEAT",
     "game": "UPDATED STEPS NFS HEAT",
     "desc": "Run game from suo ( Steam Unlock Onennabe)",
@@ -204,6 +218,7 @@
   {
     "id": "1222730-star-wars-squadrons-ea-bypass",
     "appId": 1222730,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg?t=1781890166",
     "title": "1222730 STAR WARS: SQUADRONS EA BYPASS",
     "game": "STAR WARS: SQUADRONS",
     "desc": "After patching, open folder and start game using starwarssquadronslauncher.exe",
@@ -218,6 +233,7 @@
   {
     "id": "1250410-microsoft-flight-simulator-2020",
     "appId": 2020,
+    "poster": null,
     "title": "1250410 Microsoft Flight Simulator (2020)",
     "game": "Microsoft Flight Simulator",
     "desc": "After patch, open game folder",
@@ -232,6 +248,7 @@
   {
     "id": "1277400-monster-hunter-stories-2-wings-of-ruin-online",
     "appId": 1277400,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791",
     "title": "1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE",
     "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
     "desc": "After patching, start game from Steam",
@@ -246,6 +263,7 @@
   {
     "id": "1313860-ea-sports-fifa-21-bypass",
     "appId": 1313860,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313860/header.jpg?t=1678115726",
     "title": "1313860 EA SPORTS FIFA 21 BYPASS",
     "game": "EA SPORTS FIFA 21",
     "desc": "Open game folder after patching",
@@ -260,6 +278,7 @@
   {
     "id": "1328660-nsf-hot-pursuit-remastered-denuv-ea-bypass",
     "appId": 1328660,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328660/header.jpg?t=1779987591",
     "title": "1328660 NSF HOT PURSUIT REMASTERED DENUV & EA BYPASS",
     "game": "NSF HOT PURSUIT REMASTERED DENUV &",
     "desc": "After patching, go inside the game foder, start game with NFS11Remastered.exe",
@@ -274,6 +293,7 @@
   {
     "id": "1506830-fifa-22-bypass",
     "appId": 1506830,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1506830/header.jpg?t=1797613399",
     "title": "1506830 FIFA 22 BYPASS",
     "game": "FIFA 22",
     "desc": "After patching, open folder and start game using FIFA22.exe",

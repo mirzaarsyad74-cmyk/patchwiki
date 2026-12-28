@@ -2,6 +2,7 @@
   {
     "id": "wand-wemod-pro",
     "appId": null,
+    "poster": null,
     "title": "Wand/Wemod Pro",
     "game": "Wand/Wemod Pro",
     "desc": "🪄 Wand / WeMod AutoUpdater & Tools",
@@ -16,6 +17,7 @@
   {
     "id": "star-wars-outlaws-2842040",
     "appId": 2842040,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/header_2x.jpg?t=1773407100",
     "title": "Star Wars Outlaws - 2842040",
     "game": "Star Wars Outlaws",
     "desc": "1. Make sure the game version is locked",
@@ -30,6 +32,7 @@
   {
     "id": "general-knowledge",
     "appId": null,
+    "poster": null,
     "title": "#General Knowledge",
     "game": "General Knowledge",
     "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
@@ -46,6 +49,7 @@
   {
     "id": "general-knowledge",
     "appId": null,
+    "poster": null,
     "title": "General Knowledge",
     "game": "General Knowledge",
     "desc": "If you use other controller other than Xbox Controller wired or wireless, if the game doesnt detect, download DS4Windows https://ds4windows.com/download/ryochan",
@@ -61,6 +65,7 @@
   {
     "id": "suo-remote",
     "appId": null,
+    "poster": null,
     "title": "SUO Remote",
     "game": "SUO Remote",
     "desc": "ONLINE ONLY, if you go OFFLINE, game will turn purchase.",
@@ -76,6 +81,7 @@
   {
     "id": "minecraft-dungeon-2-1912410",
     "appId": 1912410,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/86cbba83c1aaffa0b0efa4197ce29c2264ea9dc2/header_2x.jpg?t=1796114035",
     "title": "Minecraft Dungeon 2 - 1912410",
     "game": "Minecraft Dungeon 2",
     "desc": "Make sure Game Already Locked Version(by default is locked)",
@@ -91,6 +97,7 @@
   {
     "id": "test-480",
     "appId": 480,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480/header.jpg",
     "title": "test - 480",
     "game": "test",
     "desc": "Tutorial and guide for test.",
@@ -105,6 +112,7 @@
   {
     "id": "dying-light-the-beast-3008130",
     "appId": 3008130,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header_2x.jpg?t=1797517442",
     "title": "Dying Light: The Beast - 3008130",
     "game": "Dying Light: The Beast",
     "desc": "1. Download EPIC Games Store at https://store.epicgames.com/",
@@ -119,6 +127,7 @@
   {
     "id": "ace-combat-8-wings-of-theve-2288380",
     "appId": 2288380,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288380/header.jpg?t=1722249454",
     "title": "ACE COMBAT 8: WINGS OF THEVE - 2288380",
     "game": "ACE COMBAT 8: WINGS OF THEVE",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
@@ -135,6 +144,7 @@
   {
     "id": "fc-27-4080220",
     "appId": 4080220,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header_2x.jpg?t=1797596813",
     "title": "FC 27 - 4080220",
     "game": "FC 27",
     "desc": "⚠️ Before Downloading game at steam make sure game already lock version at SUO",
@@ -151,6 +161,7 @@
   {
     "id": "dragon-s-dogma-2-2054970",
     "appId": 2054970,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
     "title": "Dragon's Dogma 2- 2054970",
     "game": "Dragon's Dogma 2",
     "desc": "1. Close down steam completely, exit Steam client",
@@ -165,6 +176,7 @@
   {
     "id": "onimusha-way-of-the-sword-2638890",
     "appId": 2638890,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header_2x.jpg?t=1797296491",
     "title": "Onimusha: Way of the Sword - 2638890",
     "game": "Onimusha: Way of the Sword",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
@@ -181,6 +193,7 @@
   {
     "id": "planet-coaster-493340",
     "appId": 493340,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg?t=1782480201",
     "title": "PLANET COASTER - 493340",
     "game": "PLANET COASTER",
     "desc": "2. Click Bypass Game once installed.",
@@ -195,6 +208,7 @@
   {
     "id": "halo-campaign-evolved-bypass-2806050",
     "appId": 2806050,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header_2x.jpg?t=1797357606",
     "title": "Halo: Campaign Evolved Bypass : 2806050",
     "game": "Halo: Campaign Evolved",
     "desc": "1) Download the game from Steam.",
@@ -209,6 +223,7 @@
   {
     "id": "need-for-speed-undercover-17430",
     "appId": 17430,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17430/header.jpg?t=1633450349",
     "title": "Need for Speed: Undercover - 17430",
     "game": "Need for Speed: Undercover",
     "desc": "Bypass the game, run game from folder or SUO choose .exe, run from nfs.exe",
@@ -223,6 +238,7 @@
   {
     "id": "call-of-duty-world-at-war-10090",
     "appId": 10090,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10090/header.jpg?t=1780962495",
     "title": "Call of Duty: World at War - 10090",
     "game": "Call of Duty: World at War",
     "desc": "The bypass is working for solo game, online coop is not tested, but you can read the README  COD WAW ONLINE CRACK.txt",
@@ -239,6 +255,7 @@
   {
     "id": "hollow-knight-silksong-1030300",
     "appId": 1030300,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header_2x.jpg?t=1797001238",
     "title": "Hollow Knight: Silksong Online Fix",
     "game": "Hollow Knight: Silksong",
     "desc": "Hollow Knight: Silksong Online Fix",
@@ -253,6 +270,7 @@
   {
     "id": "earth-defense-force-iron-rain-1039890",
     "appId": 1039890,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1039890/header.jpg?t=1782115834",
     "title": "EARTH DEFENSE FORCE: IRON RAIN Online Fix",
     "game": "EARTH DEFENSE FORCE: IRON RAIN",
     "desc": "EARTH DEFENSE FORCE: IRON RAIN Online Fix",
@@ -267,6 +285,7 @@
   {
     "id": "dinkum-1062520",
     "appId": 1062520,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062520/04b22b3889c6d2c903745595c3acd29842473399/header_2x.jpg?t=1767607973",
     "title": "Dinkum Online Fix",
     "game": "Dinkum",
     "desc": "2. Click \"ONLINE PATCH\"",
@@ -281,6 +300,7 @@
   {
     "id": "monaco-2-1063030",
     "appId": 1063030,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1063030/header.jpg?t=1788992901",
     "title": "Monaco 2 Online Fix",
     "game": "Monaco 2",
     "desc": "2. Click \"ONLINE PATCH\"",

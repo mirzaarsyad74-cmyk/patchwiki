@@ -2,6 +2,7 @@
   {
     "id": "suo-plugin",
     "appId": null,
+    "poster": null,
     "title": "SUO PLUGIN",
     "game": "SUO PLUGIN",
     "desc": "🎮 SUO Quick Button + Millennium Setup (Standalone)",
@@ -16,6 +17,7 @@
   {
     "id": "god-eater-2-rage-burst-438490",
     "appId": 438490,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438490/header.jpg?t=1781646071",
     "title": "GOD EATER 2 Rage Burst - 438490",
     "game": "GOD EATER 2 Rage Burst",
     "desc": "Tutorial and guide for GOD EATER 2 Rage Burst.",
@@ -30,6 +32,7 @@
   {
     "id": "steamcloudmanager",
     "appId": 760,
+    "poster": null,
     "title": "SteamCloudManager",
     "game": "SteamCloudManager",
     "desc": "New project to replace broken CloudRedirect",
@@ -46,6 +49,7 @@
   {
     "id": "suo-tutorial",
     "appId": null,
+    "poster": null,
     "title": "SUO Tutorial",
     "game": "SUO",
     "desc": "How To Add Folder Exclusion",
@@ -60,6 +64,7 @@
   {
     "id": "dragon-quest-monsters-the-withered-world-3681610",
     "appId": 3681610,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/header_2x.jpg?t=1796736542",
     "title": "DRAGON QUEST MONSTERS: The Withered World - 3681610",
     "game": "DRAGON QUEST MONSTERS: The Withered World",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
@@ -76,6 +81,7 @@
   {
     "id": "rayman-legends-retold-4084710",
     "appId": 4084710,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header_2x.jpg?t=1796401127",
     "title": "Rayman Legends Retold - 4084710",
     "game": "Rayman Legends Retold",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
@@ -92,6 +98,7 @@
   {
     "id": "rayman-origins-enhanced-edition-4315530",
     "appId": 4315530,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4315530/5a375863ecbbef14483043174832c941acd9e258/header_2x.jpg?t=1796313633",
     "title": "Rayman Origins Enhanced Edition - 4315530",
     "game": "Rayman Origins Enhanced Edition",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
@@ -108,6 +115,7 @@
   {
     "id": "hela-of-mice-magic-3161310",
     "appId": 3161310,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header_2x.jpg?t=1798027027",
     "title": "Hela: of Mice & Magic - 3161310",
     "game": "Hela: of Mice & Magic",
     "desc": "1. Prepare EPIC GAMES account, sign up for an account.",
@@ -122,6 +130,7 @@
   {
     "id": "optiscaler",
     "appId": null,
+    "poster": null,
     "title": "OptiScaler",
     "game": "OptiScaler",
     "desc": "🚀 Boost Game FPS Easily with OptiClick (1Click OptiScaler)",
@@ -137,6 +146,7 @@
   {
     "id": "spotify-pro",
     "appId": null,
+    "poster": null,
     "title": "Spotify Pro",
     "game": "Spotify Pro",
     "desc": "🎵 How to Get AdFree Spotify (Windows & Android)",
@@ -151,6 +161,7 @@
   {
     "id": "fix-unknown-error",
     "appId": null,
+    "poster": null,
     "title": "Fix Unknown Error",
     "game": "Unknown Error",
     "desc": "🛠️ Steam \"Unknown Error\" / Error 518 Fix (FixSteamUnknownError.bat)",
@@ -165,6 +176,7 @@
   {
     "id": "hoard-cloud-saves",
     "appId": null,
+    "poster": null,
     "title": "Hoard - Cloud Saves",
     "game": "Hoard - Cloud Saves",
     "desc": "📦 Hoard Setup & Usage Guide",
@@ -179,6 +191,7 @@
   {
     "id": "impulse-trainer",
     "appId": null,
+    "poster": null,
     "title": "Impulse Trainer",
     "game": "Impulse Trainer",
     "desc": "⚡ Impulse Setup & Usage Guide",
@@ -193,6 +206,7 @@
   {
     "id": "ludusavi-cloud-saves",
     "appId": null,
+    "poster": null,
     "title": "Ludusavi - Cloud Saves",
     "game": "Ludusavi - Cloud Saves",
     "desc": "🛡️ Ludusavi Setup & Usage Guide",
@@ -207,6 +221,7 @@
   {
     "id": "opensave-cloud-saves",
     "appId": null,
+    "poster": null,
     "title": "OpenSave - Cloud Saves",
     "game": "OpenSave - Cloud Saves",
     "desc": "💾 OpenSave Setup & Usage Guide",
@@ -221,6 +236,7 @@
   {
     "id": "call-of-duty-modern-warfare-2-10180",
     "appId": 10180,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10180/header.jpg?t=1780962606",
     "title": "Call of Duty: Modern Warfare 2 - 10180",
     "game": "Call of Duty: Modern Warfare 2",
     "desc": "2) Off antivirus(realtime protection) and smart app control (win 11)",
@@ -235,6 +251,7 @@
   {
     "id": "watermarkhide",
     "appId": null,
+    "poster": null,
     "title": "WaterMarkHide",
     "game": "WaterMarkHide",
     "desc": "🛠️ Hide \"Test Mode\" & \"Windows Insider\" Watermark (While Keeping Test Mode ON)",
@@ -249,6 +266,7 @@
   {
     "id": "suo-installer",
     "appId": null,
+    "poster": null,
     "title": "SUO Installer",
     "game": "SUO Installer",
     "desc": "🎮 SUO Installer — Official Release",
@@ -263,6 +281,7 @@
   {
     "id": "emulator",
     "appId": null,
+    "poster": null,
     "title": "Emulator",
     "game": "Emulator",
     "desc": "🎮 Ultimate Windows Emulator Directory",
@@ -279,6 +298,7 @@
   {
     "id": "football-manager-27-4530370",
     "appId": 4530370,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header_2x.jpg?t=1796173149",
     "title": "Football Manager 27 - 4530370",
     "game": "Football Manager 27",
     "desc": "⚠️ Lock game version in SUO before downloading on Steam:",
