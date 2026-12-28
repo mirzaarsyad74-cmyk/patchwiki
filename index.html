@@ -437,23 +437,46 @@
   .docs-content-wrap li { margin: 6px 0; }
   .docs-content-wrap a { color: var(--cyan); text-decoration: none; font-weight: 500; }
   .docs-content-wrap a:hover { text-decoration: underline; }
-  .docs-content-wrap a[href^="ms-settings:"] {
+  .docs-content-wrap a[href^="ms-settings:"],
+  .docs-content-wrap a[href^="windowsdefender:"],
+  .docs-content-wrap a.steam-btn-blue,
+  .docs-content-wrap a.steam-btn-green {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    background: var(--cyan-dim);
-    border: 1px solid var(--cyan);
-    color: var(--cyan);
-    padding: 6px 14px;
+    gap: 8px;
+    padding: 8px 16px;
     border-radius: 6px;
     font-size: 13px;
     font-weight: 600;
-    margin: 4px 0 10px;
+    margin: 6px 0 12px;
     text-decoration: none;
+    transition: all 0.15s ease;
+    cursor: pointer;
   }
-  .docs-content-wrap a[href^="ms-settings:"]:hover {
+  .docs-content-wrap a[href^="ms-settings:"],
+  .docs-content-wrap a[href^="windowsdefender:"],
+  .docs-content-wrap a.steam-btn-blue {
+    background: var(--cyan-dim);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+  }
+  .docs-content-wrap a[href^="ms-settings:"]:hover,
+  .docs-content-wrap a[href^="windowsdefender:"]:hover,
+  .docs-content-wrap a.steam-btn-blue:hover {
     background: var(--cyan);
     color: var(--bg);
+    box-shadow: var(--cyan-glow);
+    text-decoration: none;
+  }
+  .docs-content-wrap a.steam-btn-green {
+    background: rgba(63, 185, 80, 0.14);
+    border: 1px solid var(--green);
+    color: var(--green);
+  }
+  .docs-content-wrap a.steam-btn-green:hover {
+    background: var(--green);
+    color: var(--bg);
+    box-shadow: 0 0 16px rgba(63, 185, 80, 0.45);
     text-decoration: none;
   }
   .docs-content-wrap img {
