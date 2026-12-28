@@ -251,6 +251,16 @@ function build() {
   const mdFiles = fs.existsSync(TUTORIALS_DIR) ? walk(TUTORIALS_DIR) : [];
   console.log(`Found ${mdFiles.length} tutorial(s) in /tutorials/`);
 
+  // Load cached exact Steam poster URLs (including hashed store_item_assets URLs)
+  let postersMap = {};
+  const postersPath = path.join(ROOT_DIR, 'data', 'posters.json');
+  if (fs.existsSync(postersPath)) {
+    try {
+      postersMap = JSON.parse(fs.readFileSync(postersPath, 'utf8'));
+      console.log(`Loaded ${Object.keys(postersMap).length} cached poster URL(s) from data/posters.json`);
+    } catch {}
+  }
+
   const tutorials = [];
 
   for (const file of mdFiles) {
@@ -280,7 +290,8 @@ function build() {
     }
 
     const isDefault = (fm.source || '').toLowerCase() === 'default' || (author || '').toLowerCase() === 'prosub';
-    tutorials.push({ id, appId, title, game, desc, tags, author, version, date, content: body, _isDefault: isDefault });
+    const poster = (appId && postersMap[String(appId)]) || null;
+    tutorials.push({ id, appId, poster, title, game, desc, tags, author, version, date, content: body, _isDefault: isDefault });
   }
 
   // Prefer Discord/real guides over default guides when the same AppID exists

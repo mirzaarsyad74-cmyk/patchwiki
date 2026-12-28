@@ -563,12 +563,13 @@
   .card-desc {
     font-size: 13px;
     color: var(--text-dim);
-    line-height: 1.6;
+    line-height: 1.55;
     margin-bottom: 16px;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+    padding-bottom: 2px;
   }
   .card-meta {
     display: flex;
@@ -1876,23 +1877,28 @@ function tagHTML(t) {
   return `<span class="tag ${d.cls}">${d.label}</span>`;
 }
 
-function getPosterCandidates(appId) {
-  const id = encodeURIComponent(appId);
-  return [
-    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
-    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/header.jpg`,
-    `https://cdn.akamai.steamstatic.com/steam/apps/${id}/header.jpg`,
-    `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
-    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/capsule_616x353.jpg`,
-    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/capsule_616x353.jpg`,
-    `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`,
-    `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/library_600x900.jpg`,
-    'steamunlock_wannabe.ico'
-  ];
+function getPosterCandidates(appId, primaryPoster) {
+  const list = [];
+  if (primaryPoster) list.push(primaryPoster);
+  if (appId) {
+    const id = encodeURIComponent(appId);
+    list.push(
+      `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
+      `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/header.jpg`,
+      `https://cdn.akamai.steamstatic.com/steam/apps/${id}/header.jpg`,
+      `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
+      `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/capsule_616x353.jpg`,
+      `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/capsule_616x353.jpg`,
+      `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`,
+      `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/library_600x900.jpg`
+    );
+  }
+  list.push('steamunlock_wannabe.ico');
+  return [...new Set(list)];
 }
 
 function nextPosterFallback(img, appId) {
-  const list = getPosterCandidates(appId);
+  const list = getPosterCandidates(appId, img.dataset.primary || '');
   const idx = parseInt(img.dataset.fbIdx || '0', 10) + 1;
   if (idx >= list.length) {
     img.onerror = null;
@@ -1937,10 +1943,9 @@ function renderGrid(list) {
   }
 
   grid.innerHTML = shown.map(t => {
-    const posterUrl = t.appId
-      ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(t.appId)}/header.jpg`
-      : 'steamunlock_wannabe.ico';
-    const isFallbackCls = t.appId ? '' : ' is-fallback';
+    const candidates = getPosterCandidates(t.appId, t.poster);
+    const posterUrl = candidates[0];
+    const isFallbackCls = posterUrl === 'steamunlock_wannabe.ico' ? ' is-fallback' : '';
     const appBadge = t.appId
       ? `<span class="card-appid-badge" title="Click to copy AppID" onclick="event.stopPropagation();navigator.clipboard.writeText('${t.appId}').then(()=>showToast('Copied AppID ${t.appId}','📋'))">#${t.appId}</span>`
       : '';
@@ -1948,8 +1953,8 @@ function renderGrid(list) {
     return `
     <div class="tutorial-card" onclick="navigate('read','${t.id}')">
       <div class="card-poster-wrap">
-        <img class="card-poster${isFallbackCls}" src="${posterUrl}" alt="${escHtml(t.game || t.title || '')}" loading="lazy"
-             data-fb-idx="0" onerror="nextPosterFallback(this,'${t.appId || ''}')">
+        <img class="card-poster${isFallbackCls}" src="${escHtml(posterUrl)}" alt="${escHtml(t.game || t.title || '')}" loading="lazy"
+             data-primary="${escHtml(t.poster || '')}" data-fb-idx="0" onerror="nextPosterFallback(this,'${t.appId || ''}')">
         ${appBadge}
       </div>
       <div class="card-body">
@@ -2037,13 +2042,24 @@ async function renderReader(id) {
   // Add Steam poster banner above guide header
   const oldBanner = document.getElementById('reader-banner');
   if (oldBanner) oldBanner.remove();
-  if (t.appId) {
+  if (t.poster || t.appId) {
     const banner = document.createElement('img');
     banner.id = 'reader-banner';
     banner.className = 'reader-banner';
-    banner.src = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(t.appId)}/header.jpg`;
+    banner.dataset.primary = t.poster || '';
+    banner.dataset.fbIdx = '0';
+    banner.src = getPosterCandidates(t.appId, t.poster)[0];
     banner.alt = t.game || t.title || '';
-    banner.onerror = () => banner.remove();
+    banner.onerror = () => {
+      const list = getPosterCandidates(t.appId, banner.dataset.primary);
+      const next = parseInt(banner.dataset.fbIdx || '0', 10) + 1;
+      if (next >= list.length || list[next] === 'steamunlock_wannabe.ico') {
+        banner.remove();
+        return;
+      }
+      banner.dataset.fbIdx = String(next);
+      banner.src = list[next];
+    };
     const readerTitleEl = document.getElementById('reader-title');
     if (readerTitleEl && readerTitleEl.parentNode) {
       readerTitleEl.parentNode.insertBefore(banner, document.getElementById('reader-tags'));

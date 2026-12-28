@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Refresh Steam poster cache (best-effort)
+        run: node scripts/fetch-posters.js || true
+
       - name: Build tutorials.json from .md files
         run: node scripts/build.js
 
