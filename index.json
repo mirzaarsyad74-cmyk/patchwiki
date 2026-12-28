@@ -286,20 +286,6 @@
     "date": "2026-12-25"
   },
   {
-    "id": "denuvo",
-    "appId": null,
-    "poster": null,
-    "title": "Denuvo",
-    "game": "Denuvo",
-    "desc": "How to Play DENUVO Games (Easy StepbyStep Guide)",
-    "tags": [
-      "drm"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-12-25"
-  },
-  {
     "id": "dub-together-5020310",
     "appId": 5020310,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5020310/2db26dad5b6eae30eea8c9634abebed8af5bfc62/header_2x.jpg?t=1797427119",
@@ -1552,6 +1538,20 @@
       "drm"
     ],
     "author": "Community",
+    "version": "1.0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "denuvo",
+    "appId": null,
+    "poster": null,
+    "title": "Denuvo",
+    "game": "Denuvo",
+    "desc": "How to Play DENUVO Games (Easy StepbyStep Guide)",
+    "tags": [
+      "drm"
+    ],
+    "author": "Ryunosuke",
     "version": "1.0",
     "date": "2026-12-25"
   },
@@ -9259,6 +9259,34 @@
     "date": "2026-08-07"
   },
   {
+    "id": "microsoft-flight-simulator-v1-39-12-0-1250410",
+    "appId": 1250410,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
+    "title": "Microsoft Flight Simulator v1.39.12.0 - 1250410",
+    "game": "Microsoft Flight Simulator v1.39.12.0",
+    "desc": "After patch, open game folder",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-08-05"
+  },
+  {
+    "id": "monster-hunter-stories-2-wings-of-ruin-1277400",
+    "appId": 1277400,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791",
+    "title": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "desc": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
+    "tags": [
+      "online"
+    ],
+    "author": "Anonymous",
+    "version": "1.0",
+    "date": "2026-08-05"
+  },
+  {
     "id": "crimson-desert-3321460-2419900",
     "appId": 2419900,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2419900/header_2x.jpg?t=1795806573",
@@ -9285,34 +9313,6 @@
       "drm"
     ],
     "author": "yuumi",
-    "version": "1.0",
-    "date": "2026-08-05"
-  },
-  {
-    "id": "monster-hunter-stories-2-wings-of-ruin-1277400",
-    "appId": 1277400,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791",
-    "title": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "desc": "1277400 - MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "tags": [
-      "online"
-    ],
-    "author": "Anonymous",
-    "version": "1.0",
-    "date": "2026-08-05"
-  },
-  {
-    "id": "microsoft-flight-simulator-v1-39-12-0-1250410",
-    "appId": 1250410,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
-    "title": "Microsoft Flight Simulator v1.39.12.0 - 1250410",
-    "game": "Microsoft Flight Simulator v1.39.12.0",
-    "desc": "After patch, open game folder",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
     "version": "1.0",
     "date": "2026-08-05"
   },
@@ -9502,20 +9502,6 @@
     "author": "MinamiRX20",
     "version": "1.0",
     "date": "2026-07-28"
-  },
-  {
-    "id": "assassin-s-creed-shadows-3159330",
-    "appId": 3159330,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3159330/header_2x.jpg?t=1792778493",
-    "title": "Assassin's Creed Shadows - 3159330",
-    "game": "Assassin's Creed Shadows",
-    "desc": "If you ever use Hypervisor version of the game, please go to Steam Unlock Onennabe  Library  REMOVE HYPERVISOR PATCH first",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-07-18"
   },
   {
     "id": "unravel-two-1225570",
@@ -9799,20 +9785,6 @@
     "date": "2026-06-07"
   },
   {
-    "id": "hv-tools",
-    "appId": null,
-    "poster": null,
-    "title": "#HV Tools",
-    "game": "HV Tools",
-    "desc": "• Automatically Detects Motherboard Brand",
-    "tags": [
-      "bypass"
-    ],
-    "author": "Ryunosuke",
-    "version": "1.0",
-    "date": "2026-06-06"
-  },
-  {
     "id": "nba-2k14-255480",
     "appId": 255480,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255480/header.jpg",
@@ -9822,6 +9794,20 @@
     "tags": [
       "bypass",
       "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-06-06"
+  },
+  {
+    "id": "hv-tools",
+    "appId": null,
+    "poster": null,
+    "title": "#HV Tools",
+    "game": "HV Tools",
+    "desc": "• Automatically Detects Motherboard Brand",
+    "tags": [
+      "bypass"
     ],
     "author": "Ryunosuke",
     "version": "1.0",
@@ -10142,34 +10128,6 @@
     "desc": "After patching, open folder and start game using starwarssquadronslauncher.exe",
     "tags": [
       "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05"
-  },
-  {
-    "id": "1250410-microsoft-flight-simulator-2020",
-    "appId": 1250410,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
-    "title": "1250410 Microsoft Flight Simulator (2020)",
-    "game": "Microsoft Flight Simulator",
-    "desc": "After patch, open game folder",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05"
-  },
-  {
-    "id": "1277400-monster-hunter-stories-2-wings-of-ruin-online",
-    "appId": 1277400,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791",
-    "title": "1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE",
-    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "desc": "After patching, start game from Steam",
-    "tags": [
-      "general"
     ],
     "author": "MinamiRX20",
     "version": "1.0",
@@ -10697,6 +10655,20 @@
     "date": "2026-05-04"
   },
   {
+    "id": "resident-evil-requiem-3764200",
+    "appId": 3764200,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header_2x.jpg?t=1798076642",
+    "title": "Resident Evil Requiem - 3764200",
+    "game": "Resident Evil Requiem",
+    "desc": "Download Game, make sure game auto update is lock.",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-02"
+  },
+  {
     "id": "anno-117-pax-romana-3274580",
     "appId": 3274580,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3274580/88dbcce1c7630e2d4334fa25e835968e57e0ebfe/header_2x.jpg?t=1793873126",
@@ -10775,20 +10747,6 @@
     "date": "2026-05-02"
   },
   {
-    "id": "resident-evil-requiem-3764200",
-    "appId": 3764200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header_2x.jpg?t=1798076642",
-    "title": "Resident Evil Requiem - 3764200",
-    "game": "Resident Evil Requiem",
-    "desc": "Download Game, make sure game auto update is lock.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-02"
-  },
-  {
     "id": "1088850-marvel-s-guardians-of-the-galaxy-denuv-bypass",
     "appId": 1088850,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header_2x.jpg?t=1780588517",
@@ -10809,20 +10767,6 @@
     "title": "(1262560) NEED FOR SPEED MOST WANTED EA BYPASS",
     "game": "NEED FOR SPEED MOST WANTED",
     "desc": "After patch, open folder and run the game from NFS13.exe",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-30"
-  },
-  {
-    "id": "1677280-company-of-heroes-3-denuv-bypass",
-    "appId": 1677280,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677280/header.jpg?t=1795631043",
-    "title": "(1677280) COMPANY OF HEROES 3 DENUV BYPASS",
-    "game": "COMPANY OF HEROES 3",
-    "desc": "Tutorial and guide for COMPANY OF HEROES 3.",
     "tags": [
       "bypass"
     ],
@@ -10973,20 +10917,6 @@
       "online",
       "coop",
       "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-30"
-  },
-  {
-    "id": "elden-ring-guide-1245620",
-    "appId": 1245620,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-    "title": "ELDEN Ring Guide - 1245620",
-    "game": "ELDEN Ring",
-    "desc": "Go to game installation folder",
-    "tags": [
-      "coop"
     ],
     "author": "The Weekdys",
     "version": "1.0",
@@ -11171,6 +11101,35 @@
     "date": "2026-04-29"
   },
   {
+    "id": "paper-bride-series-from-1-6-online-check-bypass",
+    "appId": 1735950,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
+    "title": "Paper Bride Series from 1 - 6 online check bypass",
+    "game": "Paper Bride Series",
+    "desc": "Download the attached, extract and copy all the folders and paste into Appdata/Roaming",
+    "tags": [
+      "online",
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "rayman-30th-anniversary-edition-1435114",
+    "appId": 4094670,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header_2x.jpg?t=1790072824",
+    "title": "Rayman: 30th Anniversary Edition - 1435114",
+    "game": "Rayman: 30th Anniversary Edition",
+    "desc": "after patch, run from Steam directly",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
     "id": "added-cure-a-hospital-simulator-online-patch-2786550",
     "appId": 2786550,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2786550/5332b0ed7c1592f404d43a3ab7f706f9ff7c394e/header_2x.jpg?t=1797449034",
@@ -11224,20 +11183,6 @@
       "coop"
     ],
     "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
-    "id": "added-re9-game-and-bypass-only-works-using-standalone-version-3764200",
-    "appId": 3764200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header_2x.jpg?t=1798076642",
-    "title": "Added RE9 Game and bypass, only works using standalone version!!3764200",
-    "game": "RE9 Game and , only works using standalone version",
-    "desc": "This version is released month ago and just cracked yesterday.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
     "version": "1.0",
     "date": "2026-04-29"
   },
@@ -11413,20 +11358,6 @@
     "date": "2026-04-29"
   },
   {
-    "id": "carx-street-1114150",
-    "appId": 1114150,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1114150/0934c303e92228bee29d7b0c58a75cc0f4710b2b/header_2x.jpg?t=1797509763",
-    "title": "CarX Street - 1114150",
-    "game": "CarX Street",
-    "desc": "1. Download game Carx from Steam",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
     "id": "crimson-desert-3321460",
     "appId": 3321460,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header_2x.jpg?t=1798107232",
@@ -11516,22 +11447,6 @@
     "date": "2026-04-29"
   },
   {
-    "id": "how-to-bypass-denuvo-games-using-bypass-game-button",
-    "appId": null,
-    "poster": null,
-    "title": "How to Bypass Denuvo Games using Bypass Game button?",
-    "game": "How to Bypass Denuvo Games using Bypass Game button?",
-    "desc": "Before Downloading game at steam make sure game already lock version at SUO",
-    "tags": [
-      "bypass",
-      "crack",
-      "drm"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
     "id": "name-sonic-racing-crossworlds-2486820",
     "appId": 2486820,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21_2x.jpg?t=1797974667",
@@ -11576,21 +11491,6 @@
     "date": "2026-04-29"
   },
   {
-    "id": "paper-bride-series-from-1-6-online-check-bypass",
-    "appId": 1735950,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/fe6576ab1f51053fa09107044d6df399fc1b91ef/header_2x.jpg?t=1779869879",
-    "title": "Paper Bride Series from 1 - 6 online check bypass",
-    "game": "Paper Bride Series",
-    "desc": "Download the attached, extract and copy all the folders and paste into Appdata/Roaming",
-    "tags": [
-      "online",
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
     "id": "persona-4-golden-denu-bypass-111300",
     "appId": 111300,
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/111300/header.jpg?t=1447354869",
@@ -11625,20 +11525,6 @@
     "title": "RIDERS REPUBLIC - 2290180",
     "game": "RIDERS REPUBLIC",
     "desc": "Run the game by double click on Start.exe in the installation folder.",
-    "tags": [
-      "general"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29"
-  },
-  {
-    "id": "rayman-30th-anniversary-edition-1435114",
-    "appId": 4094670,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header_2x.jpg?t=1790072824",
-    "title": "Rayman: 30th Anniversary Edition - 1435114",
-    "game": "Rayman: 30th Anniversary Edition",
-    "desc": "after patch, run from Steam directly",
     "tags": [
       "general"
     ],
@@ -11789,6 +11675,22 @@
     "desc": "1. Add Lords of the Fallen Friend's Pass via Steam.",
     "tags": [
       "coop",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "how-to-bypass-denuvo-games-using-bypass-game-button",
+    "appId": null,
+    "poster": null,
+    "title": "How to Bypass Denuvo Games using Bypass Game button?",
+    "game": "How to Bypass Denuvo Games using Bypass Game button?",
+    "desc": "Before Downloading game at steam make sure game already lock version at SUO",
+    "tags": [
+      "bypass",
+      "crack",
       "drm"
     ],
     "author": "The Weekdys",

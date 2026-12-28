@@ -1,20 +1,5 @@
 [
   {
-    "id": "243470-watch-dogs",
-    "appId": 243470,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243470/header.jpg?t=1739177057",
-    "title": "243470 WATCH DOGS",
-    "game": "WATCH DOGS",
-    "desc": "Tutorial and guide for WATCH DOGS.",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-06",
-    "content": "\n# 243470 WATCH DOGS\n\n\n"
-  },
-  {
     "id": "311210-cod-black-ops-3-online-bypass",
     "appId": 311210,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/header.jpg?t=1780963650",
@@ -103,36 +88,6 @@
     "version": "1.0",
     "date": "2026-05-05",
     "content": "\n# 1222730 STAR WARS: SQUADRONS EA BYPASS\n\n-After patching, open folder and start game using starwarssquadrons_launcher.exe\n"
-  },
-  {
-    "id": "1250410-microsoft-flight-simulator-2020",
-    "appId": 1250410,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
-    "title": "1250410 Microsoft Flight Simulator (2020)",
-    "game": "Microsoft Flight Simulator",
-    "desc": "After patch, open game folder",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 1250410 Microsoft Flight Simulator (2020)\n\nAdded online supported\n\n\nAfter patch, open game folder\nRight Click on GDK_Helper.bat\nChoose 3\nChoose 1\n\nIn game, sign in your own xbox account, \nIn game download 170GB\n"
-  },
-  {
-    "id": "1277400-monster-hunter-stories-2-wings-of-ruin-online",
-    "appId": 1277400,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791",
-    "title": "1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE",
-    "game": "MONSTER HUNTER STORIES 2: WINGS OF RUIN",
-    "desc": "After patching, start game from Steam",
-    "tags": [
-      "general"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 1277400 MONSTER HUNTER STORIES 2: WINGS OF RUIN ONLINE\n\n-After patching, start game from Steam\nOnline mode only available after the mission A Stranger in Black.\n"
   },
   {
     "id": "1313860-ea-sports-fifa-21-bypass",
@@ -298,5 +253,51 @@
     "version": "1.0",
     "date": "2026-05-05",
     "content": "\n# 779340 TOTAL WAR: 3 KINGDOMS BYPASS\n\n-After patching, try run the game from steam or game exe inside the folder\n\n-results may vary\n"
+  },
+  {
+    "id": "809890-shining-resonance-refrain-bypass",
+    "appId": 809890,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/809890/header.jpg?t=1721827529",
+    "title": "809890 SHINING RESONANCE REFRAIN BYPASS",
+    "game": "SHINING RESONANCE REFRAIN",
+    "desc": "After patching, try run the game from steam or game exe inside the folder",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 809890 SHINING RESONANCE REFRAIN BYPASS\n\n-After patching, try run the game from steam or game exe inside the folder\n\n-results may vary\n"
+  },
+  {
+    "id": "950050-starlink-battle-for-atlas-ubisoft-bypass",
+    "appId": 950050,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950050/header.jpg?t=1679998318",
+    "title": "950050 STARLINK: BATTLE FOR ATLAS UBISOFT BYPASS",
+    "game": "STARLINK: BATTLE FOR ATLAS",
+    "desc": "After patching, try run the game from steam or game exe inside the folder",
+    "tags": [
+      "bypass",
+      "drm"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# 950050 STARLINK: BATTLE FOR ATLAS UBISOFT BYPASS\n\n-After patching, try run the game from steam or game exe inside the folder\n\n-results may vary\n"
+  },
+  {
+    "id": "black-myth-wukong-2358720",
+    "appId": 2358720,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header_2x.jpg?t=1760601605",
+    "title": "Black Myth: Wukong - 2358720",
+    "game": "Black Myth: Wukong",
+    "desc": "Updated crack using voices38 crack",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-05-05",
+    "content": "\n# Black Myth: Wukong - 2358720\n\n# Updated crack using voices38 crack\n- Download game, no need manifest pinning\n*- if you ever tried bypassing using hypervisor, delete game folder and uninstall from steam\n- reinstall game*- Bypass game and play from Steam.\n\n---\n\nFor changing language:- play first, up to first fight, quit, play again, go to settings, use google lens on your phone, change to english\n"
   }
 ]

@@ -1,51 +1,5 @@
 [
   {
-    "id": "809890-shining-resonance-refrain-bypass",
-    "appId": 809890,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/809890/header.jpg?t=1721827529",
-    "title": "809890 SHINING RESONANCE REFRAIN BYPASS",
-    "game": "SHINING RESONANCE REFRAIN",
-    "desc": "After patching, try run the game from steam or game exe inside the folder",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 809890 SHINING RESONANCE REFRAIN BYPASS\n\n-After patching, try run the game from steam or game exe inside the folder\n\n-results may vary\n"
-  },
-  {
-    "id": "950050-starlink-battle-for-atlas-ubisoft-bypass",
-    "appId": 950050,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950050/header.jpg?t=1679998318",
-    "title": "950050 STARLINK: BATTLE FOR ATLAS UBISOFT BYPASS",
-    "game": "STARLINK: BATTLE FOR ATLAS",
-    "desc": "After patching, try run the game from steam or game exe inside the folder",
-    "tags": [
-      "bypass",
-      "drm"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# 950050 STARLINK: BATTLE FOR ATLAS UBISOFT BYPASS\n\n-After patching, try run the game from steam or game exe inside the folder\n\n-results may vary\n"
-  },
-  {
-    "id": "black-myth-wukong-2358720",
-    "appId": 2358720,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header_2x.jpg?t=1760601605",
-    "title": "Black Myth: Wukong - 2358720",
-    "game": "Black Myth: Wukong",
-    "desc": "Updated crack using voices38 crack",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-05-05",
-    "content": "\n# Black Myth: Wukong - 2358720\n\n# Updated crack using voices38 crack\n- Download game, no need manifest pinning\n*- if you ever tried bypassing using hypervisor, delete game folder and uninstall from steam\n- reinstall game*- Bypass game and play from Steam.\n\n---\n\nFor changing language:- play first, up to first fight, quit, play again, go to settings, use google lens on your phone, change to english\n"
-  },
-  {
     "id": "1020790-naruto-x-boruto-ultimate-ninja-storm-connections-online-patch",
     "appId": 1020790,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg?t=1798096183",
@@ -301,5 +255,50 @@
     "version": "1.0",
     "date": "2026-05-04",
     "content": "\n# 49540 BYPASS FOR ALIENS: COLONIAL MARINES\n\n-After patch, open game folder and then open Binaries > Win32\n\" C:\\SteamLibrary\\steamapps\\common\\Aliens Colonial Marines\\Binaries\\Win32\"\n-Right click ACM.exe , run as administrator\n\n![Attached Image](assets/49540-bypass-for-aliens-colonial-marines_1500857490592633003.png)\n"
+  },
+  {
+    "id": "55150-bypass-for-warhammer-40k-space-marine-anniversary-edition",
+    "appId": 55150,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/55150/header.jpg?t=1773791506",
+    "title": "55150 bypass for Warhammer 40k Space Marine Anniversary Edition",
+    "game": "Warhammer 40k Space Marine Anniversary Edition",
+    "desc": "Make sure turn off antivirus, the crack is detected heavily by win defender",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-04",
+    "content": "\n# 55150 bypass for Warhammer 40k Space Marine Anniversary Edition\n\n-Make sure turn off antivirus, the crack is detected heavily by win defender\n\n-After patch, run game from Steam\n"
+  },
+  {
+    "id": "55230-bypass-for-saints-row-the-third",
+    "appId": 55230,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/55230/header.jpg?t=1764671029",
+    "title": "55230 BYPASS FOR SAINTS ROW THE THIRD",
+    "game": "SAINTS ROW THE THIRD",
+    "desc": "After patch, run game from Steam or Launch from inside folder",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-04",
+    "content": "\n# 55230 BYPASS FOR SAINTS ROW THE THIRD\n\nAfter patch, run game from Steam or Launch from inside folder\n"
+  },
+  {
+    "id": "633230-naruto-to-boruto-shinobi-striker",
+    "appId": 633230,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633230/header.jpg?t=1794524689",
+    "title": "633230 NARUTO TO BORUTO: SHINOBI STRIKER",
+    "game": "NARUTO TO BORUTO: SHINOBI STRIKER",
+    "desc": "After bypass, open game folder and run game from SmartSteamLoaderx64.exe",
+    "tags": [
+      "bypass"
+    ],
+    "author": "MinamiRX20",
+    "version": "1.0",
+    "date": "2026-05-04",
+    "content": "\n# 633230 NARUTO TO BORUTO: SHINOBI STRIKER\n\nAfter bypass, open game folder and run game from SmartSteamLoader_x64.exe\nPlay offline\n"
   }
 ]

@@ -1,66 +1,5 @@
 [
   {
-    "id": "added-earth-defense-force-6-2291060",
-    "appId": 2291060,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2291060/header_2x.jpg?t=1782115538",
-    "title": "Added Earth Defense Force 6- 2291060",
-    "game": "rth Defense Force 6",
-    "desc": "login epic games pop up in browser, then go back to game after login.",
-    "tags": [
-      "online"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Earth Defense Force 6- 2291060\n\n- After online patch\n- play game from steam\n- login epic games pop up in browser, then go back to game after login.\n"
-  },
-  {
-    "id": "added-occupy-mars-the-game-758690",
-    "appId": 758690,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/758690/5e2f0eefa8e24969fe4d378ced4ecd819d259e0f/header_2x.jpg?t=1795124508",
-    "title": "Added Occupy Mars: The Game- 758690",
-    "game": "Occupy Mars: The Game",
-    "desc": "you can join lobby in online coop or host your own game.",
-    "tags": [
-      "online",
-      "coop"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Occupy Mars: The Game- 758690\n\n- you can join lobby in online co-op or host your own game.\n\n![Attached Image](assets/added-occupy-mars-the-game-758690_1498980809388986458.png)\n"
-  },
-  {
-    "id": "added-re9-game-and-bypass-only-works-using-standalone-version-3764200",
-    "appId": 3764200,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header_2x.jpg?t=1798076642",
-    "title": "Added RE9 Game and bypass, only works using standalone version!!3764200",
-    "game": "RE9 Game and , only works using standalone version",
-    "desc": "This version is released month ago and just cracked yesterday.",
-    "tags": [
-      "bypass"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added RE9 Game and bypass, only works using standalone version!!3764200\n\nThis version is released month ago and just cracked yesterday.\n\nUpdated RE9 Bypass to works with latest RE9 version, standalone and steam now same version, bypass is 500mb.\n"
-  },
-  {
-    "id": "added-rogue-point-online-patch-1843840",
-    "appId": 1843840,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1843840/f7813cb09da234430a30c090906b9796f659ebea/header_2x.jpg?t=1786608108",
-    "title": "Added Rogue Point online patch- 1843840",
-    "game": "Rogue Point",
-    "desc": "try run from steam once patch or",
-    "tags": [
-      "online"
-    ],
-    "author": "MinamiRX20",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# Added Rogue Point online patch- 1843840\n\n-try run from steam once patch or\nopen game folder and run game via Tango.exe\n"
-  },
-  {
     "id": "added-scott-pilgrim-ex-online-patch-2640950",
     "appId": 2640950,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2640950/8c040ff56403fb179ef2d4310300d154aa443944/header_2x.jpg?t=1787843563",
@@ -229,21 +168,6 @@
     "content": "\n# Call of Duty: Modern Warfare III - 3595270\n\n- Firstly, make sure the path on where you put the game folder is short and doesn't contain non latin characters or symbols to avoid issues with game launching.\n- Extract everything in this archive into where you installed the game.\n- Start the game ONLY FROM !start_cod23.bat (for MP) or !start_sp23.bat (for SP) and keep the console window open until it closes by itself when you close the game.\n- If running either *.bat doesn't do anything, read the 1st step again (or check bootstrapper.log).\n\n![Attached Image](assets/call-of-duty-modern-warfare-iii-3595270_1499023253304246353.png)\n\n---\n\n## **How To Bypass**\n\n1) Add game from SUO\n2) Off antivirus(realtime protection) and smart app control (win 11)\n3) Download game from steam\n4) Make sure game already complete download and open ```SUO > Library > Gamename > Click bypass```\n\n## **Launch Option (From Folder Only)**\n1) !start_cod23.bat (for MP)\n2) !start_sp23.bat (for SP)\n\nMP: Multiplayer (online)\n​SP: Singleplayer \n\n```keep the console window open until it closes```\n"
   },
   {
-    "id": "carx-street-1114150",
-    "appId": 1114150,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1114150/0934c303e92228bee29d7b0c58a75cc0f4710b2b/header_2x.jpg?t=1797509763",
-    "title": "CarX Street - 1114150",
-    "game": "CarX Street",
-    "desc": "1. Download game Carx from Steam",
-    "tags": [
-      "bypass"
-    ],
-    "author": "The Weekdys",
-    "version": "1.0",
-    "date": "2026-04-29",
-    "content": "\n# CarX Street - 1114150\n\n1. Download game Carx from Steam\n2. Bypass game and launching the game using CarX Street.exe\n"
-  },
-  {
     "id": "crimson-desert-3321460",
     "appId": 3321460,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header_2x.jpg?t=1798107232",
@@ -305,5 +229,84 @@
     "version": "1.0",
     "date": "2026-04-29",
     "content": "\n# Echoes of Elysium Online Patch  (2644050)\n\ntry run from steam once patch or \nopen game folder & run from Elysium.exe\n"
+  },
+  {
+    "id": "fc-26-hypervisor-denuvo-ea-bypass-3405690",
+    "appId": 3405690,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header_2x.jpg?t=1789751159",
+    "title": "FC 26 Hypervisor Denuvo + EA bypass - 3405690",
+    "game": "FC 26 Hypervisor Denuvo +",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# FC 26 Hypervisor Denuvo + EA bypass - 3405690\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n---\n\nFC 26 Hypervisor Denuvo + EA bypass - 3405690\n\n---\n\n![Attached Image](assets/fc-26-hypervisor-denuvo-ea-bypass-3405690_1498988920913002558.png)\n\n---\n\n![Attached Image](assets/fc-26-hypervisor-denuvo-ea-bypass-3405690_1499036069298045109.png)\n\n\n![Attached Image](assets/fc-26-hypervisor-denuvo-ea-bypass-3405690_1499036069780394005.png)\n\n---\n\n7. Run game from HV-PlugNPlay.bat from SteamUnlock Onennabe\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "fraymakers-online-patch-1420350",
+    "appId": 1420350,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1420350/41400cbcca571291dde7cd7d3af1073759876198/header_2x.jpg?t=1781578341",
+    "title": "Fraymakers online patch- 1420350",
+    "game": "Fraymakers",
+    "desc": "Create lobbies and invites your friends",
+    "tags": [
+      "online"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Fraymakers online patch- 1420350\n\n- Create lobbies and invites your friends\n"
+  },
+  {
+    "id": "name-sonic-racing-crossworlds-2486820",
+    "appId": 2486820,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21_2x.jpg?t=1797974667",
+    "title": "Name: Sonic Racing: CrossWorlds - 2486820",
+    "game": "Name: Sonic Racing: CrossWorlds",
+    "desc": "1. Before Downloading game, launch CloudRedirect from Tools section or download from",
+    "tags": [
+      "bypass",
+      "crack",
+      "drm"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Name: Sonic Racing: CrossWorlds - 2486820\n\n# Follow this guide\nhttps://discord.com/channels/333191744873299978/1499122656686116944\n\n## **Prequisites Guide**\n1. Before Downloading game, launch CloudRedirect from Tools section or download from \nhttps://github.com/Selectively11/CloudRedirect/releases/latest\n2. Follow guide completely at <#1495014736515829760> \n3. Manifest pinning via CloudRedirect.\n\n## **Bypass Hypervisor Guide**\n1. Turn off Memory Intergrity in Core Isolation (by default it should be off)\n2. Turn off Antivirus (real-time protection)\n3. Download game** [GAMENAME]** from Steam\n4. Click Bypass Game in Steam Unlock\n\n## **Launch Option**\n1. Open from Steam Unlock, click PLAY, choose exe and choose HV-PlugNPlay.bat/HV-Launcher.bat **(only work at Win 11)**\n2. Run game from HV-PlugNPlay.bat or HV-Launcher.bat or **[GAMENAME].exe**\n3. Run from steam but need use this tools HVPNP.exe at <#1426551342540783858>\n\n![Attached Image](assets/name-sonic-racing-crossworlds-2486820_1499063277332729866.png)\n\n\n![Attached Image](assets/name-sonic-racing-crossworlds-2486820_1499063280608743566.png)\n\n---\n\nRun game from Steam Unlock as shown here, choose HV-Launcher.bat or HV-PlugNPlay.bat\n\n![Attached Image](assets/name-sonic-racing-crossworlds-2486820_1499091266556788838.png)\n\n\n![Attached Image](assets/name-sonic-racing-crossworlds-2486820_1499091267009646702.png)\n\n---\n\n### 🛑 1. Prerequisites\n⚠️ Lock game version in SUO before downloading on Steam:\n`SUO > Tools > Game Auto Update > Open > Smart Apply`\n\n### 🛠️ 2. Bypass Setup\n\n**Step 1:** Windows Security -> Turn **OFF** `Memory Integrity`.\n**Step 2:** Turn **OFF** `Real-time Protection` & `Smart App Control`.\n**Step 3:** Open Task Manager (`Ctrl + Shift + Esc`) -> Performance -> CPU -> Ensure **`Virtualization: Enabled`**.\n*(If disabled, enable `VT-x` / `SVM` in motherboard BIOS).*\n\n**Step 4: Run Script & Reboot**\nChoose one script below to run:\n* **Option A:** <#1562130729255567360> or <#1512676091373031507>\n📹 Tutorial: <https://vt.tiktok.com/ZSgnP6BGr>\n* **Option B:** https://discord.com/channels/333191744873299978/1534218459045433504\n📹 Tutorial: <https://vt.tiktok.com/ZSgnfWbSy/>\n\n> Inside script: Press **1** -> Press **1** again to reboot PC.\n\n**Step 5:** On boot recovery screen, press **F7** *(Disable Driver Signature Enforcement)*.\n**Step 6:** Open SUO -> Click **Add Game**.\n**Step 7:** Download **`[GAMENAME]`** from Steam.\n**Step 8:** In SUO, go to:\n`SUO > Library > [GAMENAME] > Hypervisor Bypass Game`\n\n### 🚀 3. How to Launch\n\n* **Method 1 (Win 11):** Steam Unlock -> Click **PLAY** -> Select `HV-PlugNPlay.bat` or `HV-Launcher.bat`.\n* **Method 2:** Direct run `HV-PlugNPlay.bat`, `HV-Launcher.bat`, or `[GAMENAME].exe`.\n* **Method 3 (Steam):** Run `SUO > Tools > inject HV launch Option`, then launch game from Steam.\n"
+  },
+  {
+    "id": "overcooked-all-you-can-eat-online-method-1243830",
+    "appId": 1243830,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1797850427",
+    "title": "Overcooked! All you can eat Online method- 1243830",
+    "game": "Overcooked! All you can eat",
+    "desc": "Go to Game installation folder",
+    "tags": [
+      "general"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# Overcooked! All you can eat Online method- 1243830\n\n- Go to Game installation folder\n- Set the game `Overcooked All You Can Eat.exe` run as admin, and also the `XboxLiveAuth.exe` run as admin too. \n- Launch the game using  `XboxLiveAuth.exe` and choose online. The game works and connected to your Xbox account\n\nNOTE: Make sure your XBOX /Microsoft email account used to log in is the same in Microsoft Store account and disable 2FA. Suggest to create new dummy account for XBOX/Microsoft.\n\n![Attached Image](assets/overcooked-all-you-can-eat-online-method-1243830_1498983075894263879.png)\n\n\n![Attached Image](assets/overcooked-all-you-can-eat-online-method-1243830_1498983076498505798.png)\n\n\n![Attached Image](assets/overcooked-all-you-can-eat-online-method-1243830_1498983077009952830.png)\n\n---\n\nOvercooked! All you can eat Online method- 1243830\n"
+  },
+  {
+    "id": "pragmata-3357650",
+    "appId": 3357650,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header_2x.jpg?t=1797909207",
+    "title": "PRAGMATA - 3357650",
+    "game": "PRAGMATA",
+    "desc": "2. Go to \"Game Auto Update\" in SUO inside Tools",
+    "tags": [
+      "bypass"
+    ],
+    "author": "The Weekdys",
+    "version": "1.0",
+    "date": "2026-04-29",
+    "content": "\n# PRAGMATA - 3357650\n\n1. Unlock Game from SUO\n2. Go to \"Game Auto Update\" in SUO inside Tools\n3. Click Smart Apply\n4. Download Game in Steam\n5. Apply Bypass Game\n6. Play from Steam\n\n---\n\n15/5 Updated to use voices38 crack\n"
   }
 ]

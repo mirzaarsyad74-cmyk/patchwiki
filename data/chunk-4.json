@@ -1,23 +1,5 @@
 [
   {
-    "id": "supermarket-chaos-4800590",
-    "appId": 4800590,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4800590/12972366c9e8812cbd1ba7a3e367d7dfc100314a/header_2x.jpg?t=1794924214",
-    "title": "Supermarket Chaos - 4800590",
-    "game": "Supermarket Chaos",
-    "desc": "Default online co-op guide for Supermarket Chaos using SUO.",
-    "tags": [
-      "online",
-      "coop",
-      "bypass",
-      "drm"
-    ],
-    "author": "Community",
-    "version": "1.0",
-    "date": "2026-12-25",
-    "content": "\n# Supermarket Chaos — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > Supermarket Chaos > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
-  },
-  {
     "id": "the-crew-motorfest-2698940",
     "appId": 2698940,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2698940/715d1f1e53a55a46ca00e689a1b7651c17fa592f/header_2x.jpg?t=1791551745",
@@ -318,6 +300,21 @@
     "version": "1.0",
     "date": "2026-12-25",
     "content": "\n# over the hill — Online Co-op Guide\n\n> **Before you start:** Make sure the game has **auto update enabled**:\n> ```\n> SUO > Tools > Game Auto Update > smart apply / Enable update\n> ```\n\n## Steps\n1. **Add the game** from **SUO**.\n2. **Turn off Antivirus** (*Real-time protection*) and **Smart App Control** *(Windows 11)*.\n3. **Download the game** from **Steam**.\n4. Make sure the download is **complete**, then open:\n   ```\n   SUO > Library > over the hill > Click bypass\n   ```\n5. **Play** from **Steam**.\n\n---\n-# Default guide — if a specific guide is posted on Discord, it will automatically replace this one.\n"
+  },
+  {
+    "id": "denuvo",
+    "appId": null,
+    "poster": null,
+    "title": "Denuvo",
+    "game": "Denuvo",
+    "desc": "How to Play DENUVO Games (Easy StepbyStep Guide)",
+    "tags": [
+      "drm"
+    ],
+    "author": "Ryunosuke",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "content": "\n# Denuvo\n\n# How to Play DENUVO Games (Easy Step-by-Step Guide)\n\n> **What is this?** You only need to borrow the seller's Steam account **once** to unlock the game. After that, you can play on your own Steam account!\n\n## Follow these steps in order:\n\n**1. Add the game**\nOpen **Steam Unlock Onennabe** and add the game you want.\n\n**2. Download the game**\nOpen **Steam**, find the game, and wait for it to finish downloading.\n\n**3. Close Steam Unlock Onennabe**\nCompletely close the **Steam Unlock Onennabe** app (don't leave it running in the background).\n\n**4. Log in to the seller's account**\nIn **Steam**, switch/log out of your account and log in using the **seller account** given by admin (Shopee / TikTok).\n\n**5. Open the game once**\nStart the game from Steam and wait until you reach the **Main Menu** (the title screen where you see *Play / Continue / Settings*). Then close the game.\n\n**6. Go back to your own account**\nIn **Steam**, log out of the seller account and log back in to **your own Steam account**.\n\n**7. Enjoy the game!**\nYou can now open and play the game normally from your own account.\n\n---\n-# Still stuck or getting the same error as the picture below? Reply here with a screenshot and admin will help you!\n\n![Attached Image](assets/denuvo_1585927634485911612.png)\n"
   },
   {
     "id": "tiktok-live-voice",
