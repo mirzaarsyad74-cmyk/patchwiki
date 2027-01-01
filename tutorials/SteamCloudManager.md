@@ -144,3 +144,9 @@ New Steam Achievement Animation and Style
 V0.9, If have bugs or suggestion feel free tell me at <#1250770248328675378>
 
 [Download SteamCloudManager_9.exe (18.6 MB)](assets/steamcloudmanager_1586316869311135815.exe)
+
+---
+
+How To Fix Lagging(enable GPU Accelerated /Smooth Scrolling) after on restart steam
+
+![Attached Image](assets/steamcloudmanager_1588517669785706536.gif)
