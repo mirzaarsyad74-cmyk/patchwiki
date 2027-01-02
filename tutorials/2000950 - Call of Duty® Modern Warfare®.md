@@ -1,21 +1,30 @@
 ---
-id: call-of-duty-modern-warfare-2000950
-title: Call of Duty®: Modern Warfare® Bypass
+id: 2000950-call-of-duty-modern-warfare
+title: 2000950 - Call of Duty®: Modern Warfare®
 game: Call of Duty®: Modern Warfare®
 appid: 2000950
-author: ProSub
+author: The Weekdys
 version: 1.0
-desc: Call of Duty®: Modern Warfare® Bypass
+desc: Added campaign mode crack for CODMW
 tags: bypass
-date: 2026-08-11
+date: 2026-04-29
 ---
 
-# Call of Duty®: Modern Warfare® Bypass
+# 2000950 - Call of Duty®: Modern Warfare®
 
-# Call of Duty®: Modern Warfare® Bypass
+Added campaign mode crack for CODMW
+- 2000950
 
-### Instructions
-1. Download the game from Steam.
-2. Click **Bypass Game** in Steam Unlock.
-3. Launch the game normally.
-4. Enjoy!
+How to use?
+- After patching, open game folder
+- Run !start_cod.bat
+
+Notice: problem with campaign mode is there's no save checkpoint at all
+Workaround is below
+
+For anyone having game save issues.
+
+FYI Gang, the workaround is you can unlock all missions so that at least you can load up the next mission after closing the game.
+After starting the game, one of the cmd.exe press the Right "CTRL" + "/"
+Another CMD will pop out and say "enter command"
+Type "unlock_missions" and enter

@@ -1,6 +1,6 @@
 ---
-id: forza-horizon-6-2483190-release-date-19-05-2026
-title: Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)
+id: forza-horizon-6-2483190
+title: Forza Horizon 6 - 2483190
 game: Forza Horizon 6
 appid: 2483190
 author: The Weekdys
@@ -10,13 +10,13 @@ tags: online, bypass, drm
 date: 2026-05-17
 ---
 
-# Forza Horizon 6 - 2483190 (RELEASE DATE 19.05.2026)
+# Forza Horizon 6 - 2483190
 
 Press Win + R -> steam://install/480
 Bypass Game, open Game folder and then run **Enable_Invites_FH6.bat**
 Play the game and sign in to your Microsoft account.
 
-![Attached Image](assets/forza-horizon-6-2483190-release-date-19-05-2026_1505408943189397624.png)
+![Attached Image](assets/forza-horizon-6-2483190_1505408943189397624.png)
 
 ---
 
@@ -55,3 +55,18 @@ https://ds4-windows.com
 ---
 
 3rd June 2026, Updated online patch, redo online patch for latest game update
+
+---
+
+## ⚠️ Important Notice for HyperVisor (HV) Users
+
+If you play games using **HyperVisor (HV)**, please remember to **revert HV** before launching FH6.
+
+**How to Revert:**
+• Open <#1562130729255567360> 
+• Click **Revert** (or press the **`R`** key)
+• Restart PC
+
+---
+
+Forza Horizon 6 - 2483190

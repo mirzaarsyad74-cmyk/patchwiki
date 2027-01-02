@@ -1,30 +1,30 @@
 # Missing Guides Report
 
-Auto-compared on **2026-12-27** against `index.json` (829 tutorials / 789 unique Steam AppIDs).
+Auto-compared on **2027-01-01** against `index.json` (812 tutorials / 785 unique Steam AppIDs).
 
 ## Summary
 
 | Category | Total | Missing |
 |---|---:|---:|
-| Hypervisor | 24 | **1** |
-| Denuvo | 50 | **0** |
-| Bypass | 214 | **0** |
+| Hypervisor | 24 | **0** |
+| Denuvo | 49 | **0** |
+| Bypass | 215 | **0** |
 | Online Co-op | 416 | **0** |
-| **Total** | **704** | **1** |
+| **Total** | **704** | **0** |
 
 ---
 
-## Hypervisor (1 missing / 24)
-- [ ] `1846380` — Need for Speed™ Unbound
-
----
-
-## Denuvo (0 missing / 50)
+## Hypervisor (0 missing / 24)
 _All covered!_
 
 ---
 
-## Bypass (0 missing / 214)
+## Denuvo (0 missing / 49)
+_All covered!_
+
+---
+
+## Bypass (0 missing / 215)
 _All covered!_
 
 ---

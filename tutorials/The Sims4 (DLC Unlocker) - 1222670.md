@@ -35,3 +35,9 @@ How to use?
 ---
 
 The Sims4 (DLC Unlocker) - 1222670
+
+---
+
+How To Use Sims4Patcher
+
+![Attached Image](assets/the-sims4-dlc-unlocker-1222670_1587157020547617039.gif)

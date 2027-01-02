@@ -13,8 +13,7 @@ date: 2026-11-15
 
 # 🎮 SUO Installer — Official Release
 
-A modernized, standalone desktop installer and manager featuring a clean dark UI, automated system diagnostics, and one-click maintenance.
-
+https://suo-installer.pages.dev/download
 ---
 
 ### ✨ Key Features
@@ -42,7 +41,30 @@ Grab the latest standalone `.exe` from the attachments or releases channel below
 
 ---
 
-• Add persist Task Kill for SUO leftover
-• Rename "Remove" to "Uninstall" button
+How To Install Using SUO Installer
 
-[Download SUOInstaller.exe (1.3 MB)](assets/suo-installer_1585324844432498848.exe)
+![Attached Image](assets/suo-installer_1585694832184139938.gif)
+
+---
+
+How To Use Clean Install
+
+![Attached Image](assets/suo-installer_1585696305135489244.gif)
+
+---
+
+How To Uninstall SUO
+
+![Attached Image](assets/suo-installer_1585696744547680477.gif)
+
+---
+
+How To Use OverWrite
+
+![Attached Image](assets/suo-installer_1585697724332769500.gif)
+
+---
+
+https://suo-installer.pages.dev/download installer link
+
+[Download SUOInstaller.exe (1.6 MB)](assets/suo-installer_1585853144594776137.exe)

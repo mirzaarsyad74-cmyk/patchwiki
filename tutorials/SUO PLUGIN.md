@@ -52,4 +52,10 @@ How To Uninstall SUO Plugin
 
 ---
 
-[Download SUO-Millennium-Setup.bat (0.0 MB)](assets/suo-plugin_1584515942451257374.bat)
+Added Guide Button, No need open DC for Guide
+
+![Attached Image](assets/suo-plugin_1585950126101499974.gif)
+
+---
+
+[Download SUO-Millennium-Setup.bat (0.1 MB)](assets/suo-plugin_1585950318150287400.bat)
