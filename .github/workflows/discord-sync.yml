@@ -54,7 +54,7 @@ jobs:
       - name: Announce new/updated tutorials to Discord
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          DISCORD_ANNOUNCE_THREAD_ID: '1586415320317427945'
+          DISCORD_ANNOUNCE_THREAD_ID: '1588771331145474201'
         run: node scripts/notify-discord.js
 
       - name: Split Upload and Commit Changes

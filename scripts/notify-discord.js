@@ -8,7 +8,7 @@ const { execSync } = require('child_process');
 const path = require('path');
 
 const WEBHOOK_URL = (process.env.DISCORD_WEBHOOK_URL || '').trim();
-const THREAD_ID = (process.env.DISCORD_ANNOUNCE_THREAD_ID || '1586415320317427945').trim();
+const THREAD_ID = (process.env.DISCORD_ANNOUNCE_THREAD_ID || '1588771331145474201').trim();
 const MAX_LEN = 1900;
 
 function isRealContentChange(fpath) {
